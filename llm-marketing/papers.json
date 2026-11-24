@@ -107,7 +107,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 80,
+   "count": 81,
    "subsections": [
     {
      "id": "1.1",
@@ -1434,6 +1434,24 @@
        "published": false,
        "label": null,
        "url": "https://arxiv.org/abs/2609.34828",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
+       "anchor": "paper-bias-geometry-and-the-value-of-auxiliary-data",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Jasin, Stefanus, Meichun Lin, and Zijin Zhang",
+       "title": "Bias Geometry and the Value of Auxiliary Data",
+       "venue": "SSRN 7734298",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298",
        "data_url": null,
        "data_desc": "",
        "dataset": false,
@@ -2908,6 +2926,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-11-18",
- "revision": "a56d41f"
+ "updated": "2026-11-24",
+ "revision": "6c9cbdc"
 }

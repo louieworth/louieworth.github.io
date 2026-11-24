@@ -77,6 +77,21 @@
   .skip { position: absolute; left: var(--s-200); top: var(--s-200); z-index: 20; padding: var(--s-75) var(--s-100); border-radius: 8px; background: var(--ink); color: var(--bg); transform: translateY(-200%); }
   .skip:focus { transform: none; }
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--s-400); }
+
+  /* GitHub link: right of the title; below the byline on phones */
+  .gh {
+    position: relative; display: flex; flex-direction: column; align-items: flex-end; gap: var(--s-50); text-decoration: none;
+  }
+  .gh-btn {
+    display: inline-flex; align-items: center; gap: var(--s-100); padding: var(--s-75) var(--s-200);
+    border: 1px solid var(--line); border-radius: 9999px; background: var(--bg); color: var(--ink);
+    transition: border-color .3s var(--ease), transform .3s var(--ease);
+  }
+  .gh-btn svg { width: 22px; height: 22px; }
+  .gh:hover .gh-btn { border-color: color-mix(in srgb, var(--ink) 35%, var(--line)); }
+  .gh:active .gh-btn { transform: scale(0.98); }
+  /* The note hangs below the button, so the button itself centres on the title */
+  .gh-note { position: absolute; top: 100%; right: 0; margin-top: var(--s-50); white-space: nowrap; color: var(--muted); }
   .muted { color: var(--muted); }
 
   /* Text styles */
@@ -95,7 +110,10 @@
   .caption-3 { font-size: 12px; line-height: 16px; font-weight: 600; }
 
   /* Hero */
-  header.hero { padding: var(--s-900) 0 var(--s-300); }
+  header.hero { padding: var(--s-900) 0 var(--s-300); display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-400); }
+  .hero > * { grid-column: 1 / -1; }
+  .hero > h1 { grid-column: 1; }
+  .hero > .gh { grid-column: 2; grid-row: 1; align-self: center; }
   .hero h1 {
     white-space: nowrap;
     background: linear-gradient(90deg, var(--grad-from), var(--grad-to));
@@ -104,7 +122,11 @@
   .byline { margin-top: var(--s-200); }
   .byline a { color: var(--ink); font-weight: 500; text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); }
   .byline a:hover { text-decoration-color: currentColor; }
-  .topics { list-style: none; margin: var(--s-300) 0 0; padding: 0; display: grid; gap: var(--s-75); max-width: 760px; color: var(--muted); }
+  /* Header artwork: canvas drawn by the second script */
+  .art { position: relative; margin-top: var(--s-500); aspect-ratio: 4 / 1; touch-action: pan-y; }
+  .art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .art + .topics { margin-top: var(--s-400); }
+  .topics { list-style: none; margin: var(--s-300) 0 0; padding: 0; display: grid; gap: var(--s-75); color: var(--muted); }
   .topics li { display: grid; grid-template-columns: 8px minmax(0, 1fr); gap: var(--s-100); align-items: baseline; }
   .topics li::before { content: ""; width: 8px; height: 8px; border-radius: 9999px; background: var(--c); transform: translateY(-1px); }
   .topics b { color: var(--ink); font-weight: 500; }
@@ -134,6 +156,8 @@
     .hero > :nth-child(3) { animation-delay: 120ms; }
     .hero > :nth-child(4) { animation-delay: 180ms; }
     .hero > :nth-child(5) { animation-delay: 240ms; }
+    .hero > :nth-child(6) { animation-delay: 300ms; }
+    .hero > :nth-child(7) { animation-delay: 360ms; }
   }
   @keyframes rise { from { opacity: 0; transform: translateY(var(--s-400)); } }
   @keyframes fade { from { opacity: 0; } }
@@ -272,7 +296,7 @@
   footer { margin-top: var(--s-900); padding: var(--s-400) 0 var(--s-600); border-top: 1px solid var(--line); color: var(--muted); }
 
   @media (max-width: 1099px) {
-    .hero h1 { font-size: 48px; line-height: 48px; }
+    .hero h1 { font-size: 48px; line-height: 48px; white-space: normal; }
     .cols { gap: var(--s-200); }
     .dots { --per: 8; --dot: 12px; }
   }
@@ -294,6 +318,21 @@
     .tldr { grid-column: 1; }
     .entry { scroll-margin-top: var(--s-200); }
   }
+  @media (max-width: 519px) {
+    .hero > h1 { grid-column: 1 / -1; }
+    .hero > .gh { grid-column: 1 / -1; grid-row: auto; order: 1; justify-self: start; margin-top: var(--s-300); flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--s-50) var(--s-100); }
+    .hero > .art, .hero > .topics, .hero > .actions, .hero > .field { order: 2; }
+    .gh-note { position: static; margin: 0; }
+  }
+  /* Year columns share the content width; dots size to fill their column, so the field ends where the other blocks end.
+     Narrow screens keep fixed small dots, which already fit the width. */
+  @supports (width: 1cqi) {
+    @media (min-width: 761px) {
+      .cols { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); justify-content: normal; }
+      .col { container-type: inline-size; }
+      .dots { width: 100%; --dot: min(20px, calc((100cqi - (var(--per) - 1) * var(--gap)) / var(--per) - 0.05px)); }
+    }
+  }
 </style>
 </head>
 <body>
@@ -301,7 +340,12 @@
 <div class="wrap">
   <header class="hero">
     <h1 class="heading-1">LLMs for Marketing Research</h1>
+    <a class="gh" href="https://github.com/louieworth/awesome-llm-for-marketing-research" rel="noopener">
+      <span class="gh-btn button-md"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Star on GitHub</span>
+      <span class="gh-note caption-2">New papers added weekly</span>
+    </a>
     <p class="byline body-3 muted">Curated by <a href="https://louieworth.github.io/">Li Jiang</a> (McGill University) and <a href="https://www.stern.nyu.edu/faculty/bio/xiao-liu" rel="noopener">Xiao Liu</a> (New York University)</p>
+    <div class="art" id="art" aria-hidden="true"><canvas></canvas></div>
     <ul class="topics body-3" id="topics" aria-label="Research directions">
       <li style="--c:var(--sim)"><span><b>Consumer simulation.</b> Language models as synthetic respondents, panels and digital twins, and the evidence on when their answers match real consumers and when they fail.</span></li>
       <li style="--c:var(--gen)"><span><b>Content generation and personalization.</b> Language models that write and tailor ads, emails and product content, with field tests of how that content performs.</span></li>
@@ -678,6 +722,196 @@
         ? `The request failed (${err.message}). Reload the page to try again.`
         : "This page was opened as a file, so it cannot read papers.json. Open it through a web server, for example hugo server.")));
   });
+})();
+</script>
+<script>
+// Header artwork. The grid is a population; each research direction is an outlined
+// cluster (a metaball). The cluster nearest the pointer reaches out and takes it in.
+(() => {
+  const host = document.getElementById("art");
+  const canvas = host && host.querySelector("canvas");
+  const ctx = canvas && canvas.getContext && canvas.getContext("2d");
+  if (!ctx) return;
+
+  const COLS = 20, ROWS = 5;   // the host is 4:1, so grid cells are square
+  // Circles as [x, y, r] in grid steps. Cluster sizes roughly follow papers per direction.
+  const CLUSTERS = [
+    { color: "--sim", circles: [[2, 2, 1.0], [3.5, 1.2, 0.75], [4.3, 2.8, 0.9], [2.7, 3.4, 0.45], [6.6, 3.6, 0.32]] },
+    { color: "--gen", circles: [[9, 1.7, 0.85], [10.5, 2.8, 0.75], [11.3, 1.3, 0.5], [7.8, 0.6, 0.3]] },
+    { color: "--alg", circles: [[15.8, 2.3, 0.72], [17, 1.4, 0.45], [14.2, 3.6, 0.3]] },
+  ];
+  const PROBE = 0.7;      // radius of the pointer's circle, in grid steps
+  const CAPTURE = 0.2;    // field strength at which a cluster claims the pointer
+  // Marching-squares segments per corner case (edges: 0 top, 1 right, 2 bottom, 3 left).
+  const SEG = [[], [[3, 0]], [[0, 1]], [[3, 1]], [[1, 2]], null, [[0, 2]], [[3, 2]],
+               [[3, 2]], [[0, 2]], null, [[1, 2]], [[3, 1]], [[0, 1]], [[3, 0]], []];
+
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const dark = matchMedia("(prefers-color-scheme: dark)");
+  let W = 0, H = 0, g = 0, step = 4, colors = null, nodes = [];
+  let raf = 0, last = 0, time = 0, visible = false, highlight = -1, busy = false, dt = 0;
+  const ptr = { x: 0, y: 0, in: false };
+  const probe = { x: 0, y: 0, ring: 0 };
+  const grip = CLUSTERS.map(() => 0);    // how much of the pointer each cluster holds
+  const swell = CLUSTERS.map(() => 0);   // grows while its topic line is hovered
+
+  const readColors = () => {
+    const cs = getComputedStyle(document.documentElement);
+    colors = { dot: cs.getPropertyValue("--muted").trim(), c: CLUSTERS.map(c => cs.getPropertyValue(c.color).trim()) };
+  };
+  const approach = (v, target, rate) => {
+    const n = v + (target - v) * (1 - Math.exp(-rate * dt));
+    if (Math.abs(target - n) < 0.002) return target;
+    busy = true;
+    return n;
+  };
+  const field = (cs, x, y) => {
+    let f = 0;
+    for (const [cx, cy, r2] of cs) { const dx = x - cx, dy = y - cy; f += r2 / (dx * dx + dy * dy + 1e-6); }
+    return f;
+  };
+
+  const resize = () => {
+    const r = host.getBoundingClientRect();
+    if (!r.width) return;
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    W = r.width; H = r.height; g = W / COLS; step = Math.max(2, g / 8);
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const old = nodes;
+    nodes = [];
+    for (let j = 0; j < ROWS; j++) for (let i = 0; i < COLS; i++) {
+      const o = old[j * COLS + i];
+      nodes.push({ x: (i + 0.5) * g, y: (j + 0.5) * g, k: o ? o.k : 0, c: o ? o.c : 0 });
+    }
+    wake();
+  };
+
+  // Circle positions at the current time, in px, as [x, y, r²].
+  const shapes = () => CLUSTERS.map((c, ci) => {
+    const grow = calm.matches ? 1 : 1 - Math.pow(1 - Math.min(1, Math.max(0, (time - 0.15 - ci * 0.15) / 1.2)), 3);
+    if (grow < 1) busy = true;
+    return c.circles.map(([x, y, r], i) => {
+      const p = i * 2.4 + ci * 1.3;
+      const rr = r * g * grow * (1 + 0.05 * Math.sin(time * 0.8 + p) + 0.1 * swell[ci]);
+      return [(x + 0.5 + 0.07 * Math.sin(time * 0.5 + p)) * g, (y + 0.5 + 0.07 * Math.cos(time * 0.4 + p * 1.7)) * g, rr * rr];
+    });
+  });
+
+  const outline = cs => {
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    for (const [cx, cy, r2] of cs) {
+      const m = Math.sqrt(r2) * 1.6 + step;
+      x0 = Math.min(x0, cx - m); y0 = Math.min(y0, cy - m); x1 = Math.max(x1, cx + m); y1 = Math.max(y1, cy + m);
+    }
+    x0 = Math.max(0, x0); y0 = Math.max(0, y0); x1 = Math.min(W, x1); y1 = Math.min(H, y1);
+    const nx = Math.ceil((x1 - x0) / step) + 1, ny = Math.ceil((y1 - y0) / step) + 1;
+    if (nx < 2 || ny < 2) return;
+    const v = new Float32Array(nx * ny);
+    for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) v[j * nx + i] = field(cs, x0 + i * step, y0 + j * step);
+    const frac = (p, q) => (1 - p) / (q - p);
+    ctx.beginPath();
+    for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
+      const a = v[j * nx + i], b = v[j * nx + i + 1], c = v[(j + 1) * nx + i + 1], d = v[(j + 1) * nx + i];
+      const idx = (a >= 1) | (b >= 1) << 1 | (c >= 1) << 2 | (d >= 1) << 3;
+      if (idx === 0 || idx === 15) continue;
+      const x = x0 + i * step, y = y0 + j * step;
+      const mid = (a + b + c + d) / 4 >= 1;
+      const segs = idx === 5 ? (mid ? [[0, 1], [2, 3]] : [[3, 0], [1, 2]])
+                 : idx === 10 ? (mid ? [[3, 0], [1, 2]] : [[0, 1], [3, 2]]) : SEG[idx];
+      const at = e => e === 0 ? [x + step * frac(a, b), y] : e === 1 ? [x + step, y + step * frac(b, c)]
+                    : e === 2 ? [x + step * frac(d, c), y + step] : [x, y + step * frac(a, d)];
+      for (const [e1, e2] of segs) { const p = at(e1), q = at(e2); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); }
+    }
+    ctx.stroke();
+  };
+
+  const draw = () => {
+    busy = ptr.in;
+    const cs = shapes();
+
+    // The cluster with the strongest pull at the pointer claims it; elsewhere the pointer is a plain ring.
+    let claim = -1;
+    if (ptr.in) {
+      probe.x = approach(probe.x, ptr.x, 18); probe.y = approach(probe.y, ptr.y, 18);
+      let best = CAPTURE;
+      cs.forEach((c, ci) => { const f = field(c, probe.x, probe.y); if (f > best) { best = f; claim = ci; } });
+    }
+    probe.ring = approach(probe.ring, ptr.in && claim < 0 ? 1 : 0, 12);
+    CLUSTERS.forEach((_, ci) => {
+      grip[ci] = approach(grip[ci], ci === claim ? 1 : 0, 8);
+      swell[ci] = approach(swell[ci], ci === highlight ? 1 : 0, 8);
+      if (grip[ci] > 0.01) { const r = grip[ci] * PROBE * g; cs[ci].push([probe.x, probe.y, r * r]); }
+    });
+
+    ctx.clearRect(0, 0, W, H);
+    const base = Math.max(1, g * 0.035), full = Math.max(1.8, g * 0.08);
+    for (const n of nodes) {
+      let into = -1, bf = 1;
+      cs.forEach((c, ci) => { const f = field(c, n.x, n.y); if (f >= bf) { bf = f; into = ci; } });
+      if (into >= 0) n.c = into;
+      n.k = approach(n.k, into >= 0 ? 1 : 0, 10);
+      if (n.k < 1) {
+        ctx.globalAlpha = 0.5 * (1 - n.k); ctx.fillStyle = colors.dot;
+        ctx.beginPath(); ctx.arc(n.x, n.y, base, 0, Math.PI * 2); ctx.fill();
+      }
+      if (n.k > 0) {
+        ctx.globalAlpha = n.k; ctx.fillStyle = colors.c[n.c];
+        ctx.beginPath(); ctx.arc(n.x, n.y, base + (full - base) * n.k, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    ctx.globalAlpha = 1; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    cs.forEach((c, ci) => {
+      ctx.strokeStyle = colors.c[ci];
+      ctx.lineWidth = Math.min(1.8, Math.max(1.1, g * 0.032)) + 0.6 * swell[ci];
+      outline(c);
+    });
+    if (probe.ring > 0.01) {
+      ctx.globalAlpha = probe.ring; ctx.strokeStyle = colors.dot; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.arc(probe.x, probe.y, 0.3 * g, 0, Math.PI * 2); ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
+    return busy;
+  };
+
+  const frame = now => {
+    raf = 0;
+    dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
+    last = now;
+    if (!calm.matches) time += dt;   // with reduced motion the clusters hold still
+    const moving = draw();
+    if (visible && !document.hidden && (moving || !calm.matches)) raf = requestAnimationFrame(frame);
+    else last = 0;
+  };
+  function wake() { if (!raf && visible && W && colors) raf = requestAnimationFrame(frame); }
+
+  const point = e => {
+    const r = host.getBoundingClientRect();
+    ptr.x = e.clientX - r.left; ptr.y = e.clientY - r.top;
+    if (!ptr.in) {
+      ptr.in = true;
+      if (probe.ring < 0.01 && grip.every(v => v < 0.01)) { probe.x = ptr.x; probe.y = ptr.y; }
+    }
+    wake();
+  };
+  host.addEventListener("pointermove", point);
+  host.addEventListener("pointerdown", point);
+  host.addEventListener("pointerleave", () => { ptr.in = false; wake(); });
+  host.addEventListener("pointercancel", () => { ptr.in = false; wake(); });
+  document.querySelectorAll("#topics li").forEach((li, i) => {
+    li.addEventListener("mouseenter", () => { highlight = i; wake(); });
+    li.addEventListener("mouseleave", () => { highlight = -1; wake(); });
+  });
+
+  readColors();
+  dark.addEventListener("change", () => { readColors(); wake(); });
+  calm.addEventListener("change", wake);
+  document.addEventListener("visibilitychange", wake);
+  if ("ResizeObserver" in window) new ResizeObserver(resize).observe(host); else addEventListener("resize", resize);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => { visible = es[es.length - 1].isIntersecting; wake(); }).observe(host);
+  } else visible = true;
+  resize();
 })();
 </script>
 </body>
