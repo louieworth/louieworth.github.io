@@ -107,7 +107,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 81,
+   "count": 82,
    "subsections": [
     {
      "id": "1.1",
@@ -996,6 +996,24 @@
        "published": false,
        "label": null,
        "url": "https://doi.org/10.65864/upkfydxfud",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
+       "anchor": "paper-answering-the-persona-not-the-person-over-determination-in-the-construction-of-synthetic-respondents",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Suchecki, Konrad, and Laurent Florès",
+       "title": "Answering the persona, not the person: Over-determination in the construction of synthetic respondents",
+       "venue": "arXiv:2611.27449",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2611.27449",
        "data_url": null,
        "data_desc": "",
        "dataset": false,
@@ -2926,6 +2944,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-11-24",
- "revision": "6c9cbdc"
+ "updated": "2026-11-30",
+ "revision": "8caeee2"
 }
