@@ -107,7 +107,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 83,
+   "count": 126,
    "subsections": [
     {
      "id": "1.1",
@@ -222,6 +222,24 @@
        "tldr": "Tests whether LLMs can predict the results of social science experiments, including studies absent from their training data. Uses an archive of 70 preregistered, nationally representative US survey experiments (469 effects, 119,330 participants), with GPT-4 simulating American samples responding to each study's stimuli. Predicted treatment effects correlate strongly with actual ones, match the accuracy of pooled human forecasts and hold for unpublished studies, though effect sizes are systematically overestimated. A survey of 460 social scientists maps likely uses and risks."
       },
       {
+       "anchor": "paper-ai-assisted-variance-reduction-in-randomized-experiments",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Arbour, David, et al",
+       "title": "AI-Assisted Variance Reduction in Randomized Experiments",
+       "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2: 21–32",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3770855.3817896",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Studies using AI-generated predictions of human behavior to reduce variance in randomized experiments, arguing that no new estimators are needed: the predictions can enter standard regression adjustment as covariates. Unlike variants of prediction-powered inference, this approach has a \"do no harm\" property, reverting to the unadjusted difference in means when predictions are uninformative. Simulations and three applications (a survey mega-study, an email marketing A/B test and a large platform experiment) show real but modest efficiency gains, larger with substantial text or other unstructured data. Recommends adjusting for AI predictions as regular practice."
+      },
+      {
        "anchor": "paper-anamnesis-an-open-source-platform-for-large-scale-backstory-conditioned-survey-simulation",
        "dataset_anchor": null,
        "canonical": null,
@@ -237,7 +255,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Presents Anamnesis, an open-source interactive system for demographically controllable survey simulation with LLMs, designed for non-technical users who want to prototype and stress-test survey instruments on virtual populations. It brings the Anthology and Alterity frameworks, which condition model responses on structured narrative backstories, into one web interface and supports open-ended generation, demographic resampling, and image and audio surveys. In case studies replicating parts of Pew's American Trends Panel and emulating New Yorker Caption Contest preferences, it produces opinion distributions closer to real data than standard persona prompting."
       },
       {
        "anchor": "paper-large-language-models-as-simulated-economic-agents-what-can-we-learn-from-homo-silicus",
@@ -258,6 +276,24 @@
        "tldr": "Asks whether large language models, because of how they are trained, can serve as implicit computational models of humans, called Homo silicus, for economic research. Gives LLMs endowments, information and preferences, then simulates their behavior in scenarios adapted from earlier experiments. The simulations produce results qualitatively similar to the original human studies, and where they diverge, the differences point to directions for further research. Discusses applications and conceptual issues of using such simulations to learn about real people."
       },
       {
+       "anchor": "paper-theorizing-with-large-language-models",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Tranchero, Matteo, Cecil-Francis Brenninkmeijer, Arul Murugan, and Abhishek Nagaraj",
+       "title": "Theorizing with Large Language Models",
+       "venue": "SSRN 4978831",
+       "note": "",
+       "year": 2024,
+       "month": 10,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4978831",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Argues that LLMs can speed up the development, validation and extension of strategic management theory, beyond their current uses in data processing and survey replication. Proposes Generative AI-Based Experimentation (GABE), in which researchers run exploratory in silico experiments with multiple interacting agents and can change the agents' roles, preferences and capabilities or ask them to explain their decisions. Applied to a theory of strategic exploration under uncertainty, the framework replicates results from human-subject experiments at much lower cost and helps clarify boundary conditions and uncover mechanisms."
+      },
+      {
        "anchor": "paper-llm-agents-grounded-in-self-reports-enable-general-purpose-simulation-of-individuals",
        "dataset_anchor": null,
        "canonical": null,
@@ -274,6 +310,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Tests whether LLM agents built from people's own interview and survey answers can predict their attitudes and behavior without training data for each outcome. Builds agents for 1,052 Americans from interviews, structured surveys, or both. On General Social Survey items withheld from the agents, they reach 82 to 86% of participants' own consistency when retested two weeks later, versus 74% for agents given only demographics. The agents also predict personality, economic game behavior and experimental responses, and narrow accuracy gaps across racial and ideological groups."
+      },
+      {
+       "anchor": "paper-your-reviews-replicate-you-llm-based-agents-as-customer-digital-twins-for-conjoint-analysis",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Xuan, Bin, Jungmin Hwang, and Hakyeon Lee",
+       "title": "Your Reviews Replicate You: LLM-Based Agents as Customer Digital Twins for Conjoint Analysis",
+       "venue": "arXiv:2604.22756",
+       "note": "",
+       "year": 2026,
+       "month": 3,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2604.22756",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes LLM-based customer digital twins as virtual respondents in conjoint analysis, to reduce its time, cost and respondent fatigue. Each twin draws on an active Reddit user's review history stored in a vector database and uses retrieval-augmented generation to reason from that user's past preferences when choosing between product profiles from a fractional factorial design. Part-worth utilities are estimated by logistic regression, and the twins predict actual users' preferences with 87.73% accuracy. A computer monitor case study quantifies trade-offs such as panel type versus resolution, consistent with market realities."
       },
       {
        "anchor": "paper-synthetic-consumer-insight-generation-with-large-language-models",
@@ -310,6 +364,42 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Builds a nationally representative synthetic consumer panel for LLM survey respondents from free aggregate census tables, using iterative proportional fitting instead of individual-level microdata. For Switzerland, 10,000 personas built from two Federal Statistical Office tables reproduce population marginals such as the foreign-national share. With semantic similarity rating as the elicitation step, synthetic ratings of 35 landscape concepts track real Swiss raters at a correlation of 0.68, and purchase intent rises with income as expected. Demographic conditioning moves income-driven purchase intent but not aesthetic judgments, and the whole pipeline costs a few dollars to run."
+      },
+      {
+       "anchor": "paper-sedg-a-synthetic-experimental-data-generator-for-llm-based-behavioral-experiments",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Mariappan, Siva Shanmugam, and Ashwin V. Malshe",
+       "title": "SEDG: A Synthetic Experimental Data Generator for LLM-Based Behavioral Experiments",
+       "venue": "SSRN 7067859",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7067859",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces SEDG, a software platform that lets researchers generate synthetic participant responses for behavioral experiments with local and cloud-based LLMs, without handling model selection, API configuration, prompt engineering, persona construction or response parsing themselves. Users specify stimuli and survey questions, choose providers, models and generation parameters, and use predefined, custom or no personas. The platform supports diverse experimental designs and exports structured outputs for analysis, replication and comparison across models and conditions, helping researchers evaluate stimuli and refine instruments before costly human-subject data collection."
+      },
+      {
+       "anchor": "paper-predict-observe-retrain-can-a-language-model-learn-to-pick-a-b-test-winners-from-its-own-feedback-loop",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Clark, Nathan",
+       "title": "Predict, Observe, Retrain: Can a Language Model Learn to Pick A/B Test Winners from Its Own Feedback Loop?",
+       "venue": "SSRN 7323738",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7323738",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether a language model can learn to pick A/B test winners when retrained on each round of revealed outcomes, as in real deployment. On 2,599 Upworthy headline tests split into ten time-ordered rounds, a Qwen2.5-3B model LoRA fine-tuned each round picks the winner of decisive tests 52.8% of the time against a 25.6% random baseline, 15 points above the best non-LLM baseline; zero-shot and few-shot prompting barely beat a tree baseline. Gains arrive with the first feedback round and transfer to Microsoft MIND headlines (Spearman 0.37 vs. 0.04), but the model prunes candidates rather than replacing testing."
       },
       {
        "anchor": "paper-customer-digital-twins-in-the-field-cross-sell-micro-personalization-at-scale",
@@ -441,7 +531,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes Agent4Rec, a recommendation simulator built from LLM-powered generative agents, to address the gap between offline metrics and online performance in recommender systems. Agents have profile modules initialized from MovieLens, Steam and Amazon-Book data, memory modules that log factual and emotional memories with emotion-driven reflection, and action modules for taste- and emotion-driven behavior, and they interact page by page with a collaborative filtering recommender. Evaluations show both alignment and deviation between agents and users' personalized preferences, and the simulator is used to emulate the filter bubble effect and probe causal relationships in recommendation."
       },
       {
        "anchor": "paper-cultural-bias-and-cultural-alignment-of-large-language-models",
@@ -531,7 +621,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Tests whether ChatGPT shows 18 behavioral decision biases common in operations management, running GPT-3.5 and GPT-4 as participants on vignettes from the literature and on variants reframed in inventory and general operations contexts. GPT mirrors human biases in almost half of the experiments and shows a notable level of consistency across contexts and across versions of GPT-3.5. GPT-4 is more accurate on problems with well-defined mathematical solutions but more biased on preference-based problems. Managers may benefit most by deploying GPT in workflows built on established formulas and by investing in higher-performing models."
       },
       {
        "anchor": "paper-large-language-models-that-replace-human-participants-can-harmfully-misportray-and-flatten-identity-groups",
@@ -624,6 +714,24 @@
        "tldr": "Asks whether LLMs can serve as surrogates for human participants in social science research. Measures reasoning depth with the 11-20 money request game across many models. Nearly all advanced approaches fail to reproduce the distribution of human behavior, and the causes of failure vary and are hard to predict, involving input language, assigned roles, and safety safeguards. The results argue for caution, since LLMs rely on statistical patterns in text and lack the embodied experience that shapes human thinking."
       },
       {
+       "anchor": "paper-can-gpt-mimic-human-preferences-an-empirical-and-structural-investigation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Bauer, Kevin, Lena Liebich, and Michael Kosfeld",
+       "title": "Can GPT Mimic Human Preferences? An Empirical and Structural Investigation",
+       "venue": "ECIS 2025 (33rd European Conference on Information Systems), paper ECIS2025-1738",
+       "note": "",
+       "year": 2025,
+       "month": 6,
+       "published": true,
+       "label": null,
+       "url": "https://aisel.aisnet.org/ecis2025/ai_anthro/ai_anthro/4",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether LLMs can simulate human decision-making by having GPT-4 Turbo play a sequential prisoner's dilemma and comparing its behavior with that of human players. GPT cooperates more often than humans and expects more cooperation from them than people show, so its outcomes diverge from observed human patterns. Its choices are not random, however: they fit a formal model of preferences for fairness and efficiency that explains the behavior of most human participants in similar settings. GPT may therefore fall short as a surface-level surrogate while still reflecting the preferences behind human strategic behavior."
+      },
+      {
        "anchor": "paper-a-large-scale-replication-of-scenario-based-experiments-in-psychology-and-management-using-large-language-models",
        "dataset_anchor": null,
        "canonical": null,
@@ -711,7 +819,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Argues, in a position paper, that LLM social simulations should embrace open-ended, free-form responses instead of restricting models to multiple-choice or short-answer formats chosen for ease of scoring. Drawing on survey methodology research and recent NLP work, it contends that open-endedness can improve measurement and design, surface unanticipated views, reduce researcher-imposed directive bias, capture expressiveness and individuality, and aid pretesting. Calls for new practices and evaluation frameworks that use, rather than constrain, the generative diversity of LLMs, building links between NLP and social science."
       },
       {
        "anchor": "paper-evaluating-the-statistical-realism-of-llm-generated-social-science-data",
@@ -730,6 +838,42 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Proposes judging LLM-generated social science data by whether it reproduces statistical patterns at the population level, following survey research principles. Introduces SSDataBench, which tests univariate distributions, bivariate associations, multivariate outcome prediction, life event sequences and their links to covariates on four longitudinal and three cross-sectional datasets across six domains. Under sparse conditioning, current LLMs compress the heterogeneity of real populations into simplified typological structures. Preliminary results suggest that training on domain data can improve realism at the population level."
+      },
+      {
+       "anchor": "paper-the-collapse-of-heterogeneity-in-silicon-philosophers",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Shi, Yuanming, and Andreas Haupt",
+       "title": "The Collapse of Heterogeneity in Silicon Philosophers",
+       "venue": "ACM FAccT 2026: 6280–6304",
+       "note": "",
+       "year": 2026,
+       "month": 6,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3805689.3806760",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Shows that silicon samples, often found to reproduce aggregate human opinion, systematically collapse heterogeneity in the domain of philosophy. Using data on 277 professional philosophers from PhilPeople profiles, seven proprietary and open-source LLMs are tested on replicating individual philosophical positions and preserving cross-question correlation structures. The models substantially over-correlate philosophical judgments, creating artificial consensus across domains, a pattern associated in part with assuming that domain specialists hold highly similar views. Results are checked with DPO fine-tuning and against the full PhilPapers 2020 Survey (N = 1,785)."
+      },
+      {
+       "anchor": "paper-can-llm-agents-simulate-multi-turn-human-behavior-evidence-from-real-online-customer-behavior-data",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Lu, Yuxuan, et al",
+       "title": "Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data",
+       "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers): 43961–43977",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.18653/v1/2026.acl-long.2034",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Evaluates whether LLM agents can reproduce a specific person's step-by-step actions in multi-turn online shopping, going beyond believability ratings by human raters. On real data from 31,865 shopping sessions with 230,965 user actions, prompt-based LLMs (DeepSeek-R1, Llama, Claude) reach only 11.86% accuracy in generating human actions. Fine-tuning Qwen2.5-7B on real click-through data augmented with synthesized reasoning traces raises action generation accuracy to 17.26% and F1 on final purchase prediction to 33.86%, gains of 5.4% and 13.85% over prompt-only baselines. The work provides a benchmark and dataset for behavior simulation."
       },
       {
        "anchor": "paper-digital-twins-are-funhouse-mirrors-five-systematic-distortions",
@@ -801,7 +945,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes that conflicting findings on LLM opinion simulation stem from conflating two tasks: emulation, where models generate individual responses that aggregate into a population distribution, and estimation, where models predict that distribution directly. Across six matched base and post-trained models evaluated on the Pew American Trends Panel, base models are the stronger emulators, producing response distributions closer to human data and better preserving demographic structure. Post-trained models are generally the stronger estimators. Model choice for human simulation should therefore depend on whether the task requires generating text or predicting distributions."
+      },
+      {
+       "anchor": "paper-aligned-but-flattened-analyzing-the-trade-off-between-cultural-alignment-and-diversity-in-llms",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Zhang, Jingshen, Shaoyang Xu, and Wenxuan Zhang",
+       "title": "Aligned but Flattened: Analyzing the Trade-off between Cultural Alignment and Diversity in LLMs",
+       "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026: 8264–8277",
+       "note": "",
+       "year": 2026,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.18653/2026.findings-emnlp.392",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether culturally fine-tuned LLMs perceive distinct cultural nuances or merely memorize dominant cultural values. Proposes an evaluation framework that jointly measures cultural alignment and diversity, and benchmarks six mainstream LLMs on the World Values Survey. Gains in alignment consistently come at the expense of diversity, producing \"cultural flattening\" as models anchor to dominant majorities and converge on a single response pattern. A mechanistic analysis suggests this collapse is more likely a structural consequence of low-rank bias in neural network optimization, pointing to a need for alignment objectives that preserve cross-cultural pluralism."
       },
       {
        "anchor": "paper-the-challenge-of-using-llms-to-simulate-human-behavior-a-causal-inference-perspective",
@@ -822,6 +984,42 @@
        "tldr": "Examines a causal inference problem in using LLMs to simulate human behavior. When simulated subjects are blind to the experimental design, changing the treatment in the prompt also shifts unspecified variables and violates unconfoundedness, producing implausible results in a demand estimation benchmark against a real experiment with 40 products. Controlling for covariates hurts ecological validity, so the authors propose unblinding, which reveals the design to the LLM. Unblinding improves performance across all tested models, with and without reasoning, and complements fine-tuning."
       },
       {
+       "anchor": "paper-testing-theoretical-alignment-in-large-language-models-evidence-from-insurance-choices",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Qiu, Liying, Param Vir Singh, and Kannan Srinivasan",
+       "title": "Testing Theoretical Alignment in Large Language Models: Evidence from Insurance Choices",
+       "venue": "SSRN 4526072",
+       "note": "",
+       "year": 2024,
+       "month": 4,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4526072",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether LLM decisions that resemble human choices reflect coherent use of formal decision theories. Introduces the Theory-Based Chain of Verification (TBCV), which infers parameters such as loss aversion from model choices and checks whether they predict behavior in perturbed scenarios. Applied to GPT-4-turbo on real home insurance choices well explained by Prospect Theory, the model approximates aggregate human patterns, yet 85% of its follow-up decisions violate the parameters implied by its earlier choices. Its behavior is instead highly consistent with Extremeness Aversion, favoring compromise options, suggesting LLMs may follow structured heuristics without internalizing formal economic reasoning."
+      },
+      {
+       "anchor": "paper-llm-agents-do-not-replicate-human-market-traders-evidence-from-experimental-finance",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Henning, Thomas L., et al",
+       "title": "LLM Agents Do Not Replicate Human Market Traders: Evidence From Experimental Finance",
+       "venue": "arXiv:2502.15800",
+       "note": "",
+       "year": 2025,
+       "month": 2,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2502.15800",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests how LLM agents behave in a classic experimental finance design, known for producing bubbles and crashes among humans, in which traders buy and sell a risky asset with a known fundamental value. Runs markets with a single LLM and mixed-model \"battle royale\" markets where several LLMs compete. The agents generally act in a \"textbook-rational\" way, pricing the asset near its fundamental value, with only a muted tendency toward bubbles and less strategy variance than humans. Relying on LLM-only data to replicate human market phenomena is therefore risky, since large emergent bubbles were not robustly reproduced."
+      },
+      {
        "anchor": "paper-how-human-is-the-machine-evidence-from-66-000-conversations-with-large-language-models",
        "dataset_anchor": null,
        "canonical": null,
@@ -837,7 +1035,43 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks whether LLMs used as synthetic consumers emulate well-documented human biases and heuristics. Ten experiments reveal four kinds of deviation from human-like behavior: LLMs sometimes reduce or correct human biases, sometimes amplify them, and sometimes show biases opposite to those found in humans. Their responses to the same or similar prompts are also inconsistent within a model over time, across models, and across independent studies. Such unhuman-like responses are problematic when LLMs are used to mimic or predict consumer behavior, and sources of bias are not necessarily human-centric."
+      },
+      {
+       "anchor": "paper-can-large-language-models-mimic-human-decision-making-behavior-a-study-of-10-experiments-with-human-and-synthetic-participants-on-choice-behavior",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Hallen, Katherine",
+       "title": "Can Large Language Models Mimic Human Decision-Making Behavior? A Study of 10 Experiments with Human and Synthetic Participants on Choice Behavior",
+       "venue": "SSRN 5515103",
+       "note": "",
+       "year": 2025,
+       "month": 9,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5515103",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether LLMs can mimic how the size of a choice set shapes human decisions, testing four hypotheses on stopping, tasting, purchasing and satisfaction. One baseline online experiment with human participants is compared with nine experiments using LLM synthetic participants that vary model architecture and prompting strategy. A roleplay prompt, which frames decisions as a narrative and places the model in a persona, improves its simulation of intuitive, context-sensitive behavior. Extensive fine-tuning for rationality in newer models may suppress the heuristic-driven behavior typical of humans, so prompt design matters and synthetic experiments have limits."
+      },
+      {
+       "anchor": "paper-assessing-the-human-likeness-of-llm-driven-digital-twins-in-simulating-health-care-system-trust",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Wu, Yuzhou, et al",
+       "title": "Assessing the Human-Likeness of LLM-Driven Digital Twins in Simulating Health Care System Trust",
+       "venue": "arXiv:2512.08939",
+       "note": "",
+       "year": 2025,
+       "month": 10,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2512.08939",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Evaluates how well LLM-driven human digital twins simulate distrust in the health care system. Using the Twin-2K-500 dataset, compares simulated and human responses on the Health Care System Distrust Scale at the item, summary-statistic, and demographic-subgroup levels. Simulated responses are significantly more centralized, with lower variance and fewer extreme options (all p<0.001); the twins broadly reproduce age and gender patterns but are less sensitive to differences in education. The results suggest such twins may simulate population trends but need careful calibration and validation before use in inferential analyses or policy simulations."
       },
       {
        "anchor": "paper-this-human-study-did-not-involve-human-subjects-validating-llm-simulations-as-behavioral-evidence",
@@ -858,6 +1092,24 @@
        "tldr": "Asks when LLMs used as simulated participants in social science experiments can support valid inferences about human behavior. Contrasts heuristic approaches, which use prompt engineering or fine tuning to make simulated and human responses interchangeable, with statistical calibration, which combines auxiliary human data with adjustments for gaps between simulated and observed responses. Heuristics suit exploratory work but lack the guarantees confirmatory research needs, while calibration can preserve validity and give more precise estimates at lower cost under explicit assumptions. Both depend on how well LLMs represent the relevant populations."
       },
       {
+       "anchor": "paper-stochastic-parrots-or-singing-in-harmony-testing-five-leading-llms-for-their-ability-to-replicate-a-human-survey-with-synthetic-data",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Miklian, Jason, Kristian Hoelscher, and John E. Katsos",
+       "title": "Stochastic Parrots or Singing in Harmony? Testing Five Leading LLMs for their Ability to Replicate a Human Survey with Synthetic Data",
+       "venue": "arXiv:2603.00059",
+       "note": "",
+       "year": 2026,
+       "month": 2,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2603.00059",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks how well AI-generated synthetic survey data replicate human respondents in organizational research. Compares a survey of 420 Silicon Valley coders and developers with synthetic responses from five leading LLMs. The models produce technically plausible results, but none capture the counterintuitive insights that made the human survey valuable, and their deviations cluster together, leaving the real data as the outlier. The results suggest synthetic responses cannot meaningfully model real social beliefs within organizations and are better used as pre- or post-fieldwork tools for surfacing conventional wisdom, backed by validation protocols and reporting standards."
+      },
+      {
        "anchor": "paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
        "dataset_anchor": null,
        "canonical": null,
@@ -873,7 +1125,79 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces ConsumerSimBench, a benchmark testing whether LLMs can reconstruct the reactions real consumers voice in public discourse, built from 1,553 Chinese social-media topics and 23,122 rule-audited criteria. Splitting each task into auditable yes-no decisions raises three-judge agreement from 65.8% to 92.1%. Across 13 frontier models, the best, Gemini-3.1-Pro, covers only 47.8% of real reaction criteria, and GPT-5.2 and Claude-4.6 trail far behind despite strong technical-benchmark results. A structured reasoning prompt lowers coverage, while a generate-and-reflect multi-agent pipeline raises one model from 32.9% to 37.6% on a subset."
+      },
+      {
+       "anchor": "paper-multilingual-large-language-models-and-cultural-diversity-evidence-from-civic-and-moral-judgments",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Vicario, Eugenio, Ennio Bilancini, and Leonardo Boncinelli",
+       "title": "Multilingual Large Language Models and Cultural Diversity: Evidence from Civic and Moral Judgments",
+       "venue": "SSRN 6633921",
+       "note": "",
+       "year": 2026,
+       "month": 5,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6633921",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether a multilingual LLM preserves cross-national diversity in moral judgments across languages. Compares civic and moral evaluations generated in multiple languages with population data from the World Values Survey and the European Values Study. Linguistic variability does not translate into preserved moral diversity: alignment is highest for WEIRD countries, and differences between WEIRD and non-WEIRD countries are selectively compressed while within-group distances stay largely unchanged. These effects are strongly domain-dependent, suggesting multilingual LLMs reshape moral representations unevenly and that multilingual fluency does not guarantee cultural alignment."
+      },
+      {
+       "anchor": "paper-when-can-digital-personas-reliably-approximate-human-survey-findings",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Jia, Mumin, Yilin Chen, Divya Sharma, and Jairo Diaz-Rodriguez",
+       "title": "When Can Digital Personas Reliably Approximate Human Survey Findings?",
+       "venue": "arXiv:2605.10659",
+       "note": "",
+       "year": 2026,
+       "month": 5,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2605.10659",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks when LLM-powered digital personas can stand in for human survey respondents. Using the LISS panel, builds personas from background variables and pre-2023 survey histories and tests them against the same respondents' held-out later answers, across four persona architectures, three LLMs, and two prediction tasks. Personas improve alignment with human response distributions, especially for stable attributes and values, but remain limited for individual prediction and fail to recover multivariate respondent structure. Retrieval-augmented architectures give the clearest gains, and performance depends more on human response structure than on model choice."
+      },
+      {
+       "anchor": "paper-post-training-makes-large-language-models-less-human-like",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Binz, Marcel, et al",
+       "title": "Post-training makes large language models less human-like",
+       "venue": "arXiv:2605.07632",
+       "note": "",
+       "year": 2026,
+       "month": 5,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2605.07632",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks which LLMs best capture human behavior and why, introducing Psych-201, a dataset for measuring behavioral alignment at scale. Post-training, the stage that turns base models into assistants, consistently reduces alignment with human behavior across model families, sizes, and objectives, and the gap widens in newer generations even as base models improve. Persona induction, which conditions models on participant-specific information, does not improve predictions for individuals. The results suggest that the processes used to make LLMs useful assistants also make them less accurate models of human behavior."
+      },
+      {
+       "anchor": "paper-consumer-preference-transmission-in-agentic-markets",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Kraft, Andreas, and Poet Larsen",
+       "title": "Consumer Preference Transmission in Agentic Markets",
+       "venue": "SSRN 6864181",
+       "note": "",
+       "year": 2026,
+       "month": 6,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6864181",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Studies how consumer preferences and heuristics carry over when AI agents buy on consumers' behalf, separating identifiability of a preference in the prompt from model responsiveness to it. In a conjoint experiment and an incentivized online bookstore task, attribute preferences are reflected in prompts and transmitted to agents. Consumers with high left-digit bias write shorter prompts with less price information, but current LLMs do not meaningfully adjust their own bias in response, pooling consumers toward model-specific priors. A pricing simulation shows these forces change optimal markups and increase X.99 pricing, so agentic markets transform rather than eliminate consumer heterogeneity."
       },
       {
        "anchor": "paper-synthetic-data-and-digital-twins-the-hype-the-facts-the-promise",
@@ -892,6 +1216,96 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Reviews the empirical evidence on synthetic data and digital twins, which simulate human behavior and responses to new scenarios using structured and unstructured data. Finds that, despite some encouraging results, synthetic data currently predict human behavior poorly overall and distort it systematically. Identifies research opportunities in making synthetic data more accurate and useful and in new use cases for digital twins. Argues that researchers and practitioners should calibrate their expectations about the maximum predictivity synthetic data can reach."
+      },
+      {
+       "anchor": "paper-can-silicon-citizens-replace-human-respondents-validating-large-language-models-against-human-choice-and-valuation-data",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Cho, Eunjung, and Juyong Lee",
+       "title": "Can silicon citizens replace human respondents? Validating large language models against human choice and valuation data",
+       "venue": "SSRN 7212319",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7212319",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests, with a pre-specified design, whether LLM-simulated respondents reproduce two Korean stated-preference studies: a conjoint on electric-vehicle battery policy and a contingent-valuation survey on small modular reactors. Seven models were conditioned on real respondent microdata at three persona levels, under contamination controls. All 21 conjoint cells fell short of the reproduction criterion (best part-worth correlation 0.72, below the 0.80 threshold), and mean willingness to pay was partly calibrated in only 9 of 21 cells. Fidelity did not track model capability, failures persisted under English prompts, and current silicon samples are not substitutes for human respondents in preference research."
+      },
+      {
+       "anchor": "paper-completions-not-convictions-can-llm-probabilities-proxy-for-human-beliefs",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Nagel, Stefan, Claire Tseng, and Dacheng Xiu",
+       "title": "Completions, Not Convictions: Can LLM Probabilities Proxy for Human Beliefs?",
+       "venue": "SSRN 7265538",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7265538",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether LLM probabilities can stand in for human beliefs, using prediction markets and analyst earnings forecasts. LLM probabilities deviate systematically from human consensus and respond to tone, anchors, label order, training-corpus exposure, and outcome direction; richer information, demographic aggregation, reasoning instructions, and model scale shift the gap without reliably closing it. Substituting them for analyst beliefs reverses forecast-error-on-revision conclusions: analysts underreact, while the LLM appears to overreact. Such probabilities need model-, prompt-, setting-, and use-specific validation and are not human beliefs by construction."
+      },
+      {
+       "anchor": "paper-multi-dimensional-bias-in-modeling-multi-dimensional-preferences-evaluating-the-ability-of-synthetic-agents-to-replace-human-participants-in-conjoint-experiments",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Hung, Ho Ting, Nachiket Midha, Victor Y. Wu, and Yiwen Zhang",
+       "title": "Multi-dimensional Bias in Modeling Multi-dimensional Preferences: Evaluating the Ability of Synthetic Agents to Replace Human Participants in Conjoint Experiments",
+       "venue": "arXiv:2609.04243",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2609.04243",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether synthetic LLM agents can reproduce the multi-dimensional human preference patterns that conjoint experiments, a popular method in political science, are designed to capture. Replicates published conjoint studies and compares synthetic and original human results on representational correspondence, inferential correspondence, and procedural stability. Results are uneven across these dimensions and across studies, implying that the validity of synthetic participants is claim-dependent and hierarchical. Reproducing a figure or obtaining strong sign agreement indicates similar aggregate outputs but is not enough to support replacing human respondents."
+      },
+      {
+       "anchor": "paper-do-richer-personas-improve-llm-survey-simulation-a-fidelity-paradox",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Gordon, Andrew, et al",
+       "title": "Do Richer Personas Improve LLM Survey Simulation? A Fidelity Paradox",
+       "venue": "SSRN 7306183",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7306183",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether richer persona information makes LLM-simulated respondents more accurate, using a 21-item political and consumer survey of a politically representative US sample (N = 996) and AI-moderated interviews. Individual-level simulation with demographic personas roughly triples distributional error relative to asking for an aggregate distribution, because of variance collapse, largely a reporting artefact. Eliciting a probability distribution per persona improves distributional accuracy by 35 to 48 percent, but even the best pipeline never approaches the sampling-noise floor of two real polls. The results, replicated across two frontier models, support LLM simulation for directional, exploratory work rather than measurement."
+      },
+      {
+       "anchor": "paper-item-mean-surrogates-why-richer-personas-fail-to-deliver-individual-fidelity-in-llms-as-human-surrogates",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Ahn, Daehwan, Chengfeng Mao, and Dokyun Lee",
+       "title": "Item-Mean Surrogates: Why Richer Personas Fail to Deliver Individual Fidelity in LLMs as Human Surrogates",
+       "venue": "arXiv:2608.29455",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2608.29455",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests the premise that richer personas help LLMs predict specific people's answers, using four public datasets. Much of the accuracy reported in surrogate studies comes from predicting item means, while LLM predictions explain little of individuals' deviations from those means. In a test-retest dataset, more than half of the deviation variance persists across occasions, and the person-by-item signal accounts for about 8.5 times as much variance as the person signal, yet the LLM recovers only about a tenth of it. Richer personas, different models, and fine-tuning on human answers still leave most of this signal unrecovered."
       },
       {
        "anchor": "paper-ai-moderated-interviews-for-market-research-and-digital-twins-calibration",
@@ -963,7 +1377,79 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Examines how pricing cues such as just-below pricing and promotional framing influence LLM shopping agents acting as surrogate consumers. Introduces Tool-Lab, an adaptation of information-board process tracing that puts product attributes behind costly tool calls, and traces pre-choice search across eight commercial LLMs from three providers. Pricing cues rarely mislead when information is free, but with acquisition costs and a vague goal prompt, agents omit attributes needed to compute unit price and make suboptimal, human-like choices. The findings indicate that these heuristics are governed by storefront information architecture, not necessarily by immutable LLM flaws."
+      },
+      {
+       "anchor": "paper-the-illusion-and-epistemic-risks-of-llm-as-human-surrogates",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Lee, Dokyun, Chengfeng Mao, and Daehwan Ahn",
+       "title": "The Illusion and Epistemic Risks of LLM-as-Human-Surrogates",
+       "venue": "SSRN 7448978",
+       "note": "",
+       "year": 2026,
+       "month": 9,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7448978",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Examines the epistemic and structural challenges of using LLM-based digital twins as substitutes for human participants in social science, market research, and policy analysis. Also questions the weaker claim that such twins can help explore behavior for new people or tasks where human data are thin. Characterizes digital twins by target and modeling approach, and places LLM-based human surrogates within that framework. Identifies validation and transportability as the central problems: checking surrogate outputs requires the human evidence they are meant to replace, and success in one setting does not establish validity for new populations, tasks, or contexts."
+      },
+      {
+       "anchor": "paper-moral-inflation-in-synthetic-investors-when-llm-personas-replace-heterogeneity-with-normative-archetypes",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Jeon, Seungho, H. Steve Leslie, and Hrishikesh Desai",
+       "title": "Moral Inflation in Synthetic Investors: When LLM Personas Replace Heterogeneity with Normative Archetypes",
+       "venue": "SSRN 7484116",
+       "note": "",
+       "year": 2026,
+       "month": 9,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7484116",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether persona-conditioned LLMs that stand in for investors drift toward norm-consistent archetypes when choices carry clear moral prescriptions, using Islamic finance as the setting. Seven LLMs generated 176,229 cleaned responses, benchmarked against 31 human participants on the same eleven-item instrument. Mean alignment is high (r=0.854), but average Moral Inflation is 0.53 Likert points, AI response variance is roughly half the human variance, and religion effects are sharply amplified. The models move simulated people toward an idealized normative archetype, a problem the paper argues extends to any behavioral-finance setting where models can infer how a responsible investor should act."
+      },
+      {
+       "anchor": "paper-accurate-markets-wrong-consumers-market-reconstruction-and-individual-targeting-with-llm-based-digital-twins",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Par, Alp",
+       "title": "Accurate Markets, Wrong Consumers? Market Reconstruction and Individual Targeting with LLM-Based Digital Twins",
+       "venue": "SSRN 7529578",
+       "note": "",
+       "year": 2026,
+       "month": 9,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7529578",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Distinguishes market-level validity from individual targeting validity for LLM-based consumer digital twins, using Twin-2K-500 data on 2,058 consumers, 40 products, and 11 price levels. The best GPT-4.1 configuration correlates with human stated demand at r = .924 across 440 product-price conditions, yet reaches a conditional targeting AUC of only .516 within identical offers. A nine-configuration ensemble improves this to .554 but stays below conventional supervised models, and about 100 labeled consumers suffice to match it on average. Synthetic consumers can reconstruct markets without being valid twins of individuals, which motivates decision-specific validation."
+      },
+      {
+       "anchor": "paper-predicting-sustainable-consumption-behavior-under-incomplete-information-comparing-machine-learning-and-a-fine-tuned-large-language-model",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Syed, Shayaan, et al",
+       "title": "Predicting Sustainable Consumption Behavior under Incomplete Information: Comparing Machine Learning and a Fine-Tuned Large Language Model",
+       "venue": "SSRN 7583827",
+       "note": "",
+       "year": 2026,
+       "month": 10,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7583827",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Compares tabular machine learning with a fine-tuned LLM for predicting self-reported sustainable consumption behavior as predictor information goes missing, using 1,260 observations from six food and clothing surveys. ExtraTrees performed best among fourteen regression algorithms (test MAE = 0.3015, R2 = 0.6873), while a QLoRA-fine-tuned Qwen2.5-3B-Instruct reached MAE = 0.3319 and R2 = 0.5545 without imposed missingness. ExtraTrees stayed more accurate up to 40% missingness, but at 60% the LLM had lower MAE (0.3891 versus 0.4285). Missingness-trained LLMs may therefore add complementary value under severe information loss."
       },
       {
        "anchor": "paper-decision-models-as-scalable-economic-surrogates-that-capture-human-variation",
@@ -999,7 +1485,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Reviews over 100 studies on how well AI simulates human behavior. Accuracy falls with specificity: simulations often get the direction and ranking of well-documented effects right but are far less reliable for effect sizes, response distributions, subgroup differences, and individual choices. Accuracy sometimes transfers within familiar task families, but evidence beyond them is scarce and mostly negative, consistent with simulations drawing on a reduced-form account of what has been written about people rather than a structural model of behavior. Discusses adding behavioral theory, training on closely similar settings, and correcting error with nearby human data."
       },
       {
        "anchor": "paper-answering-the-persona-not-the-person-over-determination-in-the-construction-of-synthetic-respondents",
@@ -1017,7 +1503,43 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Examines why persona-prompted LLM respondents can look accurate in aggregate yet track individuals poorly, building 14,000 synthetic respondents from European Social Survey participants in 28 countries. Answers from Gemini 2.5 Flash and GPT-5-mini correlate more with each profile's estimated human conditional mean (0.59 and 0.55, versus 0.44 for humans) than with the matched individual (0.28 and 0.26). Persona attributes explain far more synthetic than human variance, a pattern termed over-determination. Synthetic respondents may support pretesting and broad segment comparisons, but not individual digital twins or within-segment analysis."
+      },
+      {
+       "anchor": "paper-ai-human-hybrid-conversations-can-ai-agents-improve-discourse-quality",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Chakraborty, Ishita, Xingjian You, and Shrabastee Banerjee",
+       "title": "AI-human hybrid conversations: Can AI Agents Improve Discourse Quality?",
+       "venue": "arXiv:2611.33459",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2611.33459",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether AI agents can improve human discussions by acting as catalysts for interaction. Simulations grounded in Reddit discussions across four domains find AI-generated conversations more positive and less toxic than human ones but substantially less semantically diverse, with persona conditioning narrowing the gap. A pre-registered experiment with 221 participants across nine threads finds that AI participation increases responsiveness, reduces unanswered contributions, and broadens the ideas humans express. The value of hybrid conversations may thus lie in stimulating more responsive and diverse human interaction, not only in the content AI agents generate."
+      },
+      {
+       "anchor": "paper-do-ai-shopping-advisors-respond-to-price-presentation-as-people-do-a-preregistered-audit-with-a-human-benchmark",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Thelen, Claudius",
+       "title": "Do AI Shopping Advisors Respond to Price Presentation as People Do? A Preregistered Audit with a Human Benchmark",
+       "venue": "SSRN 7701758",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7701758",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether language model purchase advice responds to how a price is written, as people do. A preregistered audit covers four models on 424 frozen prompts spanning six presentation effects, and a second study shows the same offers to 1,601 UK adults. Pooled across models and offers, no registered test reached significance in the predicted direction, though the three commercial models rated several unconventional price forms lower and the open-weights model moved the other way. All models used a much narrower rating range than people, and the AI advisor may act less like one buyer than several."
       },
       {
        "anchor": "paper-measuring-the-digital-twin-separating-individuation-from-population-regularity-in-llm-survey-twins",
@@ -1035,7 +1557,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "No public copy yet; this summary follows the title and how Netzer and Sambandam (2026) cite the paper. Separates two sources of accuracy in LLM survey twins: population regularity, which a model can predict without knowing the person, and individuation, the person-specific information a twin captures. A modal-answer predictor that gives everyone the most common option already scores well on multiple-choice items. A wrong-person test rebuilds each twin from another respondent's record, so the gap between the correct-person and wrong-person twins measures what the twin learns about the individual."
       }
      ]
     },
@@ -1059,7 +1581,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks whether large language models fine-tuned to hold particular human values can predict people's opinions and behaviors, as a cheaper alternative to large surveys such as the European Social Survey. Introduces the Value Injection Method (VIM), which injects target value distributions into LLMs through two fine-tuning approaches, argument generation and question answering. Across experiments on four tasks, value-injected models substantially outperform the baselines. The results suggest that opinions and behaviors can be better predicted with value-injected LLMs than with baseline approaches."
+      },
+      {
+       "anchor": "paper-community-cross-instruct-unsupervised-instruction-generation-for-aligning-large-language-models-to-online-communities",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "He, Zihao, et al",
+       "title": "Community-Cross-Instruct: Unsupervised Instruction Generation for Aligning Large Language Models to Online Communities",
+       "venue": "EMNLP 2024: 17001–17019",
+       "note": "",
+       "year": 2024,
+       "month": 11,
+       "published": true,
+       "label": "mlnlp",
+       "url": "https://doi.org/10.18653/v1/2024.emnlp-main.945",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces an unsupervised framework for aligning LLMs with online communities so that the models can stand in for those communities in surveys, which are slow, costly, and prone to bias. Given a community's discussion corpus, an advanced LLM automatically generates instruction-output pairs that are used to fine-tune a foundation model and to evaluate its alignment with the community. Applied to political and diet communities on Reddit, the method represents them accurately. Unlike prior methods, it needs no human-written instructions, which supports scalability and low-cost automated surveying across domains."
       },
       {
        "anchor": "paper-a-foundation-model-to-predict-and-capture-human-cognition",
@@ -1080,6 +1620,42 @@
        "tldr": "Introduces Centaur, a model built by fine-tuning a language model on Psych-101, a dataset of behavior recorded trial by trial from more than 60,000 participants making over 10,000,000 choices in 160 experiments. Centaur can simulate any experiment described in natural language. It predicts the behavior of unseen participants better than existing cognitive models and generalizes to new cover stories, modified task structures, and new domains. After fine-tuning, its internal representations become aligned with human neural activity."
       },
       {
+       "anchor": "paper-you-are-what-you-bought-generating-customer-personas-for-e-commerce-applications",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Shi, Yimin, et al",
+       "title": "You Are What You Bought: Generating Customer Personas for E-commerce Applications",
+       "venue": "Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval: 1810–1819",
+       "note": "",
+       "year": 2025,
+       "month": 7,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3726302.3730118",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes customer personas, readable labels such as Busy Parents or Bargain Hunters condensed from purchase histories, as an explicit alternative to opaque embeddings in e-commerce. The GPLR method uses pre-trained LLMs with few-shot learning to assign personas to a fraction of customers and a random walk to predict them for the rest; an approximation, RevAff, bounds the error while reducing time complexity. Tested on recommendation and customer segmentation with three real-world datasets, persona representations improve a state-of-the-art graph convolution recommender by up to 12% in NDCG@K and F1-Score@K."
+      },
+      {
+       "anchor": "paper-valid-inference-with-imperfect-synthetic-data",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Byun, Yewon, et al",
+       "title": "Valid Inference with Imperfect Synthetic Data",
+       "venue": "Advances in Neural Information Processing Systems 38 (NeurIPS 2025): 180313–180352",
+       "note": "",
+       "year": 2025,
+       "month": 12,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.52202/085713-5424",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks how researchers can combine LLM-generated synthetic samples, such as simulated survey responses, with real data and still draw statistically valid conclusions. Introduces an estimator based on the generalized method of moments that needs no hyperparameters and comes with strong theoretical guarantees. Interactions between the moment residuals of synthetic and real data, when they predict each other, can greatly improve estimates of the target parameter. Experiments on computational social science tasks show large empirical gains in finite samples."
+      },
+      {
        "anchor": "paper-large-language-models-for-market-research-a-data-augmentation-approach",
        "dataset_anchor": null,
        "canonical": null,
@@ -1098,6 +1674,24 @@
        "tldr": "Asks how data generated by LLMs can support conjoint analysis, given that substituting it for human responses introduces bias. Proposes a statistical data augmentation approach that combines LLM data with real data, yielding asymptotically valid estimators and a finite sample error bound. In a study of COVID-19 vaccine preferences, it reduces estimation error and saves 24.9% to 79.8% of data and costs, while naive substitution saves none. A second study on sports car choices supports the results."
       },
       {
+       "anchor": "paper-should-you-use-llms-to-simulate-opinions-quality-checks-for-early-stage-deliberation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Neumann, Terrence, Maria De-Arteaga, and Sina Fazelpour",
+       "title": "Should You Use LLMs to Simulate Opinions? Quality Checks for Early-Stage Deliberation",
+       "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 40(46): 39070–39079",
+       "note": "",
+       "year": 2026,
+       "month": 3,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1609/aaai.v40i46.41254",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes a low-cost quality check for deciding, without large-scale human data, whether LLM-simulated opinions on Likert-scale tasks are viable. The assessment has two tests: logical consistency and alignment with stakeholder expectations. Applied to opinion simulation for AI-assisted content moderation and fact-checking, it evaluates nine LLMs with backstory prompting, fine-tuning, and in-context learning, and none of the models or methods passes the full assessment. The authors discuss risk management implications and release TopicMisinfo, a benchmark of paired human and LLM annotations."
+      },
+      {
        "anchor": "paper-humanllm-towards-personalized-understanding-and-simulation-of-human-nature",
        "dataset_anchor": null,
        "canonical": null,
@@ -1113,7 +1707,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Posits that LLMs often simulate individuals poorly because pretraining on uncontextualized web data misses the situated context of a person's decisions and thoughts over time. Introduces HumanLLM, a foundation model fine-tuned on the Cognitive Genome Dataset, which distills profiles, behaviors, and thinking patterns from over 5.5 million user logs drawn from Reddit, Twitter, Blogger, and Amazon. Compared with base models, HumanLLM better predicts user actions and inner thoughts, mimics writing styles and preferences more accurately, and generates more authentic user profiles. It also shows significant gains on out-of-domain social intelligence benchmarks."
       },
       {
        "anchor": "paper-generative-augmented-inference",
@@ -1149,7 +1743,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Argues that evaluating demographic-aligned LLMs only on marginal response distributions may overlook the latent structure that characterizes real populations. Proposes a framework that also checks multivariate correlation patterns between survey items, and applies it to persona prompting and demographic fine-tuning against World Values Survey responses. Fine-tuning better approximates marginal distributions, while persona prompting reproduces the correlation structure marginally better, yet neither matches human correlation patterns. The authors conclude that representativeness is a distinct aspect of value alignment and that marginal-only evaluation can mask structural failures."
       },
       {
        "anchor": "paper-adaptive-querying-with-ai-persona-priors",
@@ -1167,7 +1761,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Studies how to learn user-dependent quantities, such as responses to held-out items and psychometric indicators, from a small number of adaptive queries. Classical Bayesian design and computerized adaptive testing rely on restrictive parametric assumptions or costly posterior approximations. The paper instead represents each user as membership in a finite dictionary of AI personas, each giving LLM-produced response distributions, which yields closed-form posterior updates and scalable sequential item selection. On synthetic data and WorldValuesBench, persona-based posteriors give accurate probabilistic predictions and an interpretable adaptive elicitation pipeline."
       },
       {
        "anchor": "paper-reducing-disparity-between-llms-and-humans-optimal-llm-sample-calibration",
@@ -1188,6 +1782,24 @@
        "tldr": "Addresses how to combine noisy LLM measurements of preferences and opinions that shift with the prompt, persona and model checkpoint. Proposes Human Mimicry Calibration (HuMCal), a post hoc method that learns credibility weights over elicitation variants from aggregate human benchmarks alone and does at least as well as any fixed weighting rule on the calibration data. In a market structure study with US bank card transactions and a public opinion study with Pew data, HuMCal improves alignment with human benchmarks and mostly beats heuristic baselines out of sample."
       },
       {
+       "anchor": "paper-when-persona-simulations-are-informative-graph-structured-signals-for-pluralistic-opinion-sensing",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "An, Taehyeon, Jaehyeong Park, and Donghyuk Shin",
+       "title": "When Persona Simulations Are Informative: Graph-Structured Signals for Pluralistic Opinion Sensing",
+       "venue": "CIKM 2026: 6856–6859",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3799682.3840062",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks when variation across persona-conditioned LLM survey responses reflects systematic persona conditioning rather than model priors or sampling noise. Introduces Persona-Conditioned Informativeness (PCI), an unsupervised metric that treats personas as a similarity graph and uses Local Moran's I to measure whether similar personas shift their responses in the same direction, then selects compact persona subsets. On the 57-item Portrait Values Questionnaire-Revised, confirmatory factor analysis shows that a PCI-selected 10% subset recovers the latent value structure substantially better than selection by response stability or at random. The findings support PCI as an internal diagnostic for screening synthetic respondents."
+      },
+      {
        "anchor": "paper-explaining-large-language-models-decisions-using-shapley-values",
        "dataset_anchor": null,
        "canonical": null,
@@ -1203,7 +1815,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Shows that LLMs simulating choice-experiment respondents react to exact prompt tokens: invisible characters, blank lines, or minor wording changes can shift or reverse choice probabilities. Introduces a Shapley value audit that divides a model's choice response among pieces of the prompt. Across four open-weight models and three product categories, wording and formatting edits could rival a substantive price change, and product attributes consistently received a minority of word-level credit. Even a bare consumer persona shifted choice probabilities, so the audit aims to separate what a simulated respondent prefers from how the question was asked."
       },
       {
        "anchor": "paper-modeling-story-expectations-a-generative-framework-using-llms",
@@ -1221,7 +1833,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Develops a framework that uses LLMs to approximate consumers' expectations about what will happen next in a story. A pre-trained LLM generates multiple imagined continuations, from which interpretable, theory-motivated features such as emotion and narrative path are extracted. Two validation procedures compare LLM-derived expectations with human-reported beliefs and with actual story outcomes; using lab survey data and observational data from an online reading platform, the expectations correlate with both along all features studied. In both settings, forward-looking expectations are associated with reader engagement beyond features of the content already consumed."
       },
       {
        "anchor": "paper-how-many-human-survey-respondents-is-a-large-language-model-worth-an-uncertainty-quantification-perspective",
@@ -1239,7 +1851,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Develops a framework that turns LLM-simulated survey responses into confidence sets for population parameters of human responses, accounting for misalignment between the LLM and the human population. The key choice is the number of simulated responses: too many give overly narrow sets with poor coverage, while too few give wide, uninformative ones. A data-driven method selects this sample size adaptively to reach nominal average-case coverage, and the selected size reflects the effective human population size the LLM can represent. Experiments on real survey datasets show heterogeneous simulation fidelity across LLMs and domains."
       },
       {
        "anchor": "paper-llms-reproduce-human-purchase-intent-via-semantic-similarity-elicitation-of-likert-ratings",
@@ -1275,7 +1887,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes model belief, a measure built from an LLM's token-level probabilities that captures its belief distribution over choice alternatives in a single run, instead of treating each sampled output as one data point. Model belief is proved asymptotically equivalent to the mean of model choices but has lower variance and faster convergence. In a demand estimation study where an LLM simulates consumer responses to prices, model belief explains and predicts ground-truth model choice better than model choice itself with limited runs, and cuts the computation needed for accurate estimates by roughly a factor of 20."
       },
       {
        "anchor": "paper-model-free-assessment-of-simulator-fidelity-via-quantile-curves",
@@ -1293,7 +1905,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Addresses how to measure the sim-to-real gap of generative AI simulators when, in each scenario such as a survey question, real and simulated systems are seen only through finite samples. The method builds confidence sets for the latent population parameters, derives a robust proxy for their discrepancy, and estimates the quantile function of this proxy as a distribution-level risk profile of the simulator. This profile supports inference in new scenarios, risk measures such as CVaR, and comparisons across simulators. An application evaluates how well four major LLMs align with human populations on WorldValueBench."
       },
       {
        "anchor": "paper-improving-behavioral-alignment-in-llm-social-simulations-via-context-formation-and-navigation",
@@ -1311,7 +1923,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes a two-stage framework to bring LLM simulations closer to human decisions in complex settings where participants must anticipate others' actions and form beliefs from observed behavior. Context formation specifies the experimental design so the model represents the task accurately, and context navigation guides reasoning within that representation. The framework is tested by replicating a sequential purchasing game with quality signaling and extending to a crowdfunding game and a demand-estimation task, using GPT-4o, GPT-5, Claude-4.0-Sonnet-Thinking, and DeepSeek-R1. Complex decision environments require both stages to match human benchmarks, whereas demand estimation needs only context formation."
       },
       {
        "anchor": "paper-synthetic-but-not-infinite-how-much-llm-generated-data-to-use-in-market-research",
@@ -1329,7 +1941,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks how much LLM-generated synthetic data market researchers should use, and how that amount should differ across population segments such as younger and older respondents, instead of tuning it by ad hoc experimentation. Analyzes a logit choice model that combines real and synthetic data and establishes a finite-sample bound on the estimation error of the hybrid estimator. Derives a closed-form expression for segment-specific synthetic data proportions that minimizes this bound. Tests on synthetic data and a real-world vaccine preference dataset suggest the expression works as a practical rule of thumb."
       },
       {
        "anchor": "paper-llm-saa-llm-persona-generated-distributions-for-decision-making",
@@ -1422,6 +2034,42 @@
        "tldr": "Proposes a demand simulator based on LLMs to support pricing for products described by text and images. Customers are modeled as a mixture of personas; for each persona, product and candidate price, an LLM estimates a purchase probability, and calibrated weights combine these into a distribution of aggregate demand. Prices can then be compared by expected revenue or by criteria that account for risk, such as conditional value at risk. On an online H&M fashion dataset, the calibrated simulator achieves the best overall predictive performance among the models considered."
       },
       {
+       "anchor": "paper-valid-inference-with-synthetic-data-via-task-exchangeability",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Tan, Lezhi, and Tijana Zrnic",
+       "title": "Valid Inference with Synthetic Data via Task Exchangeability",
+       "venue": "arXiv:2606.13629",
+       "note": "",
+       "year": 2026,
+       "month": 6,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2606.13629",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes statistical principles for drawing provably valid conclusions from synthetic data, such as LLM silicon samples or LLM-as-a-judge outputs, which can be biased, noisy, and misspecified. The central condition, task exchangeability, requires that researchers can identify historical tasks with real data that are exchangeable with the current task in a suitable mathematical sense. The paper develops inference methods under this condition, with extensions that keep guarantees beyond exchangeability, and applies them to public opinion surveys with silicon samples and to AI evaluation with autoraters."
+      },
+      {
+       "anchor": "paper-where-synthetic-respondents-fail-diagnosing-local-validity-in-llm-augmented-preference-measurement",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Leng, Yan",
+       "title": "Where Synthetic Respondents Fail: Diagnosing Local Validity in LLM-Augmented Preference Measurement",
+       "venue": "SSRN 6835019",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6835019",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Argues that synthetic-respondent validity should be judged per measurement cell (such as a survey item or brand-attribute pair), since strong average agreement with humans can hide sharp local failures. Develops PRISM, which scores each cell by how far a meaning-preserving paraphrase moves an open-weight model along its recovered preference direction. Across surveys, conjoints, and ratings, PRISM ranks cells by human-LLM divergence when preferences rest on numeric or rating attributes (Spearman rho = 0.67 on Twin-2K-500 items) and returns a null for brand liking. The result is a pre-field map of which cells to trust, verify, or measure with humans."
+      },
+      {
        "anchor": "paper-learning-a-size-weight-frontier-for-synthetic-augmented-inference",
        "dataset_anchor": null,
        "canonical": null,
@@ -1437,7 +2085,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Develops a framework for synthetic-augmented inference across a population of related tasks, since naively treating synthetic samples as real data can bias inference. Augmentation is described by the number of synthetic observations and their weight, and a size-weight frontier gives, for each weight, the largest synthetic sample size at which all smaller sizes reach target task-marginal coverage. The frontier is estimated from historical tasks, with a finite-sample coverage guarantee for all configurations on or below it. When LLM responses augment opinion survey data, the procedure achieves target coverage and substantially narrows confidence intervals."
+      },
+      {
+       "anchor": "paper-enhancing-consumer-behavior-prediction-with-llm-generated-data-a-signal-combination-approach",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Lee, Jae Joon",
+       "title": "Enhancing Consumer behavior Prediction with LLM-generated Data: A Signal Combination Approach",
+       "venue": "SSRN 7362741",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7362741",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes treating LLM responses as noisy signals to combine with real human outcome data through supervised learning, rather than as direct substitutes for human data. A formal framework explains when this works and yields five testable implications, all supported. Using willingness-to-accept data from a social media discontinuation experiment with GPT-3.5 and GPT-4.1, the method reduces prediction error by 66 to 86% relative to naive substitution and 59 to 72% relative to single-signal linear correction. GPT-4.1, a far worse direct predictor than GPT-3.5, reaches nearly identical final prediction quality, so recoverable information content, not AI accuracy, is what matters."
       },
       {
        "anchor": "paper-distributionally-robust-llm-augmentation-of-discrete-choice-models",
@@ -1473,7 +2139,43 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Argues that simulated survey respondents should answer whole questionnaires coherently, not just match response distributions for isolated items. Proposes FR-LLM, which fine-tunes a marginal model for each item's distribution and a respondent-level autoregressive model for dependencies across answers, then uses Marginal-Constrained Joint Projection to make the joint distribution satisfy the learned item marginals. On two real-world social survey datasets, FR-LLM better reproduces multi-question response patterns, keeps competitive single-item accuracy, and generalizes better to unseen populations and questions. In a small commercial survey used for pricing and stocking decisions, it achieves the highest realized profit."
+      },
+      {
+       "anchor": "paper-optimal-sample-allocation-in-human-digital-twin-experiments",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Perkowski, Patryk",
+       "title": "Optimal Sample Allocation in Human-digital Twin Experiments",
+       "venue": "SSRN 7511578",
+       "note": "",
+       "year": 2026,
+       "month": 9,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7511578",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Studies how to split human observations in human-digital twin experiments between building the pre-treatment sample of digital twins and validating twin treatment effects post-treatment. Proposes practical allocation rules that minimize sampling variability in the human-corrected treatment effect estimate. More observations go to the twin sample when the covariance-adjusted variability of simulated effects is larger or an extra twin is cheap, and more to validation when human-twin prediction errors are noisier or human outcomes are cheaper to collect. The same logic extends to unequal validation costs, multiple arms and outcomes, and attrition."
+      },
+      {
+       "anchor": "paper-when-can-llm-digital-twins-reduce-human-measurement-from-behavioral-fidelity-to-statistical-substitutability",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Wang, Steven, Kyle Hunt, Shaojie Tang, and Kenneth Joseph",
+       "title": "When Can LLM Digital Twins Reduce Human Measurement? From Behavioral Fidelity to Statistical Substitutability",
+       "venue": "arXiv:2609.07987",
+       "note": "",
+       "year": 2026,
+       "month": 9,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2609.07987",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces statistical substitutability, a criterion for whether digital twin predictions can reduce human measurement for a given estimand while preserving valid inference. A framework grounded in mixed-subject and prediction-powered inference evaluates it on aggregate fidelity, paired respondent-level signal, finite-sample human-label recovery, and stability across populations. In two evaluations spanning behavioral experiments, twins reproduce average human effects but say little about which individuals differ from those averages, and newer models or richer respondent information do not reliably yield human-data savings. The authors conclude that behavioral fidelity is neither necessary nor sufficient for statistical substitutability."
       },
       {
        "anchor": "paper-bias-geometry-and-the-value-of-auxiliary-data",
@@ -1491,7 +2193,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Studies how auxiliary data, including possibly biased LLM-generated responses, can lower the sampling cost of estimating a primary linear response model to high accuracy. Shows that a policy fixing in advance how many observations to take from each source at each design point is asymptotically optimal, even against adaptive policies. Depending on costs, noise levels, and the geometry of response and bias features, auxiliary data may be worthless, partially valuable, or a full replacement for primary data. Two retrospective case studies indicate potential cost reductions of 74% and 32% when an LLM response costs 1% of a human response."
+      },
+      {
+       "anchor": "paper-training-decision-models-for-simulating-human-respondents",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Wadi, Davood, and Yu Ma",
+       "title": "Training decision models for simulating human respondents",
+       "venue": "arXiv:2611.31613",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2611.31613",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Addresses the bias that synthetic choice data from off-the-shelf generative LLMs introduce into econometric inference, which neither proprietary models nor higher reasoning effort reliably reduces. Trains decision models for silicon sampling on historical respondent-level choice microdata by conditional maximum likelihood, before inference and without target-study data. Across three model scales, training on two discrete choice experiments lowers treatment-effect error by 22% to 89% on four held-out studies in new domains and response formats, and a small choice-trained model outperforms a much larger off-the-shelf model on three of them. Training on single studies, however, can worsen treatment-effect error."
       }
      ]
     },
@@ -1590,6 +2310,24 @@
        "tldr": "Introduces Centaur, a model built by fine-tuning a language model on Psych-101, a dataset of behavior recorded trial by trial from more than 60,000 participants making over 10,000,000 choices in 160 experiments. Centaur can simulate any experiment described in natural language. It predicts the behavior of unseen participants better than existing cognitive models and generalizes to new cover stories, modified task structures, and new domains. After fine-tuning, its internal representations become aligned with human neural activity."
       },
       {
+       "anchor": "paper-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation",
+       "dataset_anchor": "dataset-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation",
+       "canonical": null,
+       "authors": "Li, Rui, et al",
+       "title": "How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation",
+       "venue": "Findings of ACL 2025: 15738–15763",
+       "note": "",
+       "year": 2025,
+       "month": 7,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.18653/v1/2025.findings-acl.813",
+       "data_url": "https://github.com/O-L1RU1/BehaviorChain",
+       "data_desc": "15,846 behaviors across 1,001 personas (synthetic, derived from literary works) with profile and history metadata.",
+       "dataset": true,
+       "tldr": "Asks how well LLMs can act as human digital twins by simulating continuous human behavior, which evaluations focused on dialogue simulation overlook. Introduces BehaviorChain, a benchmark of persona-based behavior chains with 15,846 distinct behaviors across 1,001 personas, each with detailed history and profile metadata. Models receive persona metadata and iteratively infer contextually appropriate behaviors within dynamic scenarios. Even state-of-the-art models struggle to simulate continuous human behavior accurately."
+      },
+      {
        "anchor": "paper-database-report-twin-2k-500-a-data-set-for-building-digital-twins-of-over-2-000-people-based-on-their-answers-to-over-500-questions",
        "dataset_anchor": "dataset-twin-2k-500",
        "canonical": null,
@@ -1623,7 +2361,7 @@
        "data_url": "https://github.com/PiLab-ZJU/AlignSurvey",
        "data_desc": "Social Foundation Corpus (44K+ interview dialogues, 400K+ survey records) plus full-pipeline survey datasets for four survey-simulation tasks.",
        "dataset": true,
-       "tldr": null
+       "tldr": "Introduces AlignSurvey, a benchmark that uses LLMs to replicate and evaluate the full social survey pipeline rather than only structured questions. It defines four tasks matching survey stages (social role modeling, semi-structured interview modeling, attitude stance modeling, and survey response modeling), with metrics for fidelity, consistency, and fairness at individual and group levels. The data include a cross-national corpus of 44K+ interview dialogues and 400K+ survey records, an expert-annotated set, and two nationally representative surveys. The authors also release SurveyLM, open-source LLMs fine-tuned in two stages, as reference models."
       },
       {
        "anchor": "paper-simbench-benchmarking-the-ability-of-large-language-models-to-simulate-human-behaviors",
@@ -1644,6 +2382,42 @@
        "tldr": "Introduces SimBench, a standardized benchmark of how faithfully LLMs simulate human behavior, unifying 20 datasets from moral decisions to economic choice drawn from a large global participant pool. The best current models score 40.80 out of 100. Performance grows log-linearly with model size but not with more inference compute, and instruction tuning helps on consensus questions while hurting on questions with diverse answers. Models struggle to simulate specific demographic groups, and simulation ability correlates most with knowledge-intensive reasoning (r = 0.939 with MMLU-Pro)."
       },
       {
+       "anchor": "paper-opera-a-dataset-of-observation-persona-rationale-and-action-for-evaluating-llms-on-human-online-shopping-behavior-simulation",
+       "dataset_anchor": "dataset-opera-a-dataset-of-observation-persona-rationale-and-action-for-evaluating-llms-on-human-online-shopping-behavior-simulation",
+       "canonical": null,
+       "authors": "Wang, Ziyi, et al",
+       "title": "OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation",
+       "venue": "ACL 2026 (Volume 1: Long Papers): 43942–43960",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": true,
+       "label": "mlnlp",
+       "url": "https://doi.org/10.18653/v1/2026.acl-long.2033",
+       "data_url": "https://huggingface.co/datasets/NEU-HAI/OPeRA",
+       "data_desc": "Human online-shopping sessions: 51 users, 692 sessions, 28,904 action-observation pairs with personas and 604 self-reported rationales (human data).",
+       "dataset": true,
+       "tldr": "Asks whether LLMs can predict the next web action of a specific user. Introduces OPeRA, a public dataset collected from real participants during online shopping sessions through an online questionnaire and a custom browser plugin, capturing user personas, browser observations, fine-grained web actions, and self-reported just-in-time rationales. The dataset supports a benchmark of how well current LLMs predict a given user's next action and rationale from a persona and a history of observations, actions, and rationales. It is meant to support future work on LLM agents that act as personalized digital twins."
+      },
+      {
+       "anchor": "paper-twinvoice-a-multi-dimensional-benchmark-towards-digital-twins-via-llm-persona-simulation",
+       "dataset_anchor": "dataset-twinvoice-a-multi-dimensional-benchmark-towards-digital-twins-via-llm-persona-simulation",
+       "canonical": null,
+       "authors": "Du, Bangde, et al",
+       "title": "TwinVoice: A Multi-dimensional Benchmark Towards Digital Twins via LLM Persona Simulation",
+       "venue": "Findings of the Association for Computational Linguistics: ACL 2026: 19604–19628",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.18653/v1/2026.findings-acl.981",
+       "data_url": "https://huggingface.co/datasets/bangdedadi/TwinVoice",
+       "data_desc": "Persona-simulation benchmark of 5,687 instances (2,000 social, 2,500 interpersonal, 1,187 narrative).",
+       "dataset": true,
+       "tldr": "Introduces TwinVoice, a benchmark for evaluating how well LLMs simulate individual personas in real-world contexts, in response to evaluations that rely on synthetic dialogues and lack fine-grained analysis. It covers three dimensions: Social Persona (public social interactions), Interpersonal Persona (private dialogues), and Narrative Persona (role-based expression). Evaluation is split into six capabilities: opinion consistency, memory recall, logical reasoning, lexical fidelity, persona tone, and syntactic style. Advanced models reach moderate accuracy in persona simulation but still fall short on syntactic style and memory recall."
+      },
+      {
        "anchor": "dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
        "dataset_anchor": "dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
        "canonical": "paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
@@ -1659,7 +2433,25 @@
        "data_url": "https://huggingface.co/datasets/wty500/ConsumerSimBench",
        "data_desc": "ConsumerSimBench: 1,553 Chinese social-media topics with 23,122 rule-audited consumer-reaction criteria.",
        "dataset": true,
-       "tldr": null
+       "tldr": "Introduces ConsumerSimBench, a benchmark testing whether LLMs can reconstruct the reactions real consumers voice in public discourse, built from 1,553 Chinese social-media topics and 23,122 rule-audited criteria. Splitting each task into auditable yes-no decisions raises three-judge agreement from 65.8% to 92.1%. Across 13 frontier models, the best, Gemini-3.1-Pro, covers only 47.8% of real reaction criteria, and GPT-5.2 and Claude-4.6 trail far behind despite strong technical-benchmark results. A structured reasoning prompt lowers coverage, while a generate-and-reflect multi-agent pipeline raises one model from 32.9% to 37.6% on a subset."
+      },
+      {
+       "anchor": "dataset-post-training-makes-large-language-models-less-human-like",
+       "dataset_anchor": "dataset-post-training-makes-large-language-models-less-human-like",
+       "canonical": "paper-post-training-makes-large-language-models-less-human-like",
+       "authors": "Binz, Marcel, et al",
+       "title": "Post-training makes large language models less human-like",
+       "venue": "arXiv:2605.07632",
+       "note": "",
+       "year": 2026,
+       "month": 5,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2605.07632",
+       "data_url": "https://huggingface.co/datasets/marcelbinz/Psych-201",
+       "data_desc": "Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated.",
+       "dataset": true,
+       "tldr": "Asks which LLMs best capture human behavior and why, introducing Psych-201, a dataset for measuring behavioral alignment at scale. Post-training, the stage that turns base models into assistants, consistently reduces alignment with human behavior across model families, sizes, and objectives, and the gap widens in newer generations even as base models improve. Persona induction, which conditions models on participant-specific information, does not improve predictions for individuals. The results suggest that the processes used to make LLMs useful assistants also make them less accurate models of human behavior."
       },
       {
        "anchor": "paper-matraix-simulating-the-world-with-8-3-billion-persona-agents",
@@ -1687,7 +2479,7 @@
   {
    "id": "2",
    "name": "Content Generation and Personalization",
-   "count": 43,
+   "count": 52,
    "subsections": [
     {
      "id": "2.1",
@@ -1727,7 +2519,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Develops an AI-enabled customer care journey for emotionally charged interactions, running from accurate emotion recognition to empathetic response, emotional management support, and emotional connection. Marketing requirements for each stage come from in-depth interviews with top managers and a survey of chief marketing officers, and comparing them with the current feeling capabilities of generative AI shows the technical challenges engineers must address. The article closes with tenets for practice and research, including checking emotion recognition against marketing emotion theories, prompt engineering, \"response engineering\" to personalize emotion management, and using GenAI to raise both customer well-being and lifetime value."
       },
       {
        "anchor": "paper-the-direct-effect-of-managerial-responses-when-politeness-backfires",
@@ -1745,7 +2537,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Examines how a firm's public reply to an online review changes the later rating of the customer who receives it. Using data from a leading mobile game app platform in China, where review updates are observable, the study compares the same customer's rating of a game before and after a response, addressing endogeneity, quality changes, and censoring. Users who update after a response raise their rating by one star on average, but the effect weakens as politeness rises, measured with machine learning and LLMs. A survey shows that more polite responses are more often seen as attempts to persuade."
+      },
+      {
+       "anchor": "paper-mind-the-gap-choice-independence-in-using-multilingual-llms-for-persuasive-co-writing-tasks-in-different-languages",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Biswas, Shreyan, Alexander Erlei, and Ujwal Gadiraju",
+       "title": "Mind the Gap! Choice Independence in Using Multilingual LLMs for Persuasive Co-Writing Tasks in Different Languages",
+       "venue": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems: 1–20",
+       "note": "",
+       "year": 2025,
+       "month": 4,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3706598.3713201",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether people using multilingual LLM writing assistants violate choice independence, letting the AI's performance in one language shape its use in another, in a charity advertisement writing task. The study also measures the persuasiveness of the resulting ads and how beliefs about LLM use affect donations. Prior exposure to a Spanish LLM reduces later use of an English LLM. Aggregate persuasiveness is unaffected, but beliefs about an ad's source matter: Spanish-speaking female participants who believed an ad was AI-generated lowered donations sharply, and people generally cannot tell human-written from LLM-generated ads."
       },
       {
        "anchor": "paper-frontiers-generative-ai-and-personalized-video-advertisements",
@@ -1781,7 +2591,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Studies how the semantic relationship between text and image in firm-generated social media messages affects consumer engagement, measured as forwards and comments. Using a large dataset with deep learning, LLMs, and topic models, each message is scored on two dimensions of text-image incongruency: relevancy (fit with the main message) and expectancy (how predictable or surprising the information is). Their interaction drives engagement: high-relevancy, high-expectancy and low-relevancy, low-expectancy content work best, while the mixed combinations do not. The high-high strategy alone boosts forwards, whereas both effective strategies elicit comments equally well."
       },
       {
        "anchor": "paper-applying-large-language-models-to-sponsored-search-advertising",
@@ -1853,7 +2663,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Compares organic ChatGPT referral traffic with traditional digital channels, using 12 months of first-party data from 973 e-commerce websites with $20 billion in combined revenue, including over 50,000 ChatGPT-referred and 164 million other transactions. One year after launch, this traffic converts and earns per session above paid social but below all other traditional channels, with stronger results in complex product categories. Bounce rates are favorable but sessions are shorter, and conversion rates rise over time while order values fall, yielding only moderate revenue gains. The channel currently serves niche informational needs of proficient consumers rather than broad conversion."
       },
       {
        "anchor": "paper-generative-ai-and-sales-productivity-field-experiments-in-online-retail",
@@ -1871,7 +2681,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Measures the short-term effect of generative AI on sales through large-scale randomized field experiments with millions of users and products on a leading cross-border online retail platform, which added GenAI to seven workflows in customer service, product matching, advertising, and seller services. Effects range from no detectable impact to 16.3% higher sales, depending on GenAI's marginal contribution over existing practice, implying roughly $5 per consumer per year across the four applications with positive effects. Gains come mainly from higher conversion rather than larger carts, return rates and ratings do not worsen, and less experienced consumers gain more."
+      },
+      {
+       "anchor": "paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Moreau, Page, Emanuela Prandelli, and Martin Schreier",
+       "title": "Generative Artificial Intelligence and Design Co-Creation in Luxury New Product Development: The Power of Discarded Ideas",
+       "venue": "SSRN 4630856",
+       "note": "",
+       "year": 2023,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4630856",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Studies generative AI in luxury fashion design through a multi-year, real-world project with a co-creation design platform (AWAYTOMARS), a luxury brand that manufactured and sold the products (Missoni), and IBM. T-shirts were designed either by human designers alone or from AI design recommendations interpreted by human designers. In a controlled experiment with more than 1,000 participants, consumers preferred the AI-designed t-shirts, but only when they did not know the design source. Sales data tracked over 20 weeks show a 127% sales lift for the AI-designed t-shirts."
       },
       {
        "anchor": "paper-ai-in-disguise-quasi-experimental-analysis-of-a-large-scale-deployment-of-ai-generated-ads",
@@ -1907,7 +2735,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Compares how four AI systems (Azure, ChatGPT, Claude AI and BARD) perform topic modeling and sentiment analysis on customer reviews from two company datasets. Their outputs are benchmarked against sentiment evaluations by human specialists to judge each system's accuracy and consistency for consumer insights. Some tools do well in certain areas of sentiment and topic recognition, while others struggle, particularly with subtle human interpretations. The paper suggests directions for making AI-driven sentiment and topic tools more accurate and reliable for business use."
       },
       {
        "anchor": "paper-the-impact-of-visual-generative-ai-on-advertising-effectiveness",
@@ -1997,7 +2825,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Uses multimodal LLMs to annotate 77 theory-driven structural variables from narratology, rhetoric, communication, and semiotics in about 10,000 TikTok videos from Estonian brand and organizational accounts. The annotations support content exploration and engagement models with modest but consistent gains over account-size and video-age baselines. Human validation shows that perceptual and communicative variables can be coded fairly reliably, while deeper semiotic and archetypal constructs are harder for both humans and machines. Most variables are not linked to platform success; the value lies in screening many theory-based variables to find the subset that carries signal for creator guidance."
       }
      ]
     },
@@ -2021,7 +2849,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces IPL, a tool that helps inexperienced sellers on the C2C platform Xianyu write product descriptions by uploading photos, using attributes such as category, brand, color, and condition. Domain-specific instruction tuning of multimodal LLMs and multimodal retrieval-augmented generation let it imitate the platform's content style. In evaluation, the underlying model outperforms the base model on domain-specific tasks and hallucinates less. In production, 72% of users publish listings based on the generated content, and these listings score 5.6% higher on quality than listings written without AI assistance."
       },
       {
        "anchor": "paper-long-term-ad-memorability-understanding-generating-memorable-ads",
@@ -2057,7 +2885,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks how consumer culture researchers can use generative AI to produce insights from qualitative and textual data, and what opportunities and challenges these tools bring. Drawing on interviews with researchers who use them, the authors identify theoretical, embodied, empirical, and historical contextual dimensions that shape human-AI collaboration. They then propose a set of collaborative practices and practical guidelines for integrating GenAI into the research process to generate new and meaningful insights into consumer culture and society."
+      },
+      {
+       "anchor": "paper-mindfuse-towards-genai-explainability-in-marketing-strategy-co-creation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Farseev, Aleksandr, et al",
+       "title": "MindFuse: Towards GenAI Explainability in Marketing Strategy Co-Creation",
+       "venue": "Proceedings of the 33rd ACM International Conference on Multimedia: 12409–12418",
+       "note": "",
+       "year": 2025,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3746027.3758167",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Presents MindFuse, an explainable generative AI framework designed to act as a strategic partner across the marketing lifecycle. It combines CTR-based, AI-guided content co-creation with LLMs to extract, interpret, and iterate on communication narratives grounded in real advertising data, from distilling content pillars and customer personas from competitor campaigns to recommending in-flight optimizations from live performance data. Attention-based explainability diagnoses ad effectiveness and guides content changes. Agency deployments show up to 12× efficiency gains, and the paper ends with a forecast of how such systems may reshape agencies and the skills marketers need."
       },
       {
        "anchor": "paper-picture-perfect-engaging-customers-with-visual-generative-ai",
@@ -2075,7 +2921,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks whether generative AI can be fine-tuned directly on conventional advertising objectives, such as evoking attention and driving interest, to create visual advertising. The authors train an open-source generative AI model on marketing mindset metrics and find that the resulting visual content can match and even exceed conventionally produced advertising on the associated performance metrics. The model can be fine-tuned on several communication objectives at once and adapted to specific audiences. The article also discusses the limitations of aligning visual generative AI with marketing objectives."
       },
       {
        "anchor": "paper-gravity-a-framework-for-personalized-text-generation-via-profile-grounded-synthetic-preferences",
@@ -2183,7 +3029,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Develops a multimodal framework that turns online review text and images into service improvement recommendations for individual providers, accounting for business context and interactions between service attributes. It extracts and clusters aspect-opinion pairs matched with image features, estimates attribute-level interaction effects with a Bayesian iterative algorithm that corrects for data imbalance, and combines an interaction effect network, a stepwise optimization algorithm, and LLMs to produce actionable recommendations. A large-scale hotel case study shows improved predictive accuracy and management insights, and in a user study practitioners' satisfaction was 19.5% higher than with the best baseline."
       },
       {
        "anchor": "paper-music-marketing-with-generative-ai",
@@ -2201,7 +3047,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces MAGE, a generative AI engine that can produce over 700 million video ad variations matching an artist's visual identity from only a track's audio and album cover. With one of the world's largest music labels, four preregistered field studies cover over 11 million impressions across 75 campaigns for 33 tracks on TikTok and Meta. On TikTok, MAGE ads beat human-designed ads by 26% in click-through rate and 10% in engagement, with no significant difference on Meta, at 98% lower production cost. Humans cannot reliably pick winning ads, but a system trained on past performance data can."
+      },
+      {
+       "anchor": "paper-recontextualizing-famous-quotes-for-brand-slogan-generation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Yang, Ziao, Zizhang Chen, Lei Zhang, and Hongfu Liu",
+       "title": "Recontextualizing Famous Quotes for Brand Slogan Generation",
+       "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: 57651–57665",
+       "note": "",
+       "year": 2026,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.18653/2026.emnlp-main.2535",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes generating brand slogans by recontextualizing persona-related famous quotes, to balance novelty with familiarity and avoid the stylistically repetitive output of existing LLM approaches. Quotes suit slogan length, use rich rhetorical devices, and offer depth and insight. The framework breaks generation into interpretable subtasks within a single-pass prompt: quote matching, structural decomposition, vocabulary replacement, and remix generation. Automatic and human evaluations show marginal improvements in diversity, emotional impact, and first-glance human preference over three state-of-the-art LLM baselines."
       },
       {
        "anchor": "paper-catch-me-if-you-can-identifying-fraudulent-physician-reviews-with-large-language-models-using-generative-pre-trained-transformers",
@@ -2219,7 +3083,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Tests how well large language models separate fraudulent from authentic physician reviews, using a pre-labeled dataset of 38,048 real reviews. GPT-3 performs significantly better than traditional models such as logistic regression and support vector machines, the analysis suggests it needs a smaller training sample, and its advantage grows in the cold start case when a doctor has no prior reviews. GPT-4 is then used to find the dimensions that set the two apart. Unlike earlier findings from simulated data, fake reviews are more clinically detailed, more reserved in sentiment, and better structured and written than genuine ones."
       },
       {
        "anchor": "paper-prompting-diverse-ideas-increasing-ai-idea-variance",
@@ -2237,7 +3101,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks how to increase the dispersion of AI-generated ideas, since limited variety constrains novelty and the quality of the best idea. Using GPT-4 to develop new product ideas for college students priced under $50, the study compares prompting methods on cosine similarity, the number of unique ideas, and how quickly the idea space is exhausted. Pools of GPT-4 ideas are less diverse than ideas from groups of human subjects, but prompt engineering substantially improves diversity. Chain-of-thought prompting gives the highest diversity and the most unique ideas, coming close to human groups."
       },
       {
        "anchor": "paper-causal-alignment-augmenting-language-models-with-a-b-tests",
@@ -2273,7 +3137,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks whether LLMs can automate the abstraction of customer needs from qualitative data, a Voice-of-the-Customer step that has long relied on professional analysts. In studies with market research professionals across product and service categories, supervised fine-tuned LLMs perform at least as well as analysts and substantially better than foundational LLMs, a result that holds for other foundational models and requires only relatively small ones. The abstracted needs are well formulated, specific enough to guide innovation, and grounded in source content without hallucination. The analysis suggests fine-tuning teaches the conventions of professional need formulation rather than memorized needs."
       },
       {
        "anchor": "paper-balancing-engagement-and-polarization-multi-objective-alignment-of-news-content-using-llms",
@@ -2309,7 +3173,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces GPT², a framework that personalizes LLM-generated content by jointly modeling users' non-textual interactions and the text they prefer. An attention-based user model extracts latent preference factors from each user's interaction history and turns them into soft prompts that guide fine-tuning and steer generation toward individual tastes. In headline generation with Microsoft News data and question answering on Zhihu, GPT² outperforms generic and personalized LLM benchmarks and captures heterogeneous linguistic preferences. Generative targeting can complement discriminative targeting and address cold start for content with little prior feedback."
       },
       {
        "anchor": "paper-from-what-works-to-why-it-works-knowledge-guided-fine-tuning-for-content-generation",
@@ -2327,7 +3191,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Shows that fine-tuning generative AI on A/B test outcomes teaches models what content performs but not why, producing reward hacking: standard fine-tuning raises the share of \"shocking\" headlines from 0.7% to 43.7%. Proposes knowledge-guided alignment, which conditions fine-tuning on validated behavioral hypotheses about why content engages, discovered from the A/B data by a reasoning LLM. Across 23,437 A/B-tested headlines, human evaluators prefer it 38% vs. 31.5% for standard fine-tuning, and it reduces clickbait, hyperbole and vocabulary collapse. Gains are largest when training data is scarce."
       },
       {
        "anchor": "paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce",
@@ -2345,7 +3209,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks whether generative engine optimization (GEO) can change which products conversational shopping agents surface. Introduces E-GEO, a dataset of 13,746 realistic, multi-sentence product queries, each paired with 10 retrieved Amazon listings, and uses it to study GEO across five generative engines, seven LLM rewriters, and fifteen rewriting heuristics. A prompt meta-optimization algorithm significantly improves over heuristic baselines, and prompts optimized from different heuristics converge to a stable pattern, suggesting a shared, transferable strategy. Red-teaming shows that, under a simple in-prompt defense, GEO gains reflect genuine content improvement."
       },
       {
        "anchor": "paper-from-reviews-to-actionable-insights-an-llm-based-approach-for-attribute-and-feature-extraction",
@@ -2363,7 +3227,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes an LLM approach, grounded in marketing theory, that extracts product and service attributes, features, and associated sentiments from customer reviews, separating perceptual attributes from actionable features. Applied to 20,000 Yelp reviews of Starbucks stores with eight prompt variants, it shows high consistency with human coders and strong predictive validity for ratings; coders needed a median of six minutes per review versus two seconds for the LLM. The results identify the features that most influence satisfaction and feed a marketing dashboard. Simulations indicate that better sentiment on key service features could yield 1 to 2% average revenue gains per store."
       },
       {
        "anchor": "paper-extracting-consumer-insight-from-text-a-large-language-model-approach-to-emotion-and-evaluation-measurement",
@@ -2381,7 +3245,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces the Linguistic eXtractor (LX), an LLM fine-tuned on consumer-authored text labeled with the writers' self-reported ratings of 16 consumption-related emotions and four evaluation constructs: trust, commitment, recommendation, and sentiment. LX outperforms models including GPT-4 Turbo, RoBERTa, and DeepSeek, reaching 81% macro-F1 on open-ended survey responses and over 95% accuracy on third-party-annotated Amazon and Yelp reviews. On online retail data, review emotions predict ratings, which predict purchases; most effects run through ratings, though emotions such as discontent and peacefulness affect purchase directly. A free, no-code LX web application is available."
+      },
+      {
+       "anchor": "paper-a-cognitive-framework-for-idea-diversity-in-large-language-models",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Deng, Yuting, Melanie S. Brucks, and Olivier Toubia",
+       "title": "A Cognitive Framework for Idea Diversity in Large Language Models",
+       "venue": "arXiv:2602.20408",
+       "note": "",
+       "year": 2026,
+       "month": 2,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2602.20408",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Explains why ideas from independent LLM sessions are less diverse than ideas from independent humans, drawing on creativity theories from new product development and cognitive psychology. It identifies two mechanisms: LLMs aggregate knowledge into one distribution instead of partitioning it across people, and they show fixation, where early outputs constrain later ideation. Two product-ideation experiments test targeted prompting fixes. Persona modifiers based on ordinary individuals improve knowledge partitioning but amplify fixation, chain-of-thought prompting mitigates fixation, and combining the two produces the highest idea diversity, outperforming humans."
       },
       {
        "anchor": "paper-a-neural-topic-method-using-a-large-language-model-in-the-loop-for-business-research",
@@ -2399,7 +3281,43 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces LX Topic, a neural topic method meant to make topic modeling work as a measurement instrument for building variables from reviews, social media, and survey text. It treats topics as latent linguistic constructs and produces calibrated document-level topic proportions. Built on FASTopic, it adds LLM refinement at the topic-word level with alignment and confidence weighting, improving semantic coherence without distorting document-topic distributions. On large Amazon and Yelp review datasets it achieves the highest overall topic quality among leading models while preserving clustering and classification performance, and it is offered as a web-based system."
+      },
+      {
+       "anchor": "paper-interpreting-sensory-experience-in-customer-generated-text-a-large-language-model-llm-approach",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Zhang, Tianyi, et al",
+       "title": "Interpreting Sensory Experience in Customer-generated Text: A Large Language Model (LLM) Approach",
+       "venue": "SSRN 6783159",
+       "note": "",
+       "year": 2026,
+       "month": 5,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6783159",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks how consumers use sensory experiences when evaluating products, studied through restaurant reviews. Introduces a context-sensitive LLM approach to interpreting sensory language that, validated against human coders and lexicon-based methods on 82,350 reviews, achieves substantially higher reliability by capturing implicit and context-dependent references. The findings suggest that sensory modalities differ markedly in their associations with ratings when considered in isolation, but these differences are largely explained by the evaluative contexts in which they are expressed. Some senses mainly convey hedonic assessments, while others serve more often as diagnostic cues in negative evaluations."
+      },
+      {
+       "anchor": "paper-no-spoilers-a-contamination-free-llm-for-brand-perception-analysis",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Li, Peiyao, and Zsolt Katona",
+       "title": "No Spoilers: A Contamination-Free LLM for Brand Perception Analysis",
+       "venue": "SSRN 7049918",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7049918",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Addresses two problems in tracking brand perceptions over time with language models: lookahead bias from parameters that encode post-measurement information, and weak comparability across model versions. Introduces DRIP^2, a workflow that builds a temporally bounded sentence encoder from pre-sample data, constructs quarterly brand vectors, removes platform-wide language shifts, and projects the vectors onto researcher-defined dimensions. Applied to more than 60 million tweets from 2016 to 2022, it yields interpretable maps of brands, sports teams, and actors. The measures respond to major real-world events, predict future profit-margin growth, and capture short-lived shifts after marketing campaigns and movie releases."
       },
       {
        "anchor": "paper-causal-value-attribution-of-marketing-labels-in-llm-generated-ads-a-deconfounder-approach",
@@ -2417,7 +3335,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks which structured expert labels causally improve LLM-generated advertisements, a question complicated by stochastic LLM mediation, high-dimensional label interactions, and multimodal confounding. Proposes D-VAE, a counterfactual-inference framework that combines a multi-treatment deconfounder with causal representation learning and derives PAC-based bounds on omitted-variable bias. Applied to 29,177 foundation-makeup ad creatives, it outperforms benchmark methods. A field experiment shows that recommended label configurations increase engagement by 32.7% and perform statistically indistinguishably from human experts, which shifts value assessment from AI-generated products to the skills that steer them."
       }
      ]
     },
@@ -2442,6 +3360,24 @@
        "data_desc": "Ad images, persuasion labels, and segmentation masks.",
        "dataset": true,
        "tldr": "Studies what makes an advertisement persuasive, a question held back in computer vision by the lack of datasets labeled with persuasion strategies. Draws on social psychology and marketing to define a vocabulary of persuasion strategies and builds the first ad image corpus annotated with them, including segmentation masks for the test split. Frames strategy prediction as a multimodal learning task and proposes a multitask attention fusion model that uses other ad understanding tasks to predict strategies. Code and dataset are publicly released."
+      },
+      {
+       "anchor": "paper-striking-gold-in-advertising-standardization-and-exploration-of-ad-text-generation",
+       "dataset_anchor": "dataset-striking-gold-in-advertising-standardization-and-exploration-of-ad-text-generation",
+       "canonical": null,
+       "authors": "Mita, Masato, Soichiro Murakami, Akihiko Kato, and Peinan Zhang",
+       "title": "Striking Gold in Advertising: Standardization and Exploration of Ad Text Generation",
+       "venue": "ACL 2024 (Volume 1: Long Papers): 955–972",
+       "note": "",
+       "year": 2024,
+       "month": 8,
+       "published": true,
+       "label": "mlnlp",
+       "url": "https://doi.org/10.18653/v1/2024.acl-long.54",
+       "data_url": "https://github.com/CyberAgentAILab/camera",
+       "data_desc": "CAMERA: Japanese search-ad text generation benchmark from real ads, with landing-page descriptions, screenshots/OCR layout and queries as inputs and reference ad titles (12,395 train, 3,098 dev, 872 test inputs); human-written (real) ads.",
+       "dataset": true,
+       "tldr": "Standardizes the task of automatic ad text generation, where the lack of benchmarks and well-defined problem sets has made methods hard to compare. Introduces CAMERA, a benchmark dataset designed to use multimodal information and to support industry-wise evaluation. Experiments with nine baselines, ranging from classical methods to large language models, describe the current state of the task and the challenges that remain. The paper also examines how well existing ad text generation metrics and an LLM-based evaluator align with human evaluations."
       },
       {
        "anchor": "dataset-upworthy",
@@ -2480,6 +3416,24 @@
        "tldr": "Introduces the Personalized Visual Persuasion (PVP) dataset, built to link how persuasive an image is with information about the people who rate it. It contains 28,454 persuasive images covering 596 messages and 9 persuasion strategies, rated by 2,521 annotators whose demographics, personality traits, and values are recorded. Uses the data to build a persuasive image generator and an automatic persuasiveness evaluator, with benchmark baselines for both. Including viewers' psychological characteristics improves both generation and evaluation."
       },
       {
+       "anchor": "paper-adsqa-towards-advertisement-video-understanding",
+       "dataset_anchor": "dataset-adsqa-towards-advertisement-video-understanding",
+       "canonical": null,
+       "authors": "Long, Xinwei, et al",
+       "title": "AdsQA: Towards Advertisement Video Understanding",
+       "venue": "ICCV 2025",
+       "note": "",
+       "year": 2025,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1109/iccv51701.2025.02172",
+       "data_url": "https://huggingface.co/datasets/TsinghuaC3I/AdsQA",
+       "data_desc": "Ad video QA benchmark: 1,544 human-made advertisement videos split into 10,962 clips (22.7 hours) with question-answer annotations for 5 tasks; video URLs and annotations released, raw videos not redistributed.",
+       "dataset": true,
+       "tldr": "Uses advertisement videos as a test-bed for probing whether LLMs can perceive more than objective physical content, drawing on traits of ads such as marketing logic, persuasive strategies, and audience engagement. Introduces AdsQA, a video QA benchmark built from 1,544 ad videos with 10,962 clips totaling 22.7 hours and covering 5 tasks. Also proposes ReAd-R, a DeepSeek-R1 style reinforcement learning model that reflects on questions and generates answers through reward-driven optimization. Benchmarks 14 top-tier LLMs on AdsQA, where ReAd-R outperforms strong competitors equipped with long-chain reasoning by a clear margin."
+      },
+      {
        "anchor": "paper-a-large-scale-benchmark-for-individual-treatment-effect-prediction-and-uplift-modeling",
        "dataset_anchor": "dataset-criteo-uplift",
        "canonical": null,
@@ -2513,7 +3467,7 @@
        "data_url": "https://huggingface.co/datasets/psbagga17/E-GEO",
        "data_desc": "13,746 consumer product queries, each paired with 10 retrieved Amazon listings.",
        "dataset": true,
-       "tldr": null
+       "tldr": "Asks whether generative engine optimization (GEO) can change which products conversational shopping agents surface. Introduces E-GEO, a dataset of 13,746 realistic, multi-sentence product queries, each paired with 10 retrieved Amazon listings, and uses it to study GEO across five generative engines, seven LLM rewriters, and fifteen rewriting heuristics. A prompt meta-optimization algorithm significantly improves over heuristic baselines, and prompts optimized from different heuristics converge to a stable pattern, suggesting a shared, transferable strategy. Red-teaming shows that, under a simple in-prompt defense, GEO gains reflect genuine content improvement."
       }
      ]
     }
@@ -2523,7 +3477,7 @@
   {
    "id": "3",
    "name": "Model and Algorithm Augmentation",
-   "count": 21,
+   "count": 31,
    "subsections": [
     {
      "id": "3.1",
@@ -2563,7 +3517,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks which image classification approach marketing research should rely on: convolutional neural networks, transformer-based vision models (TVMs), or vision language models (VLMs) such as GPT-5 and Phi-4. Compares them on 18 datasets drawn from prior marketing publications, covering what and who appears in images and how images are perceived. VLMs reach state-of-the-art accuracy across many tasks without task-specific fine-tuning, but they can produce unexpectedly high error rates on some tasks and should not be trusted blindly. A multi-paradigm ensemble of TVMs and VLMs can overcome these problems, and the paper closes with recommendations on when to test which models."
+      },
+      {
+       "anchor": "paper-large-language-models-augment-or-substitute-human-experts-in-idea-screening",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Kireyev, Pavel, Brendon Rhodes, Cathy L. Yang, and Abhishek Borah",
+       "title": "Large Language Models Augment or Substitute Human Experts in Idea Screening",
+       "venue": "SSRN 5634331",
+       "note": "",
+       "year": 2025,
+       "month": 10,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634331",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether LLMs, combined with a machine learning model trained on past expert ratings and client selections, can make expert screening of crowdsourced advertising and product ideas more efficient. Uses data on 74,436 ideas that experts evaluated across 153 contests for major advertisers. Evaluation effort falls by 28.4% relative to the status quo, with 3.8% directly attributable to LLM output and the rest to better weighting of expert scores toward sponsor preferences. Incorporating LLMs could make 5 of 10 experts redundant, compared with 3 under machine learning alone, and the experts the LLM best replicates are not necessarily the weakest."
       },
       {
        "anchor": "paper-jump-start-or-false-start-a-theoretical-and-empirical-evaluation-of-llm-initialized-bandits",
@@ -2606,6 +3578,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Addresses narrative driven recommendation, where users describe their preferences and context in long, detailed requests, a task with little training data. Uses few-shot prompting of LLMs to write synthetic narrative queries from user-item interactions, whose reviews often describe preferences and context. Retrieval models are then trained on these synthetic queries together with the interaction data. Small retrieval models trained this way outperform other retrieval and LLM baselines on narrative driven recommendation."
+      },
+      {
+       "anchor": "paper-against-opacity-explainable-ai-and-large-language-models-for-effective-digital-advertising",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Yang, Qi, et al",
+       "title": "Against Opacity: Explainable AI and Large Language Models for Effective Digital Advertising",
+       "venue": "Proceedings of the 31st ACM International Conference on Multimedia: 9299–9305",
+       "note": "",
+       "year": 2023,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3581783.3612817",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Responds to the opacity of advertising platforms such as Meta Ads, whose targeting, pricing, and relevance assessments rely on data and algorithms that advertisers cannot see. Proposes machine learning techniques that analyze ad content and predict the click-through rates of new advertising content. Also introduces SODA, a system that combines LLMs with explainable AI, in particular modern text-image models, to help marketers interpret large volumes of complex data such as competitors' ads. The goal is better collaboration between human marketers and AI systems in digital advertising."
       },
       {
        "anchor": "paper-jump-starting-bandits-with-llm-generated-prior-knowledge",
@@ -2659,7 +3649,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes LEADRE, a display advertising recommender that draws on LLM world knowledge to improve ad retrieval, which conventionally relies on ID-based learning-to-rank and underuses ad content such as titles and descriptions. Its modules fine-tune LLMs with intent-aware prompts to generate ads matched to user interests, align the models with advertising semantics and business objectives through auxiliary tasks and Direct Preference Optimization, and balance latency-tolerant and latency-sensitive serving. Offline experiments show improvements across multiple metrics. Online A/B tests show GMV increases of 1.57% on WeChat Channels and 1.17% on Moments, where the system handles tens of billions of requests daily."
       },
       {
        "anchor": "paper-integrating-large-language-models-into-recommendation-via-mutual-augmentation-and-adaptive-aggregation",
@@ -2695,7 +3685,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Proposes AdGazer, a theory-informed machine learning procedure for contextual advertising that organizes high- and low-level features of ads and contexts, predicts ad and brand attention with XGBoost, and assigns ads to contexts with an optimization algorithm. A multimodal LLM extracts high-level topics that predict the ad-context match. On an eye-tracking database of 3,531 digital display ads and their contexts, AdGazer reaches holdout correlations of .83 for ad gaze and .80 for brand gaze, outperforming VGG16 and ResNet50 and generalizing better to out-of-distribution ads. Context features contribute at least 33% to predicted ad gaze and about 20% to predicted brand gaze."
       },
       {
        "anchor": "paper-interpretable-recommendations-and-parameter-grounded-llm-explanations-with-multigraph-attention",
@@ -2713,7 +3703,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces MG-GAT, a recommender system framework that uses multiple networks and attribute data while tracking the neighbors and features behind each recommendation. The same evidence is used to generate explanations, so the reason shown to a user is tied to the model's internal decision process rather than added afterward. On Yelp data from Ontario and Pennsylvania, the method performs competitively with strong deep-learning baselines. In a randomized experiment, its explanations increased users' trust, persuasiveness, satisfaction, and engagement relative to similarity-based, social, and SHAP-based explanations."
       },
       {
        "anchor": "paper-predicting-consumer-in-store-purchase-through-real-time-video-analytics-an-advanced-computer-vision-and-deep-learning-approach",
@@ -2731,7 +3721,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces a video analytics framework that turns in-store security camera footage into an \"offline clickstream\" for physical retailers. Using person re-identification, trajectory reconstruction, pose estimation, and vision-language models, it extracts moment-by-moment signals of shopper intent from movement, product interactions, and body language. A transformer-based model trained on these signals improves purchase prediction by up to 79% on key metrics relative to demographic or contextual benchmarks alone. Simulations of five real-time targeting policies show that a persuadability-based policy yields a 13.1% profit lift over no targeting."
       },
       {
        "anchor": "paper-express-behavioral-research-through-interpretable-dimensionality-reduced-generative-ai-embeddings-bridge-a-method-to-incorporate-real-world-stimuli-in-consumer-experiments",
@@ -2749,7 +3739,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Addresses the stimulus-sampling problem in consumer experiments, where reliance on a few stylized stimuli can limit realism and generalizability. Introduces BRIDGE, a method that uses generative AI embeddings to build interpretable, low-dimensional representations of focal constructs and statistical controls for nuisance variation, so that many unaltered real-world descriptions can serve as stimuli. Monte Carlo simulations, two coffee-certification experiments, and a choice experiment in which 1,000 participants evaluated about 50,000 product descriptions sampled from nearly 120,000 show that BRIDGE recovers true parameters despite unobserved nuisance variation. The results also show that incidental initial products can shape later preferences."
       },
       {
        "anchor": "paper-express-from-chit-chat-to-conversion-cost-efficient-conversational-recommendation-via-retrospective-learning-and-isolated-reflection",
@@ -2767,7 +3757,25 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Develops a cost-conscious conversational recommendation system for ambiguous service encounters, where vague user inputs create tension between recommendation accuracy and interaction cost. Following a design science approach, it uses successful historical conversion trajectories to supervise responses at earlier low-information states, and it separates recommendation generation from consistency checking so that responses conflicting with stated constraints can be regenerated. It is implemented through parameter-efficient adaptation of open-source LLMs and prompt-isolated role switching over a shared backbone. On three movie and e-commerce datasets, it improves recommendation effectiveness while keeping a favorable balance between interaction burden and conversion under the tested conditions."
+      },
+      {
+       "anchor": "paper-correcting-the-unobserved-textual-confounding-factors-in-regression-by-bert-and-partially-linear-regression",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Qiao, Mengke, and Ke-Wei Huang",
+       "title": "Correcting the Unobserved Textual Confounding Factors in Regression by BERT and Partially Linear Regression",
+       "venue": "Management Science",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": true,
+       "label": "utd24",
+       "url": "https://doi.org/10.1287/mnsc.2024.04758",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Addresses omitted variable bias in regressions built on text, where researchers hand-craft control variables from documents such as online reviews and may miss important confounders. Proposes a semiparametric model that uses BERT text embeddings to create control variables for latent confounders when no valid identification strategy is available, combining a linear term for the key independent variable with an unknown function of the textual controls. The approach extends double machine learning with a Neyman-orthogonal loss function in an integrated deep neural network. Experiments show that the embedding-based controls and the new loss function improve estimation performance."
       },
       {
        "anchor": "paper-creating-synthetic-experts-with-generative-artificial-intelligence",
@@ -2785,7 +3793,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Asks whether ChatGPT4 can replace domain experts in labeling brands' marketing mix in microblogs, and finds that its labels, unlike crowdsourced ones, are in high agreement with expert labels. An open-source model fine-tuned on these labels, the Synthetic Expert, reaches near-parity with ChatGPT4 while being scalable and perfectly reproducible. Paired with sentiment analysis, it reveals different distributions of consumer sentiment across the marketing mix of 699 brands. The paper also introduces Synthetic Twins, AI-generated replicas of training texts that mitigate privacy, confidentiality, and intellectual property concerns in model training and data sharing."
       },
       {
        "anchor": "paper-generative-brand-choice",
@@ -2806,6 +3814,24 @@
        "tldr": "Asks how to predict demand for new products in categories where brand drives choice and observed attributes explain little. Estimates preferences for existing brands with a structural demand model, then fine tunes an LLM to map text descriptions of brands and consumers to those preferences. The tuned LLM generalizes to brands left out of training, with 25% lower mean squared error and a correlation of 0.34 with held out preferences, while text embedding models give zero or negative correlation. Adding instrumental variables price estimates enables pricing counterfactuals."
       },
       {
+       "anchor": "paper-integrating-large-language-models-with-human-data-to-design-personalized-decoy-nudges",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Maksimenko, Vladimir, Leonard Lee, and Prateek Bansal",
+       "title": "Integrating Large Language Models with Human Data to Design Personalized Decoy Nudges",
+       "venue": "arXiv:2508.12045",
+       "note": "",
+       "year": 2025,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2508.12045",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether LLMs can help design personalized decoy nudges by augmenting or replacing human participants, using a preregistered field experiment with 3,495 participants across five countries. Decoy parameters that LLMs identify as optimal for a country produce stronger nudging effects than non-optimal ones in the United States and, marginally, Germany, but not in China, India, or Singapore. There is no evidence that LLM-informed personalized decoys outperform country-level optimal decoys. LLM-generated data used as priors for Bayesian choice models improve prediction and parameter estimation, with estimated reductions of 37 to 75% in human sample size at matched predictive performance."
+      },
+      {
        "anchor": "paper-infusing-organizational-memory-in-marketing-analytics-with-llm-enhanced-automl",
        "dataset_anchor": null,
        "canonical": null,
@@ -2821,7 +3847,43 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Introduces LAKN, a method for building organizational memory into routine marketing analytics, motivated by firms losing know-how when staff leave and markets shift, which leads to duplicated work and inconsistent decisions. LAKN combines AutoML with large language models to surface context-rich features, modeling choices and explanations learned from earlier projects and to apply them to new prediction and diagnostic tasks. Applications across diverse real-world engagements position it as a credible complement to human expertise. The paper also gives managers guidance on deploying such memory systems and integrating them into existing workflows."
+      },
+      {
+       "anchor": "paper-when-creative-is-cheap-but-attention-is-not-budgeted-creative-testing-policies-for-generative-ai-assisted-marketing-content",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Leng, Yan",
+       "title": "When Creative Is Cheap but Attention Is Not: Budgeted Creative Testing Policies for Generative AI-Assisted Marketing Content",
+       "venue": "SSRN 6124026",
+       "note": "",
+       "year": 2026,
+       "month": 1,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6124026",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "No public abstract yet; this summary follows the title only. Studies creative testing for marketing content made with generative AI, where producing many ad or content variants is cheap but the audience attention needed to test them is limited. Develops budgeted testing policies that decide which AI-generated creatives to test and how to spend a fixed testing budget across them."
+      },
+      {
+       "anchor": "paper-stamp-a-standardized-protocol-and-web-application-for-llm-based-text-classification",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Lin, Yufan, Sunil Singh, Brady Hodges, and Raymond Yang",
+       "title": "STAMP: A Standardized Protocol and Web Application for LLM-based Text Classification",
+       "venue": "SSRN 6442279",
+       "note": "",
+       "year": 2026,
+       "month": 4,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6442279",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces STAMP, a standardized, theory-grounded protocol for classifying marketing constructs in text with LLMs, built on a multi-layer prompt architecture, a dual-LLM coding process, and human adjudication. Three studies on brand communications, product reviews, and sales tactics show human-level performance, with Krippendorff's alpha above .67 and F1 scores above .80. Compared with dictionaries and supervised learning, STAMP offers a transparent, replicable, and scalable approach that improves classification efficiency and contextual adaptability. A publicly accessible web application implements the protocol."
       },
       {
        "anchor": "paper-using-llm-based-priors-to-optimize-choice-designs-in-conjoint-experiments",
@@ -2842,6 +3904,42 @@
        "tldr": "Uses LLMs not as synthetic respondents but as a source of prior part-worth utilities for designing choice-based conjoint experiments before data collection. A study of premium job search platform subscriptions with 984 US job seekers compares a randomized design with designs optimized on aggregate, individualized and deliberately misspecified LLM priors. LLM priors alone predict holdout choices better than chance and, when used to screen out dominated choice tasks, substantially improve prediction, while adding them to Bayesian estimation gives mixed gains."
       },
       {
+       "anchor": "paper-using-large-language-models-to-discover-and-disentangle-mechanisms-from-participant-explanations",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Cascio Rizzo, Giovanni Luca",
+       "title": "Using Large Language Models to Discover and Disentangle Mechanisms from Participant Explanations",
+       "venue": "SSRN 7256618",
+       "note": "",
+       "year": 2026,
+       "month": 8,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7256618",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Addresses a blind spot of mediation analysis, which credits only measured constructs and can miss unmeasured drivers or fail to separate near-synonyms. Develops an LLM pipeline, blind to the hypothesis and outcome, that scores participants' open-ended explanations on competing constructs, passes a reliability and validity battery, and compares rival mechanisms by testing differences between indirect effects. Across four preregistered studies (three replications), it recovers a planted attribute that scales miss, rediscovers an established mediator, separates constructs described with the same words, and surfaces drivers no questionnaire included. The method nominates mechanisms for confirmatory testing rather than proving them."
+      },
+      {
+       "anchor": "paper-shadow-bandits-learning-from-synthetic-feedback",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Abdolmaleki, Mojtaba, Dae Woong Ham, and Stefanus Jasin",
+       "title": "Shadow Bandits: Learning from Synthetic Feedback",
+       "venue": "SSRN 7645718",
+       "note": "",
+       "year": 2026,
+       "month": 10,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7645718",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Studies how firms can combine cheap but possibly biased AI-simulated responses with human customers when sequentially testing N alternatives. Models the human-synthetic gap in log odds of success as linear in the alternatives' features, and develops a calibration algorithm that estimates this bias from matched human-synthetic experiments to correct synthetic evaluations. When synthetic feedback is inexpensive and few features explain the bias, the policy can achieve lower regret than learning from humans alone, with matching lower bounds up to logarithmic factors. Under suitable conditions, a Lasso-regularized version works without knowing in advance which of many candidate features explain the bias."
+      },
+      {
        "anchor": "paper-eventgpt-next-event-pretraining-on-banking-customer-histories",
        "dataset_anchor": null,
        "canonical": null,
@@ -2857,7 +3955,43 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": null
+       "tldr": "Pretrains EventGPT, a hierarchical causal transformer, to predict a customer's next event on the public Multimodal Banking Dataset of 100,224 clients, in about two hours on one L4 GPU. Without labels, it scores five first-time transaction targets at ROC-AUC 0.79 to 0.92, and gradient boosting on 114 engineered features needs 10,000 to 300,000 labeled client-months to match it on four targets. For product prediction, frozen EventGPT embeddings score below engineered features (mean ROC-AUC 0.787 against 0.808). Ensembling EventGPT, profile fields, and token counts with the engineered features adds 0.014 to 0.017, of which 0.007 to 0.016 is EventGPT's own."
+      },
+      {
+       "anchor": "paper-autoregressive-market-basket-transformer",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Hruschka, Harald",
+       "title": "Autoregressive Market Basket Transformer",
+       "venue": "SSRN 7727163",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727163",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces an autoregressive transformer for retail market basket analysis and compares it with a multivariate logit model with category loyalties and three variants of recurrent neural nets. A transformer with six embedding dimensions, two attention heads, and four blocks outperforms the best benchmark, an LSTM net, and adding category-specific advertising improves it further. Generalized partial correlations of category logits show asymmetric relationships for about 23% of category pairs with at least one nonzero partial correlation, which managers may use for cross-selling. Marginal effects of advertising are at least moderate in ten of 31 categories and usually differ between weeks."
+      },
+      {
+       "anchor": "paper-mars-technical-report",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Liu, Tong, et al",
+       "title": "MARS Technical Report",
+       "venue": "arXiv:2611.24006",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2611.24006",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Presents MARS, a multi-stage agentic recommendation system that personalizes pipeline-level decisions such as retrieval quotas, model selection, and score fusion, which are usually engineer-tuned and user-agnostic. A near-line agent built on a fine-tuned Qwen3-0.6B generates per-user configurations that are validated, cached, and consumed asynchronously, so the cascade never waits for LLM inference. The policy is trained in three stages: confidence-aware SFT, Format-Anchored Preference Optimization, and GRPO with sandbox replay against a frozen reward model. Two-week A/B tests across five Taobao scenarios with over ten million daily users show gains on all key metrics, up to +5.22% V2P and +7.34% GMV."
       }
      ]
     },
@@ -2927,5 +4061,5 @@
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
  "updated": "2026-12-02",
- "revision": "13fbff4"
+ "revision": "f6b28a9"
 }
