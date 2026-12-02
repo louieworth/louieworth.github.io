@@ -107,7 +107,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 82,
+   "count": 83,
    "subsections": [
     {
      "id": "1.1",
@@ -1314,6 +1314,24 @@
        "tldr": null
       },
       {
+       "anchor": "paper-synthetic-but-not-infinite-how-much-llm-generated-data-to-use-in-market-research",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Yin, Qichuan, and Linwei Xin",
+       "title": "Synthetic but Not Infinite: How Much LLM-Generated Data to use in Market Research",
+       "venue": "SSRN 6078686",
+       "note": "",
+       "year": 2026,
+       "month": 1,
+       "published": false,
+       "label": null,
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6078686",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
        "anchor": "paper-llm-saa-llm-persona-generated-distributions-for-decision-making",
        "dataset_anchor": null,
        "canonical": null,
@@ -1669,7 +1687,7 @@
   {
    "id": "2",
    "name": "Content Generation and Personalization",
-   "count": 45,
+   "count": 43,
    "subsections": [
     {
      "id": "2.1",
@@ -1874,24 +1892,6 @@
        "tldr": "Asks whether AI-generated ad images perform as well as human-made ones with real consumers, working with Taboola ahead of its GenAI Ad Maker launch. Compares 4,633 sibling ad pairs, each an AI image and a human image from the same advertiser with identical campaign settings, spanning over 369 million impressions and 2.5 million clicks. AI images show no average disadvantage in click-through rate and outperform when they do not look AI-made. Sharper, clearer images with larger faces read as human, while aesthetics, lower warmth and intense color saturation signal AI."
       },
       {
-       "anchor": "paper-knowing-me-telling-me-information-design-in-gen-ai-enabled-communication-in-digital-marketing",
-       "dataset_anchor": null,
-       "canonical": null,
-       "authors": "Hu, Lin, Xueyan Yin, and Juan Feng",
-       "title": "Knowing Me, Telling Me: Information Design in Gen-AI Enabled Communication in Digital Marketing",
-       "venue": "SSRN 5229032",
-       "note": "",
-       "year": 2025,
-       "month": 5,
-       "published": false,
-       "label": null,
-       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5229032",
-       "data_url": null,
-       "data_desc": "",
-       "dataset": false,
-       "tldr": null
-      },
-      {
        "anchor": "paper-comparing-llm-based-topic-modeling-and-sentiment-analysis-with-human-evaluation-of-consumer-insights",
        "dataset_anchor": null,
        "canonical": null,
@@ -1944,24 +1944,6 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Tests whether LLMs can write persuasive and personalized ads as well as human experts. In Study 1 (n=400), LLM ads tailored to openness and neuroticism perform on par with ads written by humans. In Study 2 (n=800), built on authority, consensus, cognition and scarcity appeals, participants prefer AI-generated ads 59.1% of the time, with the strongest results for authority and consensus. The AI advantage holds after a penalty for correctly detecting AI origin, and about 29% of participants choose AI content even knowing its source."
-      },
-      {
-       "anchor": "paper-when-machines-persuade-better-than-humans-generative-ai-cognitive-constraints-and-promotional-effectiveness",
-       "dataset_anchor": null,
-       "canonical": null,
-       "authors": "Gu, Wenying, et al",
-       "title": "When Machines Persuade Better Than Humans: Generative AI, Cognitive Constraints, and Promotional Effectiveness",
-       "venue": "SSRN 6294798",
-       "note": "",
-       "year": 2026,
-       "month": 2,
-       "published": false,
-       "label": null,
-       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6294798",
-       "data_url": null,
-       "data_desc": "",
-       "dataset": false,
-       "tldr": "Tests whether promotional messages written by generative AI drive purchases in online food ordering, through a randomized field experiment with a chain restaurant. Compares personalized AI messages, generic AI messages, generic messages written by humans, and coupons alone. Both AI formats outperform human messages: personalized AI messages raise daily order amounts by 14.3% and generic ones by 10.4%. Generic AI messages work especially well under high cognitive load, such as at work, while personalized ones work across contexts, a pattern explained with the Elaboration Likelihood Model."
       },
       {
        "anchor": "paper-will-it-click-advertising-strategy-with-generative-ai",
@@ -2316,7 +2298,7 @@
        "dataset_anchor": null,
        "canonical": null,
        "authors": "Yin, Mingzhang, Ruijiang Gao, and Ziwei Cong",
-       "title": "Personalizing Language Models for Generative Targeting",
+       "title": "Generative Personalization with Textual and Non-textual Data",
        "venue": "SSRN 5329729",
        "note": "",
        "year": 2025,
@@ -2330,11 +2312,11 @@
        "tldr": null
       },
       {
-       "anchor": "paper-why-it-works-can-llm-hypotheses-improve-ai-generated-marketing-content",
+       "anchor": "paper-from-what-works-to-why-it-works-knowledge-guided-fine-tuning-for-content-generation",
        "dataset_anchor": null,
        "canonical": null,
        "authors": "Wang, Tong, K. Sudhir, and Hengguang Zhou",
-       "title": "Why it Works: Can LLM Hypotheses Improve AI Generated Marketing Content?",
+       "title": "From What Works to Why It Works: Knowledge-Guided Fine-Tuning for Content Generation",
        "venue": "SSRN 5437276",
        "note": "",
        "year": 2025,
@@ -2944,6 +2926,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-11-30",
- "revision": "8caeee2"
+ "updated": "2026-12-02",
+ "revision": "13fbff4"
 }
