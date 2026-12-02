@@ -1053,7 +1053,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": "Asks whether LLMs can mimic how the size of a choice set shapes human decisions, testing four hypotheses on stopping, tasting, purchasing and satisfaction. One baseline online experiment with human participants is compared with nine experiments using LLM synthetic participants that vary model architecture and prompting strategy. A roleplay prompt, which frames decisions as a narrative and places the model in a persona, improves its simulation of intuitive, context-sensitive behavior. Extensive fine-tuning for rationality in newer models may suppress the heuristic-driven behavior typical of humans, so prompt design matters and synthetic experiments have limits."
+       "tldr": "Tests whether LLMs reproduce how the size of a choice set shapes human decisions to stop, taste, purchase and feel satisfied, comparing one online experiment with human participants against nine synthetic-participant experiments that vary the model and the prompt. Newer models (GPT-4o and GPT-4o mini) choose more rationally and systematically but reproduce human biases less well than GPT-3.5 Turbo, a \"paradox of sophistication\" the author links to fine-tuning for rationality. A roleplay prompt that places the model in a persona brings purchasing closer to human behavior. Humans and LLMs both report uniformly high satisfaction, so the emotional trade-offs in human choice are not captured."
       },
       {
        "anchor": "paper-assessing-the-human-likeness-of-llm-driven-digital-twins-in-simulating-health-care-system-trust",
@@ -2724,7 +2724,7 @@
        "dataset_anchor": null,
        "canonical": null,
        "authors": "Ponnusamy, Madhumathi, Tushar Sonvani, Benjamin Traylor, and Gaurav Nanda",
-       "title": "Comparing Llm-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights",
+       "title": "Comparing LLM-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights",
        "venue": "SSRN 5362200",
        "note": "",
        "year": 2025,
@@ -2735,7 +2735,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": "Compares how four AI systems (Azure, ChatGPT, Claude AI and BARD) perform topic modeling and sentiment analysis on customer reviews from two company datasets. Their outputs are benchmarked against sentiment evaluations by human specialists to judge each system's accuracy and consistency for consumer insights. Some tools do well in certain areas of sentiment and topic recognition, while others struggle, particularly with subtle human interpretations. The paper suggests directions for making AI-driven sentiment and topic tools more accurate and reliable for business use."
+       "tldr": "Compares four AI systems (Azure, ChatGPT, Claude and Bard) on sentiment analysis and topic modeling of Amazon reviews of refrigerator water filters from two companies, with sentiment ratings by human specialists as the benchmark and Mallet as a conventional topic-model baseline. The systems differ: Claude agrees most with humans on positive sentiment and Bard on negative sentiment, while ChatGPT's sentiment patterns are the most consistent across the two companies and closest to the human distributions overall. All systems miss some subtle human interpretations, and the paper outlines how to make such tools more reliable for business use."
       },
       {
        "anchor": "paper-the-impact-of-visual-generative-ai-on-advertising-effectiveness",
@@ -3847,7 +3847,7 @@
        "data_url": null,
        "data_desc": "",
        "dataset": false,
-       "tldr": "Introduces LAKN, a method for building organizational memory into routine marketing analytics, motivated by firms losing know-how when staff leave and markets shift, which leads to duplicated work and inconsistent decisions. LAKN combines AutoML with large language models to surface context-rich features, modeling choices and explanations learned from earlier projects and to apply them to new prediction and diagnostic tasks. Applications across diverse real-world engagements position it as a credible complement to human expertise. The paper also gives managers guidance on deploying such memory systems and integrating them into existing workflows."
+       "tldr": "Introduces LAKN, which pairs AutoML with large language models so that marketing analytics teams keep the know-how of earlier projects when staff leave and markets shift. The LLM draws on prior projects to suggest context-rich features, modeling choices and explanations for new prediction and diagnostic tasks. In real-world engagements, LAKN is compared head to head with strong AutoML baselines and with marketing analysts across several LLMs, and the paper maps when it works best. A survey on labor costs and decision practices adds evidence of time savings, less variable choices and economic value, with guidance for managers on deployment."
       },
       {
        "anchor": "paper-when-creative-is-cheap-but-attention-is-not-budgeted-creative-testing-policies-for-generative-ai-assisted-marketing-content",
@@ -4061,5 +4061,5 @@
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
  "updated": "2026-12-02",
- "revision": "aa907a1"
+ "revision": "b80e654"
 }
