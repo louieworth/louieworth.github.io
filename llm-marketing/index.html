@@ -358,7 +358,7 @@
     <div class="actions">
       <a class="btn button-md" href="#catalogue" id="browse">Browse the papers</a>
       <div class="proof button-sm" id="proof" role="group" aria-label="Venue"></div>
-      <p class="venue-note caption-2 muted">Top journals: UTD24 plus the <a href="https://www.stern.nyu.edu/sites/default/files/assets/documents/Marketing%20Dpt%20Top%20Journal%20List%2012.16.20.pdf" target="_blank" rel="noopener">NYU Stern Marketing top-tier journal list</a> (2020). Nature and Science journals carry their own label.</p>
+      <p class="venue-note caption-2 muted">Top journals: journals on the <a href="https://www.stern.nyu.edu/sites/default/files/assets/documents/Marketing%20Dpt%20Top%20Journal%20List%2012.16.20.pdf" target="_blank" rel="noopener">NYU Stern Marketing top-tier journal list</a> (2020) that are not in UTD24. UTD24 journals and Nature and Science journals carry their own labels, and the labels do not overlap.</p>
     </div>
     <figure class="field" id="field" aria-label="Papers by year and research direction">
       <div class="cols" id="cols" aria-hidden="true"></div>
@@ -422,8 +422,8 @@
   const SHORT = { "1": "Consumer simulation", "2": "Content generation", "3": "Model augmentation" };
   const VENUES = { utd24: "UTD24", top: "Top journals", natsci: "Nature & Science", mlnlp: "ML & NLP" };
   const VCOLOR = { utd24: "var(--utd)", top: "var(--top)", natsci: "var(--ns)", mlnlp: "var(--ml)" };
-  // Top journals contains every UTD24 journal, so those papers carry both labels. Nature and Science stay separate.
-  const VNOTE = { top: "UTD24 plus the NYU Stern Marketing top-tier journal list (2020). Nature and Science journals have their own label." };
+  // UTD24, Top journals (NYU Stern list minus UTD24) and Nature & Science do not overlap.
+  const VNOTE = { top: "Journals on the NYU Stern Marketing top-tier journal list (2020) that are not in UTD24. UTD24 and Nature and Science journals have their own labels." };
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const ICON = {
     caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
