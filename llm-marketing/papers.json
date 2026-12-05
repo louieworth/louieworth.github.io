@@ -976,7 +976,7 @@
        "year": 2026,
        "month": 10,
        "published": true,
-       "label": null,
+       "label": "mlnlp",
        "url": "https://arxiv.org/abs/2608.02345",
        "data_url": null,
        "data_desc": "",
