@@ -107,7 +107,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 126,
+   "count": 133,
    "subsections": [
     {
      "id": "1.1",
@@ -966,6 +966,24 @@
        "tldr": "Asks whether culturally fine-tuned LLMs perceive distinct cultural nuances or merely memorize dominant cultural values. Proposes an evaluation framework that jointly measures cultural alignment and diversity, and benchmarks six mainstream LLMs on the World Values Survey. Gains in alignment consistently come at the expense of diversity, producing \"cultural flattening\" as models anchor to dominant majorities and converge on a single response pattern. A mechanistic analysis suggests this collapse is more likely a structural consequence of low-rank bias in neural network optimization, pointing to a need for alignment objectives that preserve cross-cultural pluralism."
       },
       {
+       "anchor": "paper-can-ai-agents-simulate-a-b-test-outcomes-a-validation-framework-for-agentic-experimentation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Hut, Stefan, and Lorenzo Masoero",
+       "title": "Can AI Agents Simulate A/B Test Outcomes? A Validation Framework for Agentic Experimentation",
+       "venue": "COLM 2026 Workshop on Agent Behavior",
+       "note": "",
+       "year": 2026,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://arxiv.org/abs/2608.02345",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether LLM agents conditioned on behavioral profiles can predict A/B test outcomes before live traffic is spent. It frames the task as a simulated randomized controlled trial and splits the error into agent approximation error and subsampling error. On 67 historical marketing A/B tests, an off-the-shelf model gets the sign right in 70% of tests but overshoots effect sizes; pre-period calibration cuts squared prediction error about 77-fold, and exposing each agent to both arms cuts standard errors about 2.4-fold."
+      },
+      {
        "anchor": "paper-the-challenge-of-using-llms-to-simulate-human-behavior-a-causal-inference-perspective",
        "dataset_anchor": null,
        "canonical": null,
@@ -1234,6 +1252,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Tests, with a pre-specified design, whether LLM-simulated respondents reproduce two Korean stated-preference studies: a conjoint on electric-vehicle battery policy and a contingent-valuation survey on small modular reactors. Seven models were conditioned on real respondent microdata at three persona levels, under contamination controls. All 21 conjoint cells fell short of the reproduction criterion (best part-worth correlation 0.72, below the 0.80 threshold), and mean willingness to pay was partly calibrated in only 9 of 21 cells. Fidelity did not track model capability, failures persisted under English prompts, and current silicon samples are not substitutes for human respondents in preference research."
+      },
+      {
+       "anchor": "paper-do-synthetic-personas-predict-real-audience-response-a-headline-ranking-study-with-a-generic-reader-baseline",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Maiorano, Alexandre Cristovão",
+       "title": "Do Synthetic Personas Predict Real Audience Response? A Headline-Ranking Study with a Generic-Reader Baseline",
+       "venue": "arXiv:2609.25010",
+       "note": "",
+       "year": 2026,
+       "month": 7,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2609.25010",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Tests whether a panel of ten demographic personas predicts the winners of real Upworthy headline A/B tests better than a single generic-reader prompt. On about 190 headline packages scored by Gemini 3.1 Flash-Lite and GPT-4.1, the generic baseline ranks variants better (Kendall tau-b gaps of +0.22 and +0.26) and has higher expected top-1 accuracy (55% and 62% against 39% and 42%). Supplementary Reddit comparisons favor the panel."
       },
       {
        "anchor": "paper-completions-not-convictions-can-llm-probabilities-proxy-for-human-beliefs",
@@ -1710,6 +1746,24 @@
        "tldr": "Posits that LLMs often simulate individuals poorly because pretraining on uncontextualized web data misses the situated context of a person's decisions and thoughts over time. Introduces HumanLLM, a foundation model fine-tuned on the Cognitive Genome Dataset, which distills profiles, behaviors, and thinking patterns from over 5.5 million user logs drawn from Reddit, Twitter, Blogger, and Amazon. Compared with base models, HumanLLM better predicts user actions and inner thoughts, mimics writing styles and preferences more accurately, and generates more authentic user profiles. It also shows significant gains on out-of-domain social intelligence benchmarks."
       },
       {
+       "anchor": "paper-agent-a-b-automated-and-scalable-a-b-testing-on-live-websites-with-interactive-llm-agents",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Lu, Yuxuan, et al",
+       "title": "Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents",
+       "venue": "Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems: 1–12",
+       "note": "",
+       "year": 2026,
+       "month": 4,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.1145/3772363.3799039",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Simulates A/B tests of web designs with persona-conditioned LLM agents that act on live web pages: searching, clicking, filtering and buying. Interviews with six industry practitioners shaped the system. In an Amazon.com case study, 1,000 agents ran a between-subject test whose outcomes moved in the same direction as a parallel human A/B test with about 2 million users."
+      },
+      {
        "anchor": "paper-generative-augmented-inference",
        "dataset_anchor": null,
        "canonical": null,
@@ -1780,6 +1834,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Addresses how to combine noisy LLM measurements of preferences and opinions that shift with the prompt, persona and model checkpoint. Proposes Human Mimicry Calibration (HuMCal), a post hoc method that learns credibility weights over elicitation variants from aggregate human benchmarks alone and does at least as well as any fixed weighting rule on the calibration data. In a market structure study with US bank card transactions and a public opinion study with Pew data, HuMCal improves alignment with human benchmarks and mostly beats heuristic baselines out of sample."
+      },
+      {
+       "anchor": "paper-data-driven-persona-conditioned-agents-for-a-b-test-simulation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Benomar, Ziyad, Weronika Łajewska, Leonardo Perelli, and Saab Mansour",
+       "title": "Data-Driven Persona-Conditioned Agents for A/B Test Simulation",
+       "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track: 1323–1338",
+       "note": "",
+       "year": 2026,
+       "month": 10,
+       "published": true,
+       "label": null,
+       "url": "https://doi.org/10.18653/2026.emnlp-industry.79",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Predicts A/B test outcomes with LLM agents conditioned on personas built from anonymized user behavior: activity patterns, engagement signals and inferred demographics. It treats simulation as a structured question task and compares question formats, persona data sources, persona depth against population diversity, and subsampling. On 40 A/B tests with two metric types, the best setup reaches 0.75 to 0.80 directional accuracy."
       },
       {
        "anchor": "paper-when-persona-simulations-are-informative-graph-structured-signals-for-pluralistic-opinion-sensing",
@@ -1962,6 +2034,24 @@
        "tldr": "Proposes LLM-SAA, in which an LLM generates an estimated distribution, such as simulated consumer willingness to pay, and a decision is then optimized under that distribution. Introduces metrics that judge these generated distributions by the decisions they lead to. Tests the approach on assortment optimization, pricing and newsvendor problems. The distributions prove practically useful, especially when data is scarce, while measures that ignore the decision, such as Wasserstein distance, can be misleading."
       },
       {
+       "anchor": "paper-simgym-traffic-grounded-browser-agents-for-offline-a-b-testing-in-e-commerce",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Castelo, Alberto, et al",
+       "title": "SimGym: Traffic-Grounded Browser Agents for Offline A/B Testing in E-Commerce",
+       "venue": "arXiv:2602.01443",
+       "note": "",
+       "year": 2026,
+       "month": 2,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2602.01443",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Runs offline A/B tests of e-commerce UI changes with LLM browser agents that act as synthetic buyers. Buyer profiles and intents come from each shop's production traffic and are grouped into behavioral archetypes, and cohort-weighted sessions run on control and treatment storefronts. Checked against the outcomes of real UI changes on a major e-commerce platform, the agents' predicted shifts align with the observed ones without alignment training, and an experiment cycle drops from weeks to under an hour."
+      },
+      {
        "anchor": "paper-syn-digits-a-synthetic-control-framework-for-calibrated-digital-twin-simulation",
        "dataset_anchor": null,
        "canonical": null,
@@ -2050,6 +2140,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Proposes statistical principles for drawing provably valid conclusions from synthetic data, such as LLM silicon samples or LLM-as-a-judge outputs, which can be biased, noisy, and misspecified. The central condition, task exchangeability, requires that researchers can identify historical tasks with real data that are exchangeable with the current task in a suitable mathematical sense. The paper develops inference methods under this condition, with extensions that keep guarantees beyond exchangeability, and applies them to public opinion surveys with silicon samples and to AI evaluation with autoraters."
+      },
+      {
+       "anchor": "paper-statistical-foundations-of-llm-based-a-b-testing-a-surrogacy-framework-for-human-causal-inference",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Persson, Joel, Mårten Schultzberg, and Sebastian Ankargren",
+       "title": "Statistical Foundations of LLM-based A/B Testing: A Surrogacy Framework for Human Causal Inference",
+       "venue": "arXiv:2606.17165",
+       "note": "",
+       "year": 2026,
+       "month": 6,
+       "published": false,
+       "label": null,
+       "url": "https://arxiv.org/abs/2606.17165",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks when a treatment effect estimated on LLM responses recovers the effect for humans. Adapting surrogate-endpoint theory, it shows that calibrating LLM outcomes to human outcomes identifies the average treatment effect under conditions weaker than distributional equivalence, and gives a falsification test and a bias bound. On the Upworthy headline-test archive, raw LLM outputs recover 39% of the human effect, and nonparametric calibration closes the gap."
       },
       {
        "anchor": "paper-where-synthetic-respondents-fail-diagnosing-local-validity-in-llm-augmented-preference-measurement",
@@ -2416,6 +2524,24 @@
        "data_desc": "Persona-simulation benchmark of 5,687 instances (2,000 social, 2,500 interpersonal, 1,187 narrative).",
        "dataset": true,
        "tldr": "Introduces TwinVoice, a benchmark for evaluating how well LLMs simulate individual personas in real-world contexts, in response to evaluations that rely on synthetic dialogues and lack fine-grained analysis. It covers three dimensions: Social Persona (public social interactions), Interpersonal Persona (private dialogues), and Narrative Persona (role-based expression). Evaluation is split into six capabilities: opinion consistency, memory recall, logical reasoning, lexical fidelity, persona tone, and syntactic style. Advanced models reach moderate accuracy in persona simulation but still fall short on syntactic style and memory recall."
+      },
+      {
+       "anchor": "paper-shopgym-an-integrated-framework-for-realistic-simulation-and-scalable-benchmarking-of-e-commerce-web-agents",
+       "dataset_anchor": "dataset-shopgym-an-integrated-framework-for-realistic-simulation-and-scalable-benchmarking-of-e-commerce-web-agents",
+       "canonical": null,
+       "authors": "Savadikar, Chinmay, et al",
+       "title": "ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents",
+       "venue": "NeurIPS 2026, Evaluations and Datasets Track",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": true,
+       "label": "mlnlp",
+       "url": "https://arxiv.org/abs/2605.16116",
+       "data_url": "https://github.com/agentic-foundation-modeling-research/shop-gym",
+       "data_desc": "Sandbox e-commerce shops built from live storefronts and 224 shopping-agent tasks across six shops (three synthetic, three from real data), with the generation code.",
+       "dataset": true,
+       "tldr": "Converts live storefronts into self-contained, resettable sandbox shops and generates benchmark tasks for shopping web agents across seven skill categories, grounded in each shop's catalog, navigation and policies. On 224 tasks over six shops (three synthetic, three built from real data), the synthetic shops keep the structure of live storefronts, and agent success rates on them track those on the live shops. Generating a shop costs about $60."
       },
       {
        "anchor": "dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
@@ -4060,6 +4186,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-12-02",
- "revision": "7f59da8"
+ "updated": "2026-12-05",
+ "revision": "234091b"
 }
