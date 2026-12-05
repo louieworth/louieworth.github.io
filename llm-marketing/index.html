@@ -27,6 +27,7 @@
     --gen: #b25b2a;
     --alg: #7a4db0;
     --utd: #0f766e;
+    --top: #15803d;
     --ns: #be123c;
     --ml: #92400e;
     --focus: #2563eb;
@@ -52,6 +53,7 @@
       --gen: #eba06f;
       --alg: #bb98ea;
       --utd: #5eead4;
+      --top: #86efac;
       --ns: #fb7185;
       --ml: #fbbf24;
       --focus: #93b4ff;
@@ -150,6 +152,7 @@
   .vchip:active { transform: scale(0.98); }
   .vchip[aria-pressed="true"] { background: var(--t); color: var(--bg); }
   .proof .updated { padding: 0 var(--s-75); }
+  .venue-note { flex-basis: 100%; margin: 0; }
   @media (prefers-reduced-motion: no-preference) {
     .hero > * { animation: rise .8s var(--ease) backwards; }
     .hero > :nth-child(2) { animation-delay: 60ms; }
@@ -175,7 +178,8 @@
   .dot.dim { opacity: .14; }
   /* Hovering a direction or venue previews its dots before any click. */
   #cols[data-pc="1"] .dot:not([data-c="1"]), #cols[data-pc="2"] .dot:not([data-c="2"]), #cols[data-pc="3"] .dot:not([data-c="3"]),
-  #cols[data-pv="utd24"] .dot:not([data-v="utd24"]), #cols[data-pv="natsci"] .dot:not([data-v="natsci"]), #cols[data-pv="mlnlp"] .dot:not([data-v="mlnlp"]) { opacity: .14; }
+  #cols[data-pv="utd24"] .dot:not([data-v~="utd24"]), #cols[data-pv="top"] .dot:not([data-v~="top"]),
+  #cols[data-pv="natsci"] .dot:not([data-v~="natsci"]), #cols[data-pv="mlnlp"] .dot:not([data-v~="mlnlp"]) { opacity: .14; }
   .year { display: flex; align-items: baseline; gap: var(--s-75); margin-top: var(--s-100); padding-top: var(--s-75); border-top: 1px solid var(--line); }
   @media (prefers-reduced-motion: no-preference) {
     .dot { animation: pop .7s var(--ease) backwards; animation-delay: var(--d); }
@@ -354,6 +358,7 @@
     <div class="actions">
       <a class="btn button-md" href="#catalogue" id="browse">Browse the papers</a>
       <div class="proof button-sm" id="proof" role="group" aria-label="Venue"></div>
+      <p class="venue-note caption-2 muted">Top journals: UTD24 plus the <a href="https://www.stern.nyu.edu/sites/default/files/assets/documents/Marketing%20Dpt%20Top%20Journal%20List%2012.16.20.pdf" target="_blank" rel="noopener">NYU Stern Marketing top-tier journal list</a> (2020). Nature and Science journals carry their own label.</p>
     </div>
     <figure class="field" id="field" aria-label="Papers by year and research direction">
       <div class="cols" id="cols" aria-hidden="true"></div>
@@ -415,8 +420,10 @@
 (() => {
   const COLORS = { "1": "var(--sim)", "2": "var(--gen)", "3": "var(--alg)" };
   const SHORT = { "1": "Consumer simulation", "2": "Content generation", "3": "Model augmentation" };
-  const VENUES = { utd24: "UTD24", natsci: "Nature & Science", mlnlp: "ML & NLP" };
-  const VCOLOR = { utd24: "var(--utd)", natsci: "var(--ns)", mlnlp: "var(--ml)" };
+  const VENUES = { utd24: "UTD24", top: "Top journals", natsci: "Nature & Science", mlnlp: "ML & NLP" };
+  const VCOLOR = { utd24: "var(--utd)", top: "var(--top)", natsci: "var(--ns)", mlnlp: "var(--ml)" };
+  // Top journals contains every UTD24 journal, so those papers carry both labels. Nature and Science stay separate.
+  const VNOTE = { top: "UTD24 plus the NYU Stern Marketing top-tier journal list (2020). Nature and Science journals have their own label." };
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const ICON = {
     caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
@@ -454,7 +461,7 @@
   const sentence = s => s.replace(/\b([A-Z])([a-z]+)\b/g, (m, a, b, i) => i === 0 ? m : a.toLowerCase() + b);
   const capital = s => s ? s[0].toUpperCase() + s.slice(1) + "." : "";
   const longDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
-  const tag = e => e.label ? el("span", { class: "tag caption-3", style: `--t:${VCOLOR[e.label]}` }, VENUES[e.label]) : null;
+  const tag = e => (e.labels || []).map(k => el("span", { class: "tag caption-3", style: `--t:${VCOLOR[k]}`, title: VNOTE[k] }, VENUES[k]));
   // Every paper in the list once, with its direction (dataset sections repeat a few papers).
   const listed = () => data.categories.flatMap(c => c.subsections.flatMap(s => s.entries.filter(e => !e.canonical).map(e => [e, c.id])));
   const total = () => data.categories.reduce((s, c) => s + c.count, 0);
@@ -542,7 +549,7 @@
       const dots = these.map(([e, cid], i) => {
         field.push([e, cid]);
         // Plain spans rather than links: rows of empty links look like trackers to some content blockers, which hide them.
-        return el("span", { class: "dot", "data-k": field.length - 1, "data-c": cid, "data-v": e.label,
+        return el("span", { class: "dot", "data-k": field.length - 1, "data-c": cid, "data-v": (e.labels || []).join(" "),
           style: `--c:${COLORS[cid]}; --d:${300 + ci * 90 + Math.min(i, 40) * 12}ms` });
       });
       cols.append(el("div", { class: "col" }, el("div", { class: "dots" }, dots),
@@ -582,9 +589,9 @@
     const rows = listed(), n = total();
     const proof = document.getElementById("proof");
     Object.keys(VENUES).forEach(k => {
-      const c = rows.filter(([e]) => e.label === k).length;
+      const c = rows.filter(([e]) => (e.labels || []).includes(k)).length;
       if (c) proof.append(el("button", { class: "vchip", type: "button", "data-venue": k, style: `--t:${VCOLOR[k]}`,
-        "aria-label": `${VENUES[k]}, ${c} papers`, onclick: () => setVenue(k) }, VENUES[k], el("span", { "aria-hidden": "true" }, String(c))));
+        "aria-label": `${VENUES[k]}, ${c} papers`, title: VNOTE[k], onclick: () => setVenue(k) }, VENUES[k], el("span", { "aria-hidden": "true" }, String(c))));
     });
     proof.append(el("span", { class: "updated caption-2 muted" }, `Updated ${longDate(data.updated)}`));
     document.getElementById("foot").textContent = `${n} papers. Updated ${longDate(data.updated)}.`;
@@ -605,7 +612,7 @@
     preview("#proof .vchip", "pv", "venue");
     const venues = document.getElementById("venues");
     Object.entries(VENUES).forEach(([k, v]) => venues.append(el("button", { class: "chip", type: "button", "data-venue": k,
-      style: `--c:${VCOLOR[k]}`, onclick: () => setVenue(k) }, v)));
+      style: `--c:${VCOLOR[k]}`, title: VNOTE[k], onclick: () => setVenue(k) }, v)));
 
     // Foundational papers take the colour of the direction they are filed under, if any.
     const home = new Map(data.categories.flatMap(c => c.subsections.flatMap(s => s.entries.map(e => [e.title, c.id]))));
@@ -615,7 +622,7 @@
   }
 
   function matches(e) {
-    if (state.venue && e.label !== state.venue) return false;
+    if (state.venue && !(e.labels || []).includes(state.venue)) return false;
     if (state.published && !e.published) return false;
     if (state.datasets && !e.data_url) return false;
     if (state.q) {
