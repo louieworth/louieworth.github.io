@@ -124,7 +124,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 134,
+   "count": 135,
    "subsections": [
     {
      "id": "1.1",
@@ -2032,6 +2032,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Addresses the unrealistic rating distributions LLMs produce when asked directly for numerical survey ratings. Proposes semantic similarity rating (SSR), which has the model write a free text response and maps it to a Likert distribution through embedding similarity with reference statements. On 57 personal care product surveys with 9,300 human responses, SSR reaches 90% of human test-retest reliability and keeps distributions realistic, with Kolmogorov-Smirnov similarity above 0.85. The synthetic respondents also give qualitative feedback explaining their ratings."
+      },
+      {
+       "anchor": "paper-foundation-priors",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Misra, Sanjog",
+       "title": "Foundation Priors",
+       "venue": "arXiv:2512.01107",
+       "note": "",
+       "year": 2025,
+       "month": 11,
+       "published": false,
+       "labels": [],
+       "url": "https://arxiv.org/abs/2512.01107",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes treating foundation-model outputs as draws from a prior predictive distribution rather than as observed data, since synthetic data reflect both the model's learned patterns and the user's expectations, prompt choices and trust in the model. Derives the foundation prior as an exponentially tilted, generalized Bayesian update of the user's prior, with a trust parameter that sets the weight on synthetic data. Shows how to use it in standard econometric workflows, including a two-step random-coefficients estimator for discrete choice that learns from LLM-generated choices, and partially linear models with synthetic covariates."
       },
       {
        "anchor": "paper-from-model-choice-to-model-belief-establishing-a-new-measure-for-llm-based-research",
@@ -4399,5 +4417,5 @@
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
  "updated": "2026-12-05",
- "revision": "e47cb3e"
+ "revision": "9c4432e"
 }
