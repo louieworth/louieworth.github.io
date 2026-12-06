@@ -2743,7 +2743,7 @@
   {
    "id": "2",
    "name": "Content Generation and Personalization",
-   "count": 52,
+   "count": 62,
    "subsections": [
     {
      "id": "2.1",
@@ -2788,6 +2788,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Develops an AI-enabled customer care journey for emotionally charged interactions, running from accurate emotion recognition to empathetic response, emotional management support, and emotional connection. Marketing requirements for each stage come from in-depth interviews with top managers and a survey of chief marketing officers, and comparing them with the current feeling capabilities of generative AI shows the technical challenges engineers must address. The article closes with tenets for practice and research, including checking emotion recognition against marketing emotion theories, prompt engineering, \"response engineering\" to personalize emotion management, and using GenAI to raise both customer well-being and lifetime value."
+      },
+      {
+       "anchor": "paper-the-power-of-generative-marketing-can-generative-ai-create-superhuman-visual-marketing-content",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Hartmann, Jochen, Yannick Exner, and Samuel Domdey",
+       "title": "The power of generative marketing: Can generative AI create superhuman visual marketing content?",
+       "venue": "International Journal of Research in Marketing 42(1): 13–31",
+       "note": "",
+       "year": 2024,
+       "month": 9,
+       "published": true,
+       "labels": [],
+       "url": "https://doi.org/10.1016/j.ijresmar.2024.09.002",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Compares AI-generated with human-made marketing images. Seven text-to-image models, including DALL-E 3, Midjourney v6 and Stable Diffusion XL Turbo, create 10,320 images from 2,400 human-made inputs, and 254,400 human ratings find the AI images can beat human ones on quality, realism and aesthetics. Given identical creative briefs, the best AI images also beat commissioned freelancers on ad creativity and ad attitudes. In a field test with more than 173,000 impressions, AI banner ads reached up to 50% higher click-through than professional stock photos. Releases the GenImageNet dataset."
       },
       {
        "anchor": "paper-the-direct-effect-of-managerial-responses-when-politeness-backfires",
@@ -2846,6 +2864,26 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Tests personalized video ads made with generative AI in a mobile field experiment on WhatsApp with a large e-commerce brand selling sustainable products. Users are randomly assigned to GenAI personalized videos, personalized image ads, or generic videos, with personalization based on each person's purchase history. GenAI personalized videos raise engagement by six to nine percentage points over both baselines, and the gains hold across gender and location. Rough calculations suggest large cost savings and productivity gains, though effects may not carry over to other marketing contexts."
+      },
+      {
+       "anchor": "paper-is-relevancy-everything-a-deep-learning-approach-to-understand-the-effect-of-image-text-congruence",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Cao, Jingcun, Xiaolin Li, and Lingling Zhang",
+       "title": "Is Relevancy Everything? A Deep-Learning Approach to Understand the Effect of Image-Text Congruence",
+       "venue": "Management Science 71(12): 10579–10602",
+       "note": "",
+       "year": 2025,
+       "month": 5,
+       "published": true,
+       "labels": [
+        "utd24"
+       ],
+       "url": "https://doi.org/10.1287/mnsc.2022.01896",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Measures how well a product's image matches its text description with a two-branch network built on wide residual networks and BERT. On data from an online reading platform, the effect of image-text congruence on consumer preference is U-shaped: products whose image and text are highly or weakly congruent do better than those in the middle. Experiments establish the effect causally and probe its mechanisms, and two more settings test whether the measure and the finding generalize, with advice on pairing images and text on digital platforms."
       },
       {
        "anchor": "paper-the-impact-of-verbal-and-visual-content-on-consumer-engagement-in-social-media-marketing",
@@ -2946,6 +2984,26 @@
        "tldr": "Compares organic ChatGPT referral traffic with traditional digital channels, using 12 months of first-party data from 973 e-commerce websites with $20 billion in combined revenue, including over 50,000 ChatGPT-referred and 164 million other transactions. One year after launch, this traffic converts and earns per session above paid social but below all other traditional channels, with stronger results in complex product categories. Bounce rates are favorable but sessions are shorter, and conversion rates rise over time while order values fall, yielding only moderate revenue gains. The channel currently serves niche informational needs of proficient consumers rather than broad conversion."
       },
       {
+       "anchor": "paper-frontiers-discrimination-against-femininity-in-headshots-a-field-experiment-with-ai-enabled-controllable-stimuli-generation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Luo, Lan E., and Olivier Toubia",
+       "title": "Frontiers: Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation",
+       "venue": "Marketing Science",
+       "note": "",
+       "year": 2026,
+       "month": 9,
+       "published": true,
+       "labels": [
+        "utd24"
+       ],
+       "url": "https://doi.org/10.1287/mksc.2024.1176",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Generates realistic headshots that differ only in femininity, by steering the latent dimensions of a StyleGAN2 face generator with natural-language prompts. In a field experiment, more feminine headshots drew clearly fewer responses from prospective customers, independent of gender identity, although online lab participants rated the same faces as more trustworthy and competent as femininity rose. Argues that gender-blind policies miss this bias and that studies ignoring headshots may understate gender discrimination."
+      },
+      {
        "anchor": "paper-generative-ai-and-sales-productivity-field-experiments-in-online-retail",
        "dataset_anchor": null,
        "canonical": null,
@@ -2964,6 +3022,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Measures the short-term effect of generative AI on sales through large-scale randomized field experiments with millions of users and products on a leading cross-border online retail platform, which added GenAI to seven workflows in customer service, product matching, advertising, and seller services. Effects range from no detectable impact to 16.3% higher sales, depending on GenAI's marginal contribution over existing practice, implying roughly $5 per consumer per year across the four applications with positive effects. Gains come mainly from higher conversion rather than larger carts, return rates and ratings do not worsen, and less experienced consumers gain more."
+      },
+      {
+       "anchor": "paper-unboxing-engagement-in-youtube-influencer-videos-an-attention-based-approach",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Rajaram, Prashant, and Puneet Manchanda",
+       "title": "Unboxing Engagement in YouTube Influencer Videos: An Attention-Based Approach",
+       "venue": "arXiv:2012.12311",
+       "note": "",
+       "year": 2020,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://arxiv.org/abs/2012.12311",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Predicts engagement with long-form YouTube influencer videos from their text, audio and images, using an interpretable deep learning model whose attention points to the video elements that matter, with fine-tuned BERT for the text. What is said (words) predicts engagement better than how it is said (images or sound). In the first 30 seconds, sounds such as brand mentions and music go with the sentiment of comments, while images of people and packaged goods go with the like-dislike ratio. Draws implications for influencers, brands and agencies."
       },
       {
        "anchor": "paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas",
@@ -3092,6 +3168,24 @@
        "tldr": "Measures how Google's AI Overviews affect clicks to outside websites, using a field experiment with a Chrome extension that randomly shows users regular Google Search or a version with the summaries removed. When an AI Overview appears, organic outbound clicks fall by 39.8% and searches with no click rise by 34.5%, while sponsored clicks and search frequency do not change. Users report no gain in search quality or ease of finding information. A smaller test of AI Mode suggests even larger traffic losses for publishers."
       },
       {
+       "anchor": "paper-summarize-or-tease-how-thumbnails-represent-videos-and-shape-viewing-decisions",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Yang, Jasmine Y., and Oded Netzer",
+       "title": "Summarize or Tease: How Thumbnails Represent Videos and Shape Viewing Decisions",
+       "venue": "",
+       "note": "",
+       "year": 2026,
+       "month": 5,
+       "published": false,
+       "labels": [],
+       "url": "https://yyang24.github.io/papers/What_Makes_for_A_Good_Thumbnail.pdf",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether a video thumbnail should summarize the video or tease it. Multimodal LLMs and computer vision turn thumbnails and videos into interpretable features, studied with YouTube data and an experiment on CTube, a video platform the authors built to randomize thumbnails, through a joint model of video choice and watch time. Visually striking teaser thumbnails raise clicks but not viewing, and viewers quit more when the video departs from its thumbnail. Choosing thumbnails optimally raises aggregate watch time by up to about 10%."
+      },
+      {
        "anchor": "paper-modeling-engagement-with-brand-and-organizational-tiktok-videos-using-machine-assisted-theory-ensemble-annotation",
        "dataset_anchor": null,
        "canonical": null,
@@ -3116,6 +3210,24 @@
      "name": "Methods and Improvements",
      "entries": [
       {
+       "anchor": "paper-complementing-human-effort-in-online-reviews-a-deep-learning-approach-to-automatic-content-generation-and-review-synthesis",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Carlson, Keith, Praveen K. Kopalle, Allen Riddell, et al",
+       "title": "Complementing human effort in online reviews: A deep learning approach to automatic content generation and review synthesis",
+       "venue": "International Journal of Research in Marketing 40(1): 54–74",
+       "note": "",
+       "year": 2022,
+       "month": 2,
+       "published": true,
+       "labels": [],
+       "url": "https://doi.org/10.1016/j.ijresmar.2022.02.004",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Adapts the Transformer architecture to write online reviews. For wine, it generates expert-style reviews from a small set of product metadata, and human judges in a Turing-test style evaluation found them hard to tell apart from expert reviews. For beer, it writes syntheses that summarize the ideas across many reviews of one product, also evaluated by people. Frames the system as a first-draft tool that helps reviewers rather than replacing them."
+      },
+      {
        "anchor": "paper-ipl-leveraging-multimodal-large-language-models-for-intelligent-product-listing",
        "dataset_anchor": null,
        "canonical": null,
@@ -3132,6 +3244,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Introduces IPL, a tool that helps inexperienced sellers on the C2C platform Xianyu write product descriptions by uploading photos, using attributes such as category, brand, color, and condition. Domain-specific instruction tuning of multimodal LLMs and multimodal retrieval-augmented generation let it imitate the platform's content style. In evaluation, the underlying model outperforms the base model on domain-specific tasks and hallucinates less. In production, 72% of users publish listings based on the generated content, and these listings score 5.6% higher on quality than listings written without AI assistance."
+      },
+      {
+       "anchor": "paper-hypothesis-generation-with-large-language-models",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Zhou, Yangqiaoyu, Haokun Liu, Tejes Srivastava, et al",
+       "title": "Hypothesis Generation with Large Language Models",
+       "venue": "1st Workshop on NLP for Science (NLP4Science) at EMNLP 2024: 117–139",
+       "note": "",
+       "year": 2024,
+       "month": 11,
+       "published": true,
+       "labels": [],
+       "url": "https://doi.org/10.18653/v1/2024.nlp4science-1.10",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Uses LLMs to generate hypotheses from labeled data. It starts from hypotheses drawn from a few examples and updates them iteratively, with a reward function inspired by multi-armed bandits that balances exploring new hypotheses against refining good ones. The hypotheses predict better than few-shot prompting, raising accuracy by 31.7% on a synthetic task and by 3.3% to 24.9% on three real tasks, which include detecting deceptive hotel reviews and predicting headline popularity, and they beat supervised learning on two of them."
       },
       {
        "anchor": "paper-long-term-ad-memorability-understanding-generating-memorable-ads",
@@ -3170,6 +3300,26 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Asks how consumer culture researchers can use generative AI to produce insights from qualitative and textual data, and what opportunities and challenges these tools bring. Drawing on interviews with researchers who use them, the authors identify theoretical, embodied, empirical, and historical contextual dimensions that shape human-AI collaboration. They then propose a set of collaborative practices and practical guidelines for integrating GenAI into the research process to generate new and meaningful insights into consumer culture and society."
+      },
+      {
+       "anchor": "paper-sparse-autoencoders-for-hypothesis-generation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Movva, Rajiv, Kenny Peng, Nikhil Garg, et al",
+       "title": "Sparse Autoencoders for Hypothesis Generation",
+       "venue": "ICML 2025, PMLR 267: 44997–45023",
+       "note": "",
+       "year": 2025,
+       "month": 7,
+       "published": true,
+       "labels": [
+        "mlnlp"
+       ],
+       "url": "https://proceedings.mlr.press/v267/movva25a.html",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces HypotheSAEs, which proposes hypotheses about what in a text predicts an outcome, such as which headline features drive clicks. It trains a sparse autoencoder on text embeddings, keeps the features that predict the target, and has an LLM describe each one in plain language. Against baselines it recovers more reference hypotheses on synthetic data (F1 at least 0.06 higher) and finds about twice as many significant hypotheses on real data, with 1 to 2 orders of magnitude less compute than LLM-only methods. Applied to drivers of engagement with online headlines and to partisan differences in Congressional speeches."
       },
       {
        "anchor": "paper-mindfuse-towards-genai-explainability-in-marketing-strategy-co-creation",
@@ -3422,6 +3572,24 @@
        "tldr": "Fine-tunes a language model on A/B test results so that it rewrites lower-performing marketing content into higher-performing content. Within-experiment comparisons supply the direction of improvement, and the resulting improver can refine content drafted by any baseline, such as a human expert. In a field experiment covering 36 new email campaigns and 283 million impressions, subject lines improved by the aligned model earn 33% higher click-through rates than those from unassisted experts. A general-purpose model with 30 times as many parameters does not improve outcomes, suggesting that alignment to experimental data adds value beyond scale."
       },
       {
+       "anchor": "paper-words-that-work-using-large-language-models-to-generate-and-refine-hypotheses-from-text",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Batista, Rafael M., and James Ross",
+       "title": "Words that Work: Using Large Language Models to Generate and Refine Hypotheses from Text",
+       "venue": "SSRN 4926398",
+       "note": "",
+       "year": 2024,
+       "month": 9,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4926398",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Generates and refines hypotheses about which features of language drive engagement, by combining LLMs, machine learning and psychology experiments. Applied to more than 60,000 headlines from more than 32,000 A/B tests, it produces hypotheses that are interpretable, novel and testable, and then checks them in experiments. Presented as a data-driven discovery tool for researchers and organizations that want to pool insights from many marketing experiments."
+      },
+      {
        "anchor": "paper-transforming-the-voice-of-the-customer-large-language-models-for-identifying-customer-needs",
        "dataset_anchor": null,
        "canonical": null,
@@ -3474,6 +3642,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Introduces GPT², a framework that personalizes LLM-generated content by jointly modeling users' non-textual interactions and the text they prefer. An attention-based user model extracts latent preference factors from each user's interaction history and turns them into soft prompts that guide fine-tuning and steer generation toward individual tastes. In headline generation with Microsoft News data and question answering on Zhihu, GPT² outperforms generic and personalized LLM benchmarks and captures heterogeneous linguistic preferences. Generative targeting can complement discriminative targeting and address cold start for content with little prior feedback."
+      },
+      {
+       "anchor": "paper-guided-creativity-ai-intermediation-for-enhancing-originality-and-quality-in-visual-design",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Wu, Xuekang, Guy Aridor, and Artem Timoshenko",
+       "title": "Guided Creativity: AI Intermediation for Enhancing Originality and Quality in Visual Design",
+       "venue": "SSRN 5371575",
+       "note": "",
+       "year": 2025,
+       "month": 7,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5371575",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes AI intermediation: rather than showing designers the leading entries in a contest, show them variations of those entries synthesized by a generative image model. The variations keep core elements such as visual motifs, color palettes and composition while varying the style. In a field experiment with professional designers in logo design contests, designers shown AI variations produced higher-quality work than those shown no exemplars and more original work than those shown the original exemplars."
       },
       {
        "anchor": "paper-from-what-works-to-why-it-works-knowledge-guided-fine-tuning-for-content-generation",
@@ -3783,7 +3969,7 @@
   {
    "id": "3",
    "name": "Model and Algorithm Augmentation",
-   "count": 31,
+   "count": 37,
    "subsections": [
     {
      "id": "3.1",
@@ -3904,6 +4090,26 @@
        "tldr": "Responds to the opacity of advertising platforms such as Meta Ads, whose targeting, pricing, and relevance assessments rely on data and algorithms that advertisers cannot see. Proposes machine learning techniques that analyze ad content and predict the click-through rates of new advertising content. Also introduces SODA, a system that combines LLMs with explainable AI, in particular modern text-image models, to help marketers interpret large volumes of complex data such as competitors' ads. The goal is better collaboration between human marketers and AI systems in digital advertising."
       },
       {
+       "anchor": "paper-can-ai-and-ai-hybrids-detect-persuasion-skills-salesforce-hiring-with-conversational-video-interviews",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Chakraborty, Ishita, Khai Chiong, Howard Dover, et al",
+       "title": "Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews",
+       "venue": "Marketing Science 44(1): 30–53",
+       "note": "",
+       "year": 2024,
+       "month": 9,
+       "published": true,
+       "labels": [
+        "utd24"
+       ],
+       "url": "https://doi.org/10.1287/mksc.2023.0149",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Builds AI and AI-human hybrid models that score sales candidates' persuasion skills from conversational video interviews, combining what applicants say with their voice and body language. Trained on 195 fifteen-minute role-play interviews in which applicants sell a software product, the models predict expert ratings, and adding one human evaluator to the AI improves accuracy. Suggests using AI to screen out the weakest applicants early and leaving the final round to sales managers."
+      },
+      {
        "anchor": "paper-jump-starting-bandits-with-llm-generated-prior-knowledge",
        "dataset_anchor": null,
        "canonical": null,
@@ -3942,6 +4148,26 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Asks how to identify the most engaging headlines, using 17,681 headline A/B tests from Upworthy. Purely LLM approaches fall short: prompting performs poorly, and OpenAI embeddings and a fine tuned Llama-3-8B are only slightly better than random. Proposes LOLA, which pairs the best LLM approach with an Upper Confidence Bound algorithm that adjusts traffic over time to maximize clicks. LOLA beats standard A/B testing, pure bandit algorithms and LLM methods alone, especially when experimental traffic is limited."
+      },
+      {
+       "anchor": "paper-ai-for-customer-journeys-a-transformer-approach",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Lu, Zipei, and P. K. Kannan",
+       "title": "AI for Customer Journeys: A Transformer Approach",
+       "venue": "Journal of Marketing Research 63(1): 1–26",
+       "note": "",
+       "year": 2025,
+       "month": 5,
+       "published": true,
+       "labels": [
+        "utd24"
+       ],
+       "url": "https://doi.org/10.1177/00222437251347268",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Models a customer journey the way an LLM models a sentence: a transformer treats each touchpoint as a token, and a heterogeneous-mixture multi-head self-attention mechanism lets touchpoint effects differ across customers. The attention patterns show both population-wide trends and relationships between touchpoints within each journey. In a multichannel marketing application and in simulations, it predicts conversions more accurately than hidden Markov, point-process and LSTM models, which helps managers pick high-potential customers to target."
       },
       {
        "anchor": "paper-leadre-multi-faceted-knowledge-enhanced-llm-empowered-display-advertisement-recommender-system",
@@ -3998,6 +4224,44 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Proposes AdGazer, a theory-informed machine learning procedure for contextual advertising that organizes high- and low-level features of ads and contexts, predicts ad and brand attention with XGBoost, and assigns ads to contexts with an optimization algorithm. A multimodal LLM extracts high-level topics that predict the ad-context match. On an eye-tracking database of 3,531 digital display ads and their contexts, AdGazer reaches holdout correlations of .83 for ad gaze and .80 for brand gaze, outperforming VGG16 and ResNet50 and generalizing better to out-of-distribution ads. Context features contribute at least 33% to predicted ad gaze and about 20% to predicted brand gaze."
+      },
+      {
+       "anchor": "paper-demand-estimation-with-text-and-image-data",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Compiani, Giovanni, Ilya Morozov, and Stephan Seiler",
+       "title": "Demand Estimation with Text and Image Data",
+       "venue": "RAND Journal of Economics 57(4): 861–877",
+       "note": "",
+       "year": 2026,
+       "month": 3,
+       "published": true,
+       "labels": [],
+       "url": "https://doi.org/10.1111/1756-2171.70052",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Estimates demand when product attributes are missing or hard to measure, such as visual design. Embeddings that pretrained deep learning models extract from product images and text descriptions enter a mixed logit model and capture substitution patterns. In a choice experiment, the approach predicts second choices much better than standard attribute-based models, and across 40 product categories on Amazon.com the unstructured data consistently inform substitution patterns."
+      },
+      {
+       "anchor": "paper-modeling-dynamic-consumer-preferences-from-few-shot-data-a-meta-learning-approach",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Yin, Mingzhang, Khaled Boughanmi, and Anirban Mukherjee",
+       "title": "Modeling Dynamic Consumer Preferences from Few-Shot Data: A Meta-Learning Approach",
+       "venue": "Journal of Marketing Research",
+       "note": "",
+       "year": 2026,
+       "month": 6,
+       "published": true,
+       "labels": [
+        "utd24"
+       ],
+       "url": "https://doi.org/10.1177/00222437261458290",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Proposes MetaTP, a meta-learning model that personalizes from only a few observations per customer, as with new customers or short sessions. Trained across many session-based tasks, it shares structure across customers and uses a transformer to capture sequential consumption within a session. On sequential consumption of digital products in the lukewarm stage of the customer journey, it beats a wide set of benchmarks at few-shot prediction, shows how preferences evolve, and guides product sequencing and session-completion strategies."
       },
       {
        "anchor": "paper-interpretable-recommendations-and-parameter-grounded-llm-explanations-with-multigraph-attention",
@@ -4116,6 +4380,42 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Asks whether ChatGPT4 can replace domain experts in labeling brands' marketing mix in microblogs, and finds that its labels, unlike crowdsourced ones, are in high agreement with expert labels. An open-source model fine-tuned on these labels, the Synthetic Expert, reaches near-parity with ChatGPT4 while being scalable and perfectly reproducible. Paired with sentiment analysis, it reveals different distributions of consumer sentiment across the marketing mix of 699 brands. The paper also introduces Synthetic Twins, AI-generated replicas of training texts that mitigate privacy, confidentiality, and intellectual property concerns in model training and data sharing."
+      },
+      {
+       "anchor": "paper-sequential-choice-in-ordered-bundles",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Kohli, Rajeev, Kriste Krstovski, Hengyu Kuang, et al",
+       "title": "Sequential choice in ordered bundles",
+       "venue": "arXiv:2410.21670",
+       "note": "",
+       "year": 2024,
+       "month": 10,
+       "published": false,
+       "labels": [],
+       "url": "https://arxiv.org/abs/2410.21670",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Predicts whether a person will consume the next item in an ordered bundle, such as the next song in a playlist. On Spotify data it compares two custom transformers, fine-tuned GPT-3, an LSTM, a reinforcement learning model, two Markov models and a zero-order model, and a custom decoder-only transformer predicts individual choices and aggregate demand best. Its attention weights suggest the next choice weighs all preceding choices about equally. The model can help queue items, forecast item demand and personalize promotions."
+      },
+      {
+       "anchor": "paper-the-market-basket-transformer-a-new-foundation-model-for-retail",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Gabel, Sebastian, and Daniel M. Ringel",
+       "title": "The Market Basket Transformer: A New Foundation Model for Retail",
+       "venue": "SSRN 4335141",
+       "note": "",
+       "year": 2024,
+       "month": 11,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Introduces the Market Basket Transformer, one foundation model pretrained on 20 million shopping baskets that replaces a separate model for each retail analytics task. Its architecture handles unordered product sets, customer identifiers and basket context. It adapts to market structure analysis, in-store category purchase prediction and coupon targeting; a transformer trained only on field experiment data, without pretraining, yields a coupon policy with 24.2% lower incremental revenue. It struggles with rare products and sparse customer histories."
       },
       {
        "anchor": "paper-generative-brand-choice",
@@ -4382,6 +4682,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-12-05",
- "revision": "9c4432e"
+ "updated": "2026-12-06",
+ "revision": "3ab9f80"
 }
