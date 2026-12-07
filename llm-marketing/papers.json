@@ -41,7 +41,7 @@
   {
    "anchor": null,
    "dataset_anchor": null,
-   "canonical": null,
+   "canonical": "paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators",
    "authors": "Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura",
    "title": "AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators",
    "venue": "Journal of Marketing 89(2): 43–70",
@@ -98,7 +98,7 @@
   {
    "anchor": null,
    "dataset_anchor": null,
-   "canonical": null,
+   "canonical": "paper-using-llms-for-market-research",
    "authors": "Brand, James, Ayelet Israeli, and Donald Ngwe",
    "title": "Using LLMs for market research",
    "venue": "Quantitative Marketing and Economics 24(1): Article 14",
@@ -119,7 +119,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 135,
+   "count": 137,
    "subsections": [
     {
      "id": "1.1",
@@ -204,6 +204,26 @@
        "tldr": "Asks whether large language models can substitute for human participants in market research, focusing on perceptual analysis. Proposes a method that produces perceptual analyses from LLM responses using both brand similarity measures and product attribute ratings. Agreement between the human and LLM datasets exceeds 75%. For some product categories, full or partial automation could make market research faster and possibly cheaper, and as models train on larger corpora they may answer more nuanced questions tied to demographics or context."
       },
       {
+       "anchor": "paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura",
+       "title": "AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators",
+       "venue": "Journal of Marketing 89(2): 43–70",
+       "note": "",
+       "year": 2024,
+       "month": 8,
+       "published": true,
+       "labels": [
+        "utd24"
+       ],
+       "url": "https://doi.org/10.1177/00222429241276529",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Examines how combining humans and LLMs can make marketing research faster and more effective, using GPT-4 to replicate a 2019 study with qualitative and quantitative parts for a Fortune 500 food company. In qualitative work, LLMs generate sample profiles, synthetic respondents and interviews, yielding richer data than humans alone and matching humans at identifying themes and summarizing. Expert judges find the hybrid beats either alone. In quantitative work, the LLM gets the direction and sentiment of answers right, and quality improves with few shot prompting and retrieval augmented generation."
+      },
+      {
        "anchor": "paper-the-case-for-synthetic-data",
        "dataset_anchor": null,
        "canonical": null,
@@ -276,6 +296,26 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Presents Anamnesis, an open-source interactive system for demographically controllable survey simulation with LLMs, designed for non-technical users who want to prototype and stress-test survey instruments on virtual populations. It brings the Anthology and Alterity frameworks, which condition model responses on structured narrative backstories, into one web interface and supports open-ended generation, demographic resampling, and image and audio surveys. In case studies replicating parts of Pew's American Trends Panel and emulating New Yorker Caption Contest preferences, it produces opinion distributions closer to real data than standard persona prompting."
+      },
+      {
+       "anchor": "paper-using-llms-for-market-research",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Brand, James, Ayelet Israeli, and Donald Ngwe",
+       "title": "Using LLMs for market research",
+       "venue": "Quantitative Marketing and Economics 24(1): Article 14",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": true,
+       "labels": [
+        "top"
+       ],
+       "url": "https://doi.org/10.1007/s11129-026-09317-x",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": "Asks whether LLMs can help researchers understand consumer preferences, focusing on the distribution of responses by querying GPT-3.5 for hundreds of survey answers per prompt. The responses agree with economic theory and documented consumer behavior, including downward sloping demand curves and state dependence. Willingness to pay estimates for products and features are realistic in size and comparable to those from a recent survey of human consumers. Offers preliminary guidelines for querying GPT-3.5 in marketing and discusses limitations."
       },
       {
        "anchor": "paper-large-language-models-as-simulated-economic-agents-what-can-we-learn-from-homo-silicus",
@@ -447,7 +487,7 @@
      "entries": [
       {
        "anchor": "paper-whose-opinions-do-language-models-reflect",
-       "dataset_anchor": null,
+       "dataset_anchor": "dataset-opinionqa",
        "canonical": null,
        "authors": "Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al",
        "title": "Whose Opinions Do Language Models Reflect?",
@@ -460,8 +500,8 @@
         "mlnlp"
        ],
        "url": "https://proceedings.mlr.press/v202/santurkar23a.html",
-       "data_url": null,
-       "data_desc": "",
+       "data_url": "https://worksheets.codalab.org/worksheets/0x6fb693719477478aac73fc07db333f69",
+       "data_desc": "OpinionQA: 1,498 Pew survey questions with human and model responses.",
        "dataset": false,
        "tldr": "Asks whose opinions language models reflect when they answer subjective questions. Uses public opinion polls to build OpinionQA, a dataset that compares LM opinions with those of 60 US demographic groups on topics from abortion to automation. Current LMs show substantial misalignment with these groups, comparable to the gap between Democrats and Republicans on climate change, and it persists even when models are steered toward a group. Models tuned with human feedback lean left, and groups such as people aged 65 and older and widowed individuals are poorly reflected."
       },
@@ -1188,24 +1228,6 @@
        "tldr": "Asks how well AI-generated synthetic survey data replicate human respondents in organizational research. Compares a survey of 420 Silicon Valley coders and developers with synthetic responses from five leading LLMs. The models produce technically plausible results, but none capture the counterintuitive insights that made the human survey valuable, and their deviations cluster together, leaving the real data as the outlier. The results suggest synthetic responses cannot meaningfully model real social beliefs within organizations and are better used as pre- or post-fieldwork tools for surfacing conventional wisdom, backed by validation protocols and reporting standards."
       },
       {
-       "anchor": "paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
-       "dataset_anchor": null,
-       "canonical": null,
-       "authors": "Wang, Tianyu, Jiajun Li, and Jianghao Lin",
-       "title": "Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with ConsumerSimBench",
-       "venue": "arXiv:2605.17079",
-       "note": "",
-       "year": 2026,
-       "month": 5,
-       "published": false,
-       "labels": [],
-       "url": "https://arxiv.org/abs/2605.17079",
-       "data_url": null,
-       "data_desc": "",
-       "dataset": false,
-       "tldr": "Introduces ConsumerSimBench, a benchmark testing whether LLMs can reconstruct the reactions real consumers voice in public discourse, built from 1,553 Chinese social-media topics and 23,122 rule-audited criteria. Splitting each task into auditable yes-no decisions raises three-judge agreement from 65.8% to 92.1%. Across 13 frontier models, the best, Gemini-3.1-Pro, covers only 47.8% of real reaction criteria, and GPT-5.2 and Claude-4.6 trail far behind despite strong technical-benchmark results. A structured reasoning prompt lowers coverage, while a generate-and-reflect multi-agent pipeline raises one model from 32.9% to 37.6% on a subset."
-      },
-      {
        "anchor": "paper-multilingual-large-language-models-and-cultural-diversity-evidence-from-civic-and-moral-judgments",
        "dataset_anchor": null,
        "canonical": null,
@@ -1243,7 +1265,7 @@
       },
       {
        "anchor": "paper-post-training-makes-large-language-models-less-human-like",
-       "dataset_anchor": null,
+       "dataset_anchor": "dataset-post-training-makes-large-language-models-less-human-like",
        "canonical": null,
        "authors": "Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al",
        "title": "Post-training makes large language models less human-like",
@@ -1254,8 +1276,8 @@
        "published": false,
        "labels": [],
        "url": "https://arxiv.org/abs/2605.07632",
-       "data_url": null,
-       "data_desc": "",
+       "data_url": "https://huggingface.co/datasets/marcelbinz/Psych-201",
+       "data_desc": "Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated.",
        "dataset": false,
        "tldr": "Asks which LLMs best capture human behavior and why, introducing Psych-201, a dataset for measuring behavioral alignment at scale. Post-training, the stage that turns base models into assistants, consistently reduces alignment with human behavior across model families, sizes, and objectives, and the gap widens in newer generations even as base models improve. Persona induction, which conditions models on participant-specific information, does not improve predictions for individuals. The results suggest that the processes used to make LLMs useful assistants also make them less accurate models of human behavior."
       },
@@ -1705,7 +1727,7 @@
       },
       {
        "anchor": "paper-a-foundation-model-to-predict-and-capture-human-cognition",
-       "dataset_anchor": null,
+       "dataset_anchor": "dataset-psych-101-training",
        "canonical": null,
        "authors": "Binz, Marcel, Elif Akata, Matthias Bethge, et al",
        "title": "A foundation model to predict and capture human cognition",
@@ -1718,8 +1740,8 @@
         "natsci"
        ],
        "url": "https://doi.org/10.1038/s41586-025-09215-4",
-       "data_url": null,
-       "data_desc": "",
+       "data_url": "https://huggingface.co/datasets/marcelbinz/Psych-101/tree/main",
+       "data_desc": "Psych-101: 160 experiments, 60,092 participants, 10.7M choices.",
        "dataset": false,
        "tldr": "Introduces Centaur, a model built by fine-tuning a language model on Psych-101, a dataset of behavior recorded trial by trial from more than 60,000 participants making over 10,000,000 choices in 160 experiments. Centaur can simulate any experiment described in natural language. It predicts the behavior of unseen participants better than existing cognitive models and generalizes to new cover stories, modified task structures, and new domains. After fine-tuning, its internal representations become aligned with human neural activity."
       },
@@ -2504,46 +2526,6 @@
        "tldr": "Asks whether large datasets and machine learning can speed the discovery of theories of human decision making. Runs the largest study of risky choice to date and analyzes it by optimizing differentiable decision theories implemented as artificial neural networks. The approach recovers historical findings, shows that existing theories can be improved, and yields a more accurate new model that retains insights from earlier research. Results also indicate that people's choices violate assumptions built into classic decision theories."
       },
       {
-       "anchor": "dataset-opinionqa",
-       "dataset_anchor": "dataset-opinionqa",
-       "canonical": "paper-whose-opinions-do-language-models-reflect",
-       "authors": "Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al",
-       "title": "Whose Opinions Do Language Models Reflect?",
-       "venue": "ICML 2023, PMLR 202: 29971–30004",
-       "note": "",
-       "year": 2023,
-       "month": 7,
-       "published": true,
-       "labels": [
-        "mlnlp"
-       ],
-       "url": "https://proceedings.mlr.press/v202/santurkar23a.html",
-       "data_url": "https://worksheets.codalab.org/worksheets/0x6fb693719477478aac73fc07db333f69",
-       "data_desc": "OpinionQA: 1,498 Pew survey questions with human and model responses.",
-       "dataset": true,
-       "tldr": "Asks whose opinions language models reflect when they answer subjective questions. Uses public opinion polls to build OpinionQA, a dataset that compares LM opinions with those of 60 US demographic groups on topics from abortion to automation. Current LMs show substantial misalignment with these groups, comparable to the gap between Democrats and Republicans on climate change, and it persists even when models are steered toward a group. Models tuned with human feedback lean left, and groups such as people aged 65 and older and widowed individuals are poorly reflected."
-      },
-      {
-       "anchor": "dataset-psych-101-training",
-       "dataset_anchor": "dataset-psych-101-training",
-       "canonical": "paper-a-foundation-model-to-predict-and-capture-human-cognition",
-       "authors": "Binz, Marcel, Elif Akata, Matthias Bethge, et al",
-       "title": "A foundation model to predict and capture human cognition",
-       "venue": "Nature 644: 1002–1009",
-       "note": "",
-       "year": 2025,
-       "month": 7,
-       "published": true,
-       "labels": [
-        "natsci"
-       ],
-       "url": "https://doi.org/10.1038/s41586-025-09215-4",
-       "data_url": "https://huggingface.co/datasets/marcelbinz/Psych-101/tree/main",
-       "data_desc": "Psych-101: 160 experiments, 60,092 participants, 10.7M choices.",
-       "dataset": true,
-       "tldr": "Introduces Centaur, a model built by fine-tuning a language model on Psych-101, a dataset of behavior recorded trial by trial from more than 60,000 participants making over 10,000,000 choices in 160 experiments. Centaur can simulate any experiment described in natural language. It predicts the behavior of unseen participants better than existing cognitive models and generalizes to new cover stories, modified task structures, and new domains. After fine-tuning, its internal representations become aligned with human neural activity."
-      },
-      {
        "anchor": "paper-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation",
        "dataset_anchor": "dataset-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation",
        "canonical": null,
@@ -2682,9 +2664,9 @@
        "tldr": "Converts live storefronts into self-contained, resettable sandbox shops and generates benchmark tasks for shopping web agents across seven skill categories, grounded in each shop's catalog, navigation and policies. On 224 tasks over six shops (three synthetic, three built from real data), the synthetic shops keep the structure of live storefronts, and agent success rates on them track those on the live shops. Generating a shop costs about $60."
       },
       {
-       "anchor": "dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
+       "anchor": "paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
        "dataset_anchor": "dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
-       "canonical": "paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench",
+       "canonical": null,
        "authors": "Wang, Tianyu, Jiajun Li, and Jianghao Lin",
        "title": "Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with ConsumerSimBench",
        "venue": "arXiv:2605.17079",
@@ -2698,24 +2680,6 @@
        "data_desc": "ConsumerSimBench: 1,553 Chinese social-media topics with 23,122 rule-audited consumer-reaction criteria.",
        "dataset": true,
        "tldr": "Introduces ConsumerSimBench, a benchmark testing whether LLMs can reconstruct the reactions real consumers voice in public discourse, built from 1,553 Chinese social-media topics and 23,122 rule-audited criteria. Splitting each task into auditable yes-no decisions raises three-judge agreement from 65.8% to 92.1%. Across 13 frontier models, the best, Gemini-3.1-Pro, covers only 47.8% of real reaction criteria, and GPT-5.2 and Claude-4.6 trail far behind despite strong technical-benchmark results. A structured reasoning prompt lowers coverage, while a generate-and-reflect multi-agent pipeline raises one model from 32.9% to 37.6% on a subset."
-      },
-      {
-       "anchor": "dataset-post-training-makes-large-language-models-less-human-like",
-       "dataset_anchor": "dataset-post-training-makes-large-language-models-less-human-like",
-       "canonical": "paper-post-training-makes-large-language-models-less-human-like",
-       "authors": "Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al",
-       "title": "Post-training makes large language models less human-like",
-       "venue": "arXiv:2605.07632",
-       "note": "",
-       "year": 2026,
-       "month": 5,
-       "published": false,
-       "labels": [],
-       "url": "https://arxiv.org/abs/2605.07632",
-       "data_url": "https://huggingface.co/datasets/marcelbinz/Psych-201",
-       "data_desc": "Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated.",
-       "dataset": true,
-       "tldr": "Asks which LLMs best capture human behavior and why, introducing Psych-201, a dataset for measuring behavioral alignment at scale. Post-training, the stage that turns base models into assistants, consistently reduces alignment with human behavior across model families, sizes, and objectives, and the gap widens in newer generations even as base models improve. Persona induction, which conditions models on participant-specific information, does not improve predictions for individuals. The results suggest that the processes used to make LLMs useful assistants also make them less accurate models of human behavior."
       },
       {
        "anchor": "paper-matraix-simulating-the-world-with-8-3-billion-persona-agents",
@@ -3680,24 +3644,6 @@
        "tldr": "Shows that fine-tuning generative AI on A/B test outcomes teaches models what content performs but not why, producing reward hacking: standard fine-tuning raises the share of \"shocking\" headlines from 0.7% to 43.7%. Proposes knowledge-guided alignment, which conditions fine-tuning on validated behavioral hypotheses about why content engages, discovered from the A/B data by a reasoning LLM. Across 23,437 A/B-tested headlines, human evaluators prefer it 38% vs. 31.5% for standard fine-tuning, and it reduces clickbait, hyperbole and vocabulary collapse. Gains are largest when training data is scarce."
       },
       {
-       "anchor": "paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce",
-       "dataset_anchor": null,
-       "canonical": null,
-       "authors": "Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al",
-       "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
-       "venue": "arXiv:2511.20867",
-       "note": "",
-       "year": 2025,
-       "month": 11,
-       "published": false,
-       "labels": [],
-       "url": "https://arxiv.org/abs/2511.20867",
-       "data_url": null,
-       "data_desc": "",
-       "dataset": false,
-       "tldr": "Asks whether generative engine optimization (GEO) can change which products conversational shopping agents surface. Introduces E-GEO, a dataset of 13,746 realistic, multi-sentence product queries, each paired with 10 retrieved Amazon listings, and uses it to study GEO across five generative engines, seven LLM rewriters, and fifteen rewriting heuristics. A prompt meta-optimization algorithm significantly improves over heuristic baselines, and prompts optimized from different heuristics converge to a stable pattern, suggesting a shared, transferable strategy. Red-teaming shows that, under a simple in-prompt defense, GEO gains reflect genuine content improvement."
-      },
-      {
        "anchor": "paper-from-reviews-to-actionable-insights-an-llm-based-approach-for-attribute-and-feature-extraction",
        "dataset_anchor": null,
        "canonical": null,
@@ -3868,26 +3814,6 @@
        "tldr": "Standardizes the task of automatic ad text generation, where the lack of benchmarks and well-defined problem sets has made methods hard to compare. Introduces CAMERA, a benchmark dataset designed to use multimodal information and to support industry-wise evaluation. Experiments with nine baselines, ranging from classical methods to large language models, describe the current state of the task and the challenges that remain. The paper also examines how well existing ad text generation metrics and an LLM-based evaluator align with human evaluations."
       },
       {
-       "anchor": "dataset-upworthy",
-       "dataset_anchor": "dataset-upworthy",
-       "canonical": "paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments",
-       "authors": "Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng",
-       "title": "LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments",
-       "venue": "Marketing Science 44(5): 995–1016",
-       "note": "",
-       "year": 2025,
-       "month": 3,
-       "published": true,
-       "labels": [
-        "utd24"
-       ],
-       "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990",
-       "data_url": "https://osf.io/jd64p/",
-       "data_desc": "Upworthy headline A/B tests with impressions and clicks.",
-       "dataset": true,
-       "tldr": "Asks how to identify the most engaging headlines, using 17,681 headline A/B tests from Upworthy. Purely LLM approaches fall short: prompting performs poorly, and OpenAI embeddings and a fine tuned Llama-3-8B are only slightly better than random. Proposes LOLA, which pairs the best LLM approach with an Upper Confidence Bound algorithm that adjusts traffic over time to maximize clicks. LOLA beats standard A/B testing, pure bandit algorithms and LLM methods alone, especially when experimental traffic is limited."
-      },
-      {
        "anchor": "paper-pvp-an-image-dataset-for-personalized-visual-persuasion-with-persuasion-strategies-viewer-characteristics-and-persuasiveness-ratings",
        "dataset_anchor": "dataset-pvp",
        "canonical": null,
@@ -3944,9 +3870,9 @@
        "tldr": "Releases a public dataset for individual treatment effect (ITE) prediction and uplift modeling, with applications such as online advertising. It holds 13.9 million samples from several randomized controlled trials, 210 times larger than earlier datasets, and sanity checks show it suits causal inference. Formalizes uplift modeling on the data with evaluation metrics and proposes synthetic response surfaces and heterogeneous treatment assignment as a general setup for ITE prediction. Benchmarks baseline uplift and ITE methods with high statistical significance."
       },
       {
-       "anchor": "dataset-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce",
+       "anchor": "paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce",
        "dataset_anchor": "dataset-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce",
-       "canonical": "paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce",
+       "canonical": null,
        "authors": "Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al",
        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
        "venue": "arXiv:2511.20867",
@@ -4131,7 +4057,7 @@
       },
       {
        "anchor": "paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments",
-       "dataset_anchor": null,
+       "dataset_anchor": "dataset-upworthy",
        "canonical": null,
        "authors": "Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng",
        "title": "LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments",
@@ -4144,8 +4070,8 @@
         "utd24"
        ],
        "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990",
-       "data_url": null,
-       "data_desc": "",
+       "data_url": "https://osf.io/jd64p/",
+       "data_desc": "Upworthy headline A/B tests with impressions and clicks.",
        "dataset": false,
        "tldr": "Asks how to identify the most engaging headlines, using 17,681 headline A/B tests from Upworthy. Purely LLM approaches fall short: prompting performs poorly, and OpenAI embeddings and a fine tuned Llama-3-8B are only slightly better than random. Proposes LOLA, which pairs the best LLM approach with an Upper Confidence Bound algorithm that adjusts traffic over time to maximize clicks. LOLA beats standard A/B testing, pure bandit algorithms and LLM methods alone, especially when experimental traffic is limited."
       },
@@ -4682,6 +4608,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-12-06",
- "revision": "3ab9f80"
+ "updated": "2026-12-08",
+ "revision": "1f8c3e8"
 }
