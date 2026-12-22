@@ -119,7 +119,7 @@
   {
    "id": "1",
    "name": "Consumer Simulation",
-   "count": 137,
+   "count": 142,
    "subsections": [
     {
      "id": "1.1",
@@ -478,6 +478,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Tests LLM-based customer digital twins, built from first-party behavioral and transactional data, for personalizing cross-sell offers at a global financial institution. Two field experiments with about 330,000 customers compare offers from the twins pipeline with the bank's business-as-usual approach, judged on actual conversions. The pipeline raises conversion by 6% and projected three-year gross margin by 11% for credit card offers, and by 25% and 30% for payroll portability offers. The authors present it as the first digital twin deployment at scale validated with randomized trials and real business outcomes."
+      },
+      {
+       "anchor": "paper-generative-agent-simulations-of-indian-consumers-interview-grounded-twins-multilingual-fidelity-and-decision-level-evaluation",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Bora, Parshya",
+       "title": "Generative Agent Simulations of Indian Consumers: Interview-grounded Twins, Multilingual Fidelity and Decision-level Evaluation",
+       "venue": "SSRN 7781058",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781058",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
       }
      ]
     },
@@ -1662,6 +1680,78 @@
        "tldr": "Tests whether language model purchase advice responds to how a price is written, as people do. A preregistered audit covers four models on 424 frozen prompts spanning six presentation effects, and a second study shows the same offers to 1,601 UK adults. Pooled across models and offers, no registered test reached significance in the predicted direction, though the three commercial models rated several unconventional price forms lower and the open-weights model moved the other way. All models used a much narrower rating range than people, and the AI advisor may act less like one buyer than several."
       },
       {
+       "anchor": "paper-prompt-changes-that-raise-individual-level-agreement-in-language-model-survey-simulations-can-worsen-distributional-fit",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Huang, Yi-Wei, and Hsuan-Wei Lee",
+       "title": "Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit",
+       "venue": "arXiv:2611.38418",
+       "note": "",
+       "year": 2026,
+       "month": 11,
+       "published": false,
+       "labels": [],
+       "url": "https://arxiv.org/abs/2611.38418",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
+       "anchor": "paper-marketingsynth-grounding-and-calibrating-synthetic-audiences-for-marketing-research",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Ye, Jinyi, Sunav Choudhary, Ishita Dasgupta, et al",
+       "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+       "venue": "arXiv:2612.05544",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://arxiv.org/abs/2612.05544",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
+       "anchor": "paper-can-ai-twins-replace-survey-respondents-bias-correction-and-the-limited-value-of-llm-synthetic-respondents-in-business-research",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Muppa, Vamsi Krishna",
+       "title": "Can AI Twins Replace Survey Respondents? Bias correction and the limited value of LLM synthetic respondents in business research",
+       "venue": "SSRN 7787103",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7787103",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
+       "anchor": "paper-agentic-demand-curves-when-large-language-models-become-consumers",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Reusens, Manon, Sofie Goethals, Nathalie Dens, et al",
+       "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+       "venue": "arXiv:2612.11150",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://arxiv.org/abs/2612.11150",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
+      },
+      {
        "anchor": "paper-measuring-the-digital-twin-separating-individuation-from-population-regularity-in-llm-survey-twins",
        "dataset_anchor": null,
        "canonical": null,
@@ -2707,7 +2797,7 @@
   {
    "id": "2",
    "name": "Content Generation and Personalization",
-   "count": 62,
+   "count": 63,
    "subsections": [
     {
      "id": "2.1",
@@ -2986,6 +3076,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Measures the short-term effect of generative AI on sales through large-scale randomized field experiments with millions of users and products on a leading cross-border online retail platform, which added GenAI to seven workflows in customer service, product matching, advertising, and seller services. Effects range from no detectable impact to 16.3% higher sales, depending on GenAI's marginal contribution over existing practice, implying roughly $5 per consumer per year across the four applications with positive effects. Gains come mainly from higher conversion rather than larger carts, return rates and ratings do not worsen, and less experienced consumers gain more."
+      },
+      {
+       "anchor": "paper-generative-ai-and-advertising-building-new-theoretical-frontiers",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Campbell, Colin, and Jisu Huh",
+       "title": "Generative AI and Advertising—Building New Theoretical Frontiers",
+       "venue": "Journal of Advertising 55(5): 605–610",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": true,
+       "labels": [],
+       "url": "https://doi.org/10.1080/00913367.2026.2741008",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
       },
       {
        "anchor": "paper-unboxing-engagement-in-youtube-influencer-videos-an-attention-based-approach",
@@ -3895,7 +4003,7 @@
   {
    "id": "3",
    "name": "Model and Algorithm Augmentation",
-   "count": 37,
+   "count": 39,
    "subsections": [
     {
      "id": "3.1",
@@ -3972,6 +4080,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Tests when synthetic preference data from LLMs helps warm start contextual bandits, by adding random and label flipping noise to the training data. In aligned domains, warm starts stay effective up to 30% corruption, lose their edge near 40% and hurt above 50%; under systematic misalignment, LLM priors can give higher regret than a cold start even without noise. Theory separates the two error sources and gives a sufficient condition for warm starts to win. Across conjoint datasets and LLMs, estimated alignment predicts whether warm starting helps."
+      },
+      {
+       "anchor": "paper-a-description-is-worth-a-million-clicks",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Cruz, André F., Andreas Bjerre-Nielsen, Jon Kleinberg, et al",
+       "title": "A Description is Worth a Million Clicks",
+       "venue": "SSRN 7733660",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733660",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
       }
      ]
     },
@@ -4540,6 +4666,24 @@
        "data_desc": "",
        "dataset": false,
        "tldr": "Presents MARS, a multi-stage agentic recommendation system that personalizes pipeline-level decisions such as retrieval quotas, model selection, and score fusion, which are usually engineer-tuned and user-agnostic. A near-line agent built on a fine-tuned Qwen3-0.6B generates per-user configurations that are validated, cached, and consumed asynchronously, so the cascade never waits for LLM inference. The policy is trained in three stages: confidence-aware SFT, Format-Anchored Preference Optimization, and GRPO with sandbox replay against a frozen reward model. Two-week A/B tests across five Taobao scenarios with over ten million daily users show gains on all key metrics, up to +5.22% V2P and +7.34% GMV."
+      },
+      {
+       "anchor": "paper-funnel-aware-policy-learning-for-online-experiments",
+       "dataset_anchor": null,
+       "canonical": null,
+       "authors": "Xu, Haozhe, and Kan Xu",
+       "title": "Funnel-Aware Policy Learning for Online Experiments",
+       "venue": "SSRN 7773519",
+       "note": "",
+       "year": 2026,
+       "month": 12,
+       "published": false,
+       "labels": [],
+       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7773519",
+       "data_url": null,
+       "data_desc": "",
+       "dataset": false,
+       "tldr": null
       }
      ]
     },
@@ -4608,6 +4752,6 @@
   }
  ],
  "intro": "A curated list of papers on large language models (LLMs) for marketing, organized around consumer simulation, content generation and personalization, and model and algorithm augmentation. The collection prioritizes marketing research, with selected computer-science and social-science methods, validation studies, and reviews.",
- "updated": "2026-12-08",
- "revision": "1f8c3e8"
+ "updated": "2026-12-22",
+ "revision": "1bd0cab"
 }
